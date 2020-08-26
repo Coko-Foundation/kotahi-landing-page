@@ -3,6 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="kotahi-icon.svg" sizes="any" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;500&display=swap" rel="stylesheet">
+<script type="text/javascript">(function a(d, w, u) {var h = d.getElementsByTagName("head")[0];var s = d.createElement("script");s.type = "text/javascript";s.src = "https://portal.form.io/lib/seamless/seamless.parent.min.js";s.onload = function b() {var f = d.getElementById("formio-form-5f460d9df1b6c6441e24d312");if (!f || (typeof w.seamless === u)) {return setTimeout(b, 100);}w.seamless(f, {fallback:false}).receive(function(d, e) {});};h.appendChild(s);})(document, window);</script>
 <title>Kotahi is arriving soon</title>
 <style>
 	body{
@@ -30,6 +31,7 @@
 	img {
 		position: relative;
 		left: -32px;
+		height: 10em;
 	}
 
 	a {
@@ -55,15 +57,66 @@
 		place-self: center;
 	}
 
+	#modal {
+		display: grid;
+		position: absolute;
+		background: white;
+		display: none;
+		height: 100%;
+		width: 100%;
+		top: 0;
+	}
+
+	#modal-content {
+		width: 300px;
+		border-radius: 8px;
+		border: 2px solid #2fac66;
+		background-color: #2fac661c;
+		padding: 2em;
+		place-self: center;
+	}
+
+	#model-content iframe body {
+		font-family: 1.2em/1.62 'Roboto Slab', serif;
+	}
 </style>
+<script type="text/javascript">
+	const hide = (elem) => {
+			elem.style.display = 'none';
+	}
+
+	const show = (elem) => {
+			elem.style.display = 'grid';
+	}
+
+  const toggle = (elem) => {
+
+    // if the element is visible, hide it
+    if(window.getComputedStyle(elem).display !== 'none') {
+        hide(elem);
+        return;
+    }
+
+    // show the element
+    show(elem);
+  }
+  function toggleModal () {
+		toggle(document.getElementById('modal'))
+	}
+</script>
 </head>
 <body>
 <article>
   <header>
     <img src="kotahi-logo.svg" alt="Kotahi logo" />
     <h1>preprints • micropublications • journals</h1>
-    <a href="mailto:kotahi@coko.foundation?subject=Demo request for Kotahi">Request a demo</a>
-  </header>
+    <a id="request" onClick="toggleModal()">Request a demo</a>
+	</header>
 </article>
+<div id="modal">
+	<div id="modal-content">
+	  <iframe id="formio-form-5f460d9df1b6c6441e24d312" style="width:100%;border:none;" height="600px" src="https://formview.io/#/oaaizlsiupzdand/kotahidemorequest?iframe=1&header=0"></iframe>
+  </div>
+</div>
 </body>
 </html>
