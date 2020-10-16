@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <title>{{site.siteName}}</title>
+    <meta name="description" content="{{site.Description}}">
+    <meta name="keywords" content="{{site.Keywords}}">
+    <meta name="author" content="{{site.Authors}}">
+    <base href="./">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {# <link rel="manifest" href="site.webmanifest"> #}
+    {# <link rel="apple-touch-icon" href="icon.png"> #}
+    {% block styles %}
+      <link rel="stylesheet" href="/css/master.css">
+    {% endblock %}
+
+  </head>
+
+  <body class="{{class}}">
+
+    {% block topbar %}
+      <aside class="topbar" style="--logoColor: {{colorlogo}}">
+        <a class="logo" href="/">
+          {% include "modules/logo.njk" %}
+        </a>
+        {% include "modules/menu.njk" %}
+      </aside>
+    {% endblock %}
+
+{% block content %}
+  
+      <h1>{{title}}</h1>
+
+      {{content | safe}}
+
+{% endblock %}
+
+{% block further %}
+<p>here is the Further</p>
+{% endblock %}
+
+{% block footer %}
+<footer class="green">
+{{site.Footer | markdownify | safe}}
+</footer>
+{% endblock %}
+
+  <script>
+  {% include "js/hidemodal.js" %}
+  </script>
+  
+  </body>
+</html>

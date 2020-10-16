@@ -1,0 +1,88 @@
+backend:
+  name: gitlab
+  repo: voisins/kotahisite
+  auth_type: implicit # Required for implicit grant
+  app_id: 1969eb030d261355c3c70249e706578938e9e9f017ead655c0c67b15a3ffeff7 # Application ID from your GitLab settings
+  api_root: https://gitlab.coko.foundation/api/v4
+  base_url: https://gitlab.coko.foundation
+  auth_endpoint: oauth/authorize
+  site_domain: https://kotahi.community/
+# local_backend: true # pour se connecter au cms en local
+publish_mode: editorial_workflow
+media_folder: "static/images/uploads" # Media files will be stored in the repo under images/uploads
+collections:
+  - name: "siteInfo" # Used in routes, e.g., /admin/collections/blog
+    label: "Site infos" # Used in the UI
+    folder: "views/_data/" # The path to the folder where the documents are stored
+    format: "json"
+    fields: # The fields for each document, usually in front matter
+      - {label: "Website title", name: "siteName", widget: "string"}    
+      - {label: "Site Description", name: "Description", widget: "markdown"}
+      - {label: "Site Keywords", name: "Keywords", widget: "markdown"}
+      - {label: "Site Authors", name: "Authors", widget: "markdown"}
+      - {label: "Footer", name: "Footer", widget: "markdown"}
+  - name: "index" # Used in routes, e.g., /admin/collections/blog
+    label: "Index" # Used in the UI
+    folder: "views/" # The path to the folder where the documents are stored
+    create: false # Allow users to create new documents in this collection
+    slug: "person" # Filename template, e.g., YYYY-MM-DD-title.md
+    fields: # The fields for each document, usually in front matter
+      - {label: "Layout", name: "layout", widget: "hidden", default: "home.njk"}
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Subtitle", name: "subtitle", widget: "markdown"}
+      - {label: "Body", name: "body", widget: "markdown"}
+  - name: "features" # Used in routes, e.g., /admin/collections/blog
+    label: "Features" # Used in the UI
+    folder: "views/features/" # The path to the folder where the documents are stored
+    create: false # Allow users to create new documents in this collection
+    slug: "feature" # Filename template, e.g., YYYY-MM-DD-title.md
+    fields: # The fields for each document, usually in front matter
+      - {label: "Layout", name: "layout", widget: "hidden", default: "feature.njk"}
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Body", name: "body", widget: "markdown"}
+      - label: features
+        name: features
+        widget: "list"
+        fields:
+          - {label: Name, name: name, widget: string}
+          - {label: Avatar, name: avatar, widget: image}
+          - {label: text, name: text, widget: "markdown"}
+      - {label: "Whitepaper", name: "Whitepaper", widget: "markdown"}
+  - name: "community" # Used in routes, e.g., /admin/collections/blog
+    label: "Community" # Used in the UI
+    folder: "views/community/" # The path to the folder where the documents are stored
+    create: false # Allow users to create new documents in this collection
+    slug: "person" # Filename template, e.g., YYYY-MM-DD-title.md
+    fields: # The fields for each document, usually in front matter
+      - {label: "Layout", name: "layout", widget: "hidden", default: "community.njk"}
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Body", name: "body", widget: "markdown"}
+      - label: "person"
+        name: "person"
+        widget: "list"
+        fields:
+          - {label: Name, name: name, widget: string}
+          - {label: Avatar, name: avatar, widget: image}
+          - {label: text, name: text, widget: "markdown"}
+          - {label: Image shift top, name: top, widget: "number"}
+          - {label: Image shift from left, name: left, widget: "number"}
+      - label: "sponsors"
+        name: "sponsors"
+        widget: "list"
+        fields:
+          - {label: Name, name: name, widget: string}
+          - {label: logo, name: logo, widget: image}
+  
+  # - name: "sponsors" # Used in routes, e.g., /admin/collections/blog
+  #   label: "sponsors" # Used in the UI
+  #   folder: "views/community" # The path to the folder where the documents are stored
+  #   create: true # Allow users to create new documents in this collection
+  #   slug: "sponsors" # Filename template, e.g., YYYY-MM-DD-title.md
+  #   fields: # The fields for each document, usually in front matter
+  #     - label: sponsor
+  #       name: sponsor
+  #       widget: "list"
+  #       fields:
+  #         - {label: Name, name: name, widget: string}
+  #         - {label: logo, name: logo, widget: image}
+
