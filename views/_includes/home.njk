@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <title>{{site.siteName}}</title>
+    <meta name="description" content="{{site.Description}}">
+    <meta name="keywords" content="{{site.Keywords}}">
+    <meta name="author" content="{{site.Authors}}">
+    <base href="./">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {# <link rel="manifest" href="site.webmanifest"> #}
+    {# <link rel="apple-touch-icon" href="icon.png"> #}
+    {% block styles %}
+      <link rel="stylesheet" href="/css/master.css">
+    {% endblock %}
+
+  </head>
+
+<body class="{{class}}">
+
+<div class="firstLine">{% include "modules/linecover.njk" %}</div>
+<div class="secondLine">{% include "modules/linecover.njk" %}</div>
+
+
+{% block content %}
+    {% include "modules/logo.njk" %}
+    <h2 class="subtitle">{{subtitle}}</h2>
+    {{content | safe}}
+{% endblock %}
+
+{% include "modules/menu.njk" %}
+
+{% block footer %}
+{% endblock %}
+
+</body>

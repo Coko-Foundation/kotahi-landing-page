@@ -1,0 +1,17 @@
+<section class="sponsors green">
+
+{% include "modules/logo.njk" %}
+
+<h2>Sponsors</h3>
+
+<ul>
+    {% for item in sponsors %}
+        <li>
+        <figure class="sponsorLogo">    
+        <img src="{{item.logo | replace("/static", "")}}" alt="{{item.name}}"/>
+        </figure>
+        </li>
+    {% endfor %}
+</ul>
+
+</section>

@@ -1,0 +1,10 @@
+<section class="further green">
+
+{% include "modules/logo.njk" %}
+
+<p class="button"><a href="#demomodal" onclick="hideModal()">Request a demo !</a></p>
+
+{{Whitepaper | markdownify | safe}}
+
+{% include "modules/modal.njk" %}
+</section>

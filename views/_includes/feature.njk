@@ -1,0 +1,31 @@
+{% extends "base.njk" %}
+
+{% block content %}
+
+  <article class="features">
+    <div class="firstLine">{% include "modules/line.njk" %}</div>
+    <div class="secondLine">{% include "modules/line.njk" %}</div>
+    <div class="intro">
+    <h2>{{title}}</h2>
+    {{content | safe}}
+    </div>
+
+    {% for feature in features %}
+      <section class="flexlist">
+        <div>
+        <h3>{{feature.name}}</h2>
+        {{feature.text | markdownify | safe}}
+        </div>
+        <figure>    
+        <img src="{{feature.avatar | replace("/static", "")}}"/>
+        </figure>
+      </section>
+    {% endfor %}
+ 
+  </article>
+{% endblock %}
+
+
+{% block further %}
+  {% include "modules/further.njk" %}
+{% endblock %}
