@@ -1,7 +1,7 @@
 backend:
   name: gitlab
   branch: main
-  repo: voisins/kotahisite
+  repo: kotahi/kotahi-landing-page
   auth_type: implicit # Required for implicit grant
   app_id: 1969eb030d261355c3c70249e706578938e9e9f017ead655c0c67b15a3ffeff7 # Application ID from your GitLab settings
   api_root: https://gitlab.coko.foundation/api/v4
