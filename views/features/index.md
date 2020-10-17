@@ -15,7 +15,7 @@ features:
     text: Build your publishing innovation into Kotahi. Kotahi is purposely designed
       as a highly modular and extensible system. The Kotahi community welcomes
       innovators!
-    avatar: /static/images/uploads/kotahi-api-ready.svg
+    avatar: /static/images/uploads/kotahi-innovation.svg
   - text: Be part of the Kotahi movement. Kotahi means 'unified' in Māori. Join the
       community conversation to improve how research is shared and explore
       exciting new ways of publishing.
