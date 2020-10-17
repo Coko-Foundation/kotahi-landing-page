@@ -1,6 +1,6 @@
 ---
 layout: feature.njk
-title: Features
+title: Features test
 class: featurepage
 features:
   - text: Integrate with other publishing systems. Kotahi has a full featured API
@@ -10,12 +10,12 @@ features:
   - name: Realtime updates and chat
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronised updates and more!
-    avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
+    avatar: /static/images/uploads/kotahi-realtime-updates.svg
   - name: Built for innovation
     text: Build your publishing innovation into Kotahi. Kotahi is purposely designed
       as a highly modular and extensible system. The Kotahi community welcomes
       innovators!
-    avatar: /static/images/uploads/kotahi-innovation.svg
+    avatar: /static/images/uploads/kotahi-api-ready.svg
   - text: Be part of the Kotahi movement. Kotahi means 'unified' in Māori. Join the
       community conversation to improve how research is shared and explore
       exciting new ways of publishing.
@@ -25,7 +25,7 @@ features:
       up and your publishing platform is owned by an org you don't know or like.
       Yours, forever.
     name: Open Source
-    avatar: /static/images/uploads/kotahi-opensource-2.svg
+    avatar: /static/images/uploads/kotahi-opensource.svg
   - text: Supports multiple publishing workflows. Kotahi's workflow control panel
       supports multiple pathways for preprint, micropub, and journal workflows.
       Infact, you could use it for other workflows from the review of books to
@@ -34,7 +34,7 @@ features:
     avatar: /static/images/uploads/kotahi-workflow.svg
   - text: Edit or author articles in the browser!
     name: Edit articles in the browser (in development)
-    avatar: /static/images/uploads/kotahi-edit-browser.svg
+    avatar: /static/images/uploads/kotahi-versioning.svg
   - text: Versioning of articles and meta data is supported. Easily look back to
       earlier versions of a submission and check both the submission data and
       the article changes.
@@ -45,5 +45,4 @@ Whitepaper: "[White paper](https://en.wikipedia.org/wiki/White_paper). Au moins
   titre de « Cat », de John Wick. Les chats y combattent les terribles boggins
   qui se nourrissent des rêves et des âmes des humains."
 ---
-
-Kotahi is a state of the art publishing platform that supports multiple workflows including journals, micropubs, and preprints and the radical optimisation of scholarly communications workflows. The following features are built into Kotahi 1.0beta. To see your feature ideas added to Kotahi join the Kotahi community!
+The following features are built into Kotahi 1.0beta. To see your feature ideas added to Kotahi join the Kotahi community!
