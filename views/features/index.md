@@ -1,6 +1,6 @@
 ---
 layout: feature.njk
-title: Features test
+title: Features
 class: featurepage
 features:
   - text: Integrate with other publishing systems. Kotahi has a full featured API
@@ -10,7 +10,7 @@ features:
   - name: Realtime updates and chat
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronised updates and more!
-    avatar: /static/images/uploads/kotahi-realtime-updates.svg
+    avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
   - name: Built for innovation
     text: Build your publishing innovation into Kotahi. Kotahi is purposely designed
       as a highly modular and extensible system. The Kotahi community welcomes
@@ -25,7 +25,7 @@ features:
       up and your publishing platform is owned by an org you don't know or like.
       Yours, forever.
     name: Open Source
-    avatar: /static/images/uploads/kotahi-opensource.svg
+    avatar: /static/images/uploads/kotahi-opensource-2.svg
   - text: Supports multiple publishing workflows. Kotahi's workflow control panel
       supports multiple pathways for preprint, micropub, and journal workflows.
       Infact, you could use it for other workflows from the review of books to
@@ -34,7 +34,7 @@ features:
     avatar: /static/images/uploads/kotahi-workflow.svg
   - text: Edit or author articles in the browser!
     name: Edit articles in the browser (in development)
-    avatar: /static/images/uploads/kotahi-versioning.svg
+    avatar: /static/images/uploads/kotahi-edit-browser.svg
   - text: Versioning of articles and meta data is supported. Easily look back to
       earlier versions of a submission and check both the submission data and
       the article changes.
