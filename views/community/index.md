@@ -13,7 +13,7 @@ person:
     left: 0
   - name: Dione Mentis
     avatar: /static/images/uploads/toastcat.jpg
-    text: "**Community Project Manager**"
+    text: Community Project Manager
     top: 0
     left: 0
   - name: "Venu Prasad Menon "
