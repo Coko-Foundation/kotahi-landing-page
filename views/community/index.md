@@ -42,7 +42,7 @@ person:
     left: 0
 sponsors:
   - name: Kotahi 1
-    logo: /static/images/uploads/kotahi-logo-white.svg
+    logo: /static/images/uploads/horizontal-color.png
   - name: Kotahi 2
     logo: /static/images/uploads/kotahi-logo-white.svg
   - name: Kotahi 3
