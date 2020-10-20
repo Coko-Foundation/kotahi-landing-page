@@ -3,7 +3,7 @@ layout: community.njk
 title: Community
 person:
   - name: Adam Hyde
-    avatar: /static/images/uploads/pitayacat.jpg
+    avatar: /static/images/uploads/adam.jpg
     text: >-
       **Kotahi Community Facilitator**
 
