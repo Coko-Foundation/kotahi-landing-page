@@ -59,6 +59,9 @@
     --blurb-width: 256px;
 }
 
+li.later {
+display:none;    
+}
 
 *, * * {
     box-sizing: border-box;
