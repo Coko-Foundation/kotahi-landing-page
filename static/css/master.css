@@ -360,6 +360,7 @@ padding-bottom: 1em;
 
 .sponsors figure img{
     min-width: 90%;
+    max-width: 250px;
 }
 
 
