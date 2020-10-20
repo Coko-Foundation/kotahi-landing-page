@@ -7,6 +7,11 @@ features:
       and various adapters are available for DB integrations.
     name: Ready to Integrate
     avatar: /static/images/uploads/kotahi-api-ready.svg
+  - text: Kotahi supports multiple workflows including the submission, peer review
+      and publishing of everything from preprints, micropubs, journals, and
+      books to exciting new types of publishing!
+    name: Multiple Workflows
+    avatar: /static/images/uploads/kotahi-workflow.svg
   - name: Realtime updates and chat
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
@@ -26,11 +31,6 @@ features:
       or like! Yours, forever.
     name: Open Source
     avatar: /static/images/uploads/kotahi-opensource-2.svg
-  - text: Kotahi supports multiple workflows including the submission, peer review
-      and publishing of everything from preprints, micropubs, journals, and
-      books to exciting new types of publishing!
-    name: Workflow
-    avatar: /static/images/uploads/kotahi-workflow.svg
   - text: Edit or author articles in the browser!
     name: Edit articles in the browser (in development)
     avatar: /static/images/uploads/kotahi-edit-browser.svg
