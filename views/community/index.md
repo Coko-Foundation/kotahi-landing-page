@@ -5,7 +5,7 @@ person:
   - name: Adam Hyde
     avatar: /static/images/uploads/adam.jpg
     text: >-
-      **Kotahi Community Facilitator**
+      Kotahi Community Facilitator
 
 
       Adam us the Coko Founder Manager and has worked in publishing for the past 14 years.
