@@ -1,8 +1,8 @@
 {
   "siteName": "Kotahi",
-  "Description": "Open Source Journal Publishing Platform",
+  "Description": "The Modern Journal Publishing Platform",
   "colorlogo": "Red",
-  "Footer": "Kotahi is under active developpement by [Coko](https://coko.foundation/)",
+  "Footer": "Kotahi is a [Coko](https://coko.foundation/) community project.",
   "Authors": "Coko foundation",
-  "Keywords": "Open Source, Journal, Publishing Platform"
+  "Keywords": "The Modern Journal Publishing Platform"
 }
