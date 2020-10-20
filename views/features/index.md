@@ -1,6 +1,6 @@
 ---
 layout: feature.njk
-title: Features test
+title: Features
 class: featurepage
 features:
   - text: Integrate with other publishing systems. Kotahi has a full featured API
