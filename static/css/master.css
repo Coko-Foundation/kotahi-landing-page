@@ -59,7 +59,7 @@
     --blurb-width: 256px;
 }
 
-li.later {
+.home nav ul li.later {
 display:none;    
 }
 
