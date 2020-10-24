@@ -387,6 +387,12 @@ padding-bottom: 1em;
     font-size: var(--font-size);
 }
 
+.modal label {
+    margin-top: 1em;
+    display: block;
+    text-align: left;
+}
+
 .modal input{
     border-bottom: 2px solid var(--color-body);
 }
