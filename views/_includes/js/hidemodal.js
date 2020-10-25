@@ -5,8 +5,4 @@ function hideModal(){
     } else {
       x.style.display = "none";
     }
-
-
-
-    console.log("modal hidden");
 };
