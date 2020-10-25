@@ -393,6 +393,12 @@ padding-bottom: 1em;
     text-align: left;
 }
 
+input::placeholder {
+    font-style: italic;
+    font-size: .9em;
+}
+
+
 .modal input{
     border-bottom: 2px solid var(--color-body);
 }
