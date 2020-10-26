@@ -11,6 +11,15 @@ person:
       Adam us the Coko Founder Manager and has worked in publishing for the past 14 years.
     top: 0
     left: 0
+  - name: Gayathri Doraiswami
+    avatar: /static/images/uploads/pitayacat.jpg
+    text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad
+    top: 0
+    left: 0
   - name: Dione Mentis
     avatar: /static/images/uploads/toastcat.jpg
     text: Community Project Manager
@@ -20,6 +29,29 @@ person:
     text: Community Contributor
     avatar: /static/images/uploads/watermelon-cat-hat-costume.jpg
     top: -20
+    left: 0
+  - name: Sidorela Uku
+    avatar: /static/images/uploads/watermelon-cat-hat-costume.jpg
+    text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+    top: 0
+    left: 0
+  - name: Dan Morgan
+    avatar: /static/images/uploads/pitayacat.jpg
+    text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad
+    top: 0
+    left: 0
+  - name: Yannis Barlas
+    avatar: /static/images/uploads/toastcat.jpg
+    text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+    top: 0
     left: 0
 sponsors:
   - name: Coko
