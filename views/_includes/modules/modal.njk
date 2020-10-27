@@ -1,18 +1,18 @@
 <section id="modal" class="modal green" style="display: none;">
 
     <input id="hidemodal" type="button" value="Close" onclick="hideModal()">
-    <form action="https://formspree.io/adam@coko.foundation" method="post">
+    <form id="requestDemo" action="sendMail()" method="post">
         <fieldset>
             <legend>Request a demo !</legend>
 
             <label for="name">Name</label>
-            <input type="text" id="name" name="name">
+            <input type="text" id="name" name="name" required placeholder="Nina Simone">
 
             <label for="orga">Org</label>
-            <input type="text" id="orga" name="orga">
+            <input type="text" id="orga" name="orga" placeholder="the house of soul">
 
             <label for="mail">Email</label>
-            <input type="text" id="mail" name="mail">
+            <input  id="mail" name="mail" placeholder="nina@rock.sl" type="email" required onchange="checkMail(this.value)" >
             <input type="submit" value="Submit">
             <input type="text" id="gotcha" name="_gotcha">
 
@@ -20,3 +20,4 @@
     </form>
 
 </section>
+

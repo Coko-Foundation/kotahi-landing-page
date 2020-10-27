@@ -14,6 +14,8 @@
     {% block styles %}
       <link rel="stylesheet" href="/css/master.css">
     {% endblock %}
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="/js/smtp.js"></script>
 
   </head>
 
@@ -47,6 +49,7 @@
 {% endblock %}
 
   <script>
+  {% include "js/form.js" %}
   {% include "js/hidemodal.js" %}
   </script>
   
