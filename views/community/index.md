@@ -39,11 +39,11 @@ person:
     top: 0
     left: 0
   - name: Dan Morgan
-    avatar: /static/images/uploads/pitayacat.jpg
-    text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad
+    avatar: /static/images/uploads/l1030225.jpg
+    text: Dan has worked in scholarly publishing and open science for 18+ years and
+      is currently Director of Communications & Community Relations at PLOS. He
+      is dedicated to simple and effective communication (see bio
+      <https://www.djjmorgan.com/blog/workbio>).
     top: 0
     left: 0
   - name: Yannis Barlas
