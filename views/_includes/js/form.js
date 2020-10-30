@@ -39,7 +39,7 @@ function sendMail(event) {
 
 function smtp(name, org, mail) {
   Email.send({
-    SecureToken: "82700ad1-22df-4c1d-b2fb-7c973944278c",
+    SecureToken: "09d58181-ca21-4caf-9e20-0a4adc81d7b2",
     To: "adam@coko.foundation",
     From: `${mail}`,
     Subject: "a new request for a kotahi demo",
