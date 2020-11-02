@@ -57,6 +57,24 @@ person:
       addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
     top: 0
     left: 0
+  - name: Agathe Baëz
+    avatar: /static/images/uploads/agathe.jpg
+    text: >-
+      Kotahi Designer
+
+
+      Agathe is a graphic designer passionate by books, paper and printing. She also likes to play with web langages to design digital and printed publication.
+    top: 0
+    left: 0
+  - name: Manu Vazquez
+    text: >-
+      Kotahi Designer 
+
+
+      Manu is a designer based in the South of France. He uses to work with web langages either for online or print creation.
+    avatar: /static/images/uploads/manu.jpg
+    top: 0
+    left: 0
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-color.png
