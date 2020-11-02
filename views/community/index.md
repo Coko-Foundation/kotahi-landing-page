@@ -12,12 +12,11 @@ person:
     top: 0
     left: 0
   - name: Gayathri Doraiswami
-    avatar: /static/images/uploads/pitayacat.jpg
-    text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad
+    avatar: /static/images/uploads/g3.jpeg
+    text: |-
+      Kotahi Technical Advisor
+
+      Gayathri is the CTO of Amnet Systems.
     top: 0
     left: 0
   - name: Dione Mentis
@@ -30,8 +29,11 @@ person:
     top: 0
     left: 0
   - name: "Venu Prasad Menon "
-    text: Community Contributor
-    avatar: /static/images/uploads/watermelon-cat-hat-costume.jpg
+    text: |-
+      Community Contributor
+
+      Venu Prasad Menon  is the COO of Amnet Systems.
+    avatar: /static/images/uploads/venu.jpeg
     top: -20
     left: 0
   - name: Sidorela Uku
