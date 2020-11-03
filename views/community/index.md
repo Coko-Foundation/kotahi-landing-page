@@ -38,10 +38,11 @@ person:
     left: 0
   - name: Sidorela Uku
     avatar: /static/images/uploads/sidorelauku-500x500.jpg
-    text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+    text: >-
+      Kotahi QA Engineer
+
+
+      Sidorela is a front-end developer and really passionate about open source projects and open knowledge, contributing for more than 4 years to open source projects such as Wikipedia, OpenStreetMap and Nextcloud. Sidorela is working with Danjela from our new Albanian office.
     top: 0
     left: 0
   - name: Dan Morgan
@@ -53,10 +54,11 @@ person:
     top: 0
     left: 0
   - name: Yannis Barlas
-    avatar: /static/images/uploads/toastcat.jpg
-    text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+    avatar: /static/images/uploads/yannis-r.jpg
+    text: Yannis has many years experience developing full stack applications.
+      Yannis is working on the rapid and robust development of front-end
+      components for PubSweet including those used by the Editoria and
+      micropublication.org platforms.
     top: 0
     left: 0
   - name: Agathe Baëz
