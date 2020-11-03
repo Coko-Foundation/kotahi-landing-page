@@ -54,10 +54,11 @@ person:
     top: 0
     left: 0
   - name: Yannis Barlas
-    avatar: /static/images/uploads/toastcat.jpg
-    text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
-      addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
+    avatar: /static/images/uploads/yannis-r.jpg
+    text: Yannis has many years experience developing full stack applications.
+      Yannis is working on the rapid and robust development of front-end
+      components for PubSweet including those used by the Editoria and
+      micropublication.org platforms.
     top: 0
     left: 0
   - name: Agathe Baëz
