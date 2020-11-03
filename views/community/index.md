@@ -37,7 +37,7 @@ person:
     top: -20
     left: 0
   - name: Sidorela Uku
-    avatar: /static/images/uploads/watermelon-cat-hat-costume.jpg
+    avatar: /static/images/uploads/sidorelauku-500x500.jpg
     text: addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
       addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
       addasdsadsadsad  addasdsadsadsad addasdsadsadsad  addasdsadsadsad
