@@ -2,6 +2,6 @@
 layout: home.njk
 class: home
 title: Kotahi
-subtitle: The Modern Scholarly Publishing Platform
+subtitle: journals - preprints - micropubs
 ---
-Manage the submission, review, and publication of preprints, micropublications, journals, and even books! All in one elegant platform!
+Manage the submission, review, and publication of preprints, micropubs, and journals. Kotahi is built for remote teams, accelerating publishing, and reducing costs.
