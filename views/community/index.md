@@ -79,6 +79,11 @@ person:
     avatar: /static/images/uploads/manu.jpg
     top: 0
     left: 0
+  - name: Andrew Smeall
+    text: hindawi
+    avatar: /static/images/uploads/toastcat.jpg
+    top: 0
+    left: 0
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-color.png
