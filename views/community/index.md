@@ -19,46 +19,9 @@ person:
       Gayathri is the CTO of Amnet Systems.
     top: 0
     left: 0
-  - name: Dione Mentis
-    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
-    text: >-
-      Community Project Manager
-
-
-      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
-    top: 0
-    left: 0
-  - name: "Venu Prasad Menon "
-    text: |-
-      Community Contributor
-
-      Venu Prasad Menon  is the COO of Amnet Systems.
-    avatar: /static/images/uploads/venu.jpeg
-    top: -20
-    left: 0
-  - name: Sidorela Uku
-    avatar: /static/images/uploads/sidorelauku-500x500.jpg
-    text: >-
-      Kotahi QA Engineer
-
-
-      Sidorela is a front-end developer and really passionate about open source projects and open knowledge, contributing for more than 4 years to open source projects such as Wikipedia, OpenStreetMap and Nextcloud. Sidorela is working with Danjela from our new Albanian office.
-    top: 0
-    left: 0
-  - name: Dan Morgan
-    avatar: /static/images/uploads/l1030225.jpg
-    text: Dan has worked in scholarly publishing and open science for 18+ years and
-      is currently Director of Communications & Community Relations at PLOS. He
-      is dedicated to simple and effective communication (see bio
-      <https://www.djjmorgan.com/blog/workbio>).
-    top: 0
-    left: 0
-  - name: Yannis Barlas
-    avatar: /static/images/uploads/yannis-r.jpg
-    text: Yannis has many years experience developing full stack applications.
-      Yannis is working on the rapid and robust development of front-end
-      components for PubSweet including those used by the Editoria and
-      micropublication.org platforms.
+  - name: Andrew Smeall
+    text: Chief Strategy Officer at Hindawi Publishing
+    avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
   - name: Agathe Baëz
@@ -70,6 +33,48 @@ person:
       Agathe is a graphic designer passionate by books, paper and printing. She also likes to play with web langages to design digital and printed publication.
     top: 0
     left: 0
+  - name: "Venu Prasad Menon "
+    text: |-
+      Community Contributor
+
+      Venu Prasad Menon  is the COO of Amnet Systems.
+    avatar: /static/images/uploads/venu.jpeg
+    top: -20
+    left: 0
+  - name: Dione Mentis
+    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
+    text: >-
+      Community Project Manager
+
+
+      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
+    top: 0
+    left: 0
+  - name: Dan Morgan
+    avatar: /static/images/uploads/l1030225.jpg
+    text: Dan has worked in scholarly publishing and open science for 18+ years and
+      is currently Director of Communications & Community Relations at PLOS. He
+      is dedicated to simple and effective communication (see bio
+      <https://www.djjmorgan.com/blog/workbio>).
+    top: 0
+    left: 0
+  - name: Sidorela Uku
+    avatar: /static/images/uploads/sidorelauku-500x500.jpg
+    text: >-
+      Kotahi QA Engineer
+
+
+      Sidorela is a front-end developer and really passionate about open source projects and open knowledge, contributing for more than 4 years to open source projects such as Wikipedia, OpenStreetMap and Nextcloud. Sidorela is working with Danjela from our new Albanian office.
+    top: 0
+    left: 0
+  - name: Yannis Barlas
+    avatar: /static/images/uploads/yannis-r.jpg
+    text: Yannis has many years experience developing full stack applications.
+      Yannis is working on the rapid and robust development of front-end
+      components for PubSweet including those used by the Editoria and
+      micropublication.org platforms.
+    top: 0
+    left: 0
   - name: Manu Vazquez
     text: >-
       Kotahi Designer 
@@ -77,11 +82,6 @@ person:
 
       Manu is a designer based in the South of France. He uses to work with web langages either for online or print creation.
     avatar: /static/images/uploads/manu.jpg
-    top: 0
-    left: 0
-  - name: Andrew Smeall
-    text: hindawi
-    avatar: /static/images/uploads/toastcat.jpg
     top: 0
     left: 0
 sponsors:
