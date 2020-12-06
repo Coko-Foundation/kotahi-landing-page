@@ -20,7 +20,10 @@ person:
     top: 0
     left: 0
   - name: Andrew Smeall
-    text: Chief Strategy Officer at Hindawi Publishing
+    text: |-
+      Technical Addvisor
+
+      Andrew is the Chief Strategy Officer at Hindawi Publishing
     avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
