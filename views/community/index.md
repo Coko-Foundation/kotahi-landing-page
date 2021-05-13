@@ -5,72 +5,10 @@ person:
   - name: Adam Hyde
     avatar: /static/images/uploads/adam.png
     text: >-
-      Kotahi Community Facilitator 
+      Kotahi Community Facilitator
 
 
       Adam is the Coko Founder Manager and has worked in publishing for the past 14 years.
-    top: 0
-    left: 0
-  - name: Gayathri Doraiswami
-    avatar: /static/images/uploads/g3.jpeg
-    text: >-
-      Kotahi Technical Advisor 
-
-
-      Gayathri is the Senior Vice President - Technology & Digital Transformation. An Information Technology Leader with 23 years of strategic leadership experience in innovation, digital transformation, business development, client relationship management and delivery management. She is responsible for Overall Technology Strategy  & Digital Transformation at Enerji group with more than a decade experience building SaaS solutions & workflows for Publishing domain delivering disruptive solutions for global clients across US, Europe, UK helping customers with business transformation goals, workflows and process innovation.
-    top: 0
-    left: 0
-  - name: Paul Shannon
-    avatar: /static/images/uploads/paul-shannon.jpeg
-    text: >-
-      Kotahi Technical Advisor  
-
-
-      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
-    top: 0
-    left: 0
-  - name: Hannah Drury
-    avatar: /static/images/uploads/qdtlzxal_400x400.jpeg
-    text: >-
-      Kotahi Technical Advisor 
-
-
-      Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
-    top: 0
-    left: 0
-  - name: "Venu Prasad Menon "
-    text: |-
-      Kotahi Publishing Services Advisor
-
-      Venu Prasad Menon  is the COO of Amnet Systems.
-    avatar: /static/images/uploads/venu.jpeg
-    top: -20
-    left: 0
-  - name: Omo Oaiya
-    text: >-
-      Kotahi Publishing Advisor 
-
-
-      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
-    avatar: /static/images/uploads/image001-3-.jpg
-    top: 0
-    left: 0
-  - name: Dione Mentis
-    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
-    text: >-
-      Kotahi Technical Advisor 
-
-
-      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
-    top: 0
-    left: 0
-  - name: Alison McGonagle-O'Connell
-    avatar: /static/images/uploads/alisonpic-505x500.png
-    text: >-
-      Kotahi Publishing Advisor  
-
-
-      Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
     top: 0
     left: 0
   - name: Agathe Baëz
@@ -80,6 +18,15 @@ person:
 
 
       Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web langages to design digital and printed publications.
+    top: 0
+    left: 0
+  - name: Alison McGonagle-O'Connell
+    avatar: /static/images/uploads/alisonpic-505x500.png
+    text: >-
+      Kotahi Publishing Advisor  
+
+
+      Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
     top: 0
     left: 0
   - name: Andrew Smeall
@@ -100,6 +47,60 @@ person:
       Dan has worked in scholarly publishing and open science for 18+ years and is currently Director of Communications & Community Relations at PLOS. He is dedicated to simple and effective communication (see bio <https://www.djjmorgan.com/blog/workbio>).
     top: 0
     left: 0
+  - name: Gayathri Doraiswami
+    avatar: /static/images/uploads/g3.jpeg
+    text: >-
+      Kotahi Technical Advisor 
+
+
+      Gayathri is the Senior Vice President - Technology & Digital Transformation. An Information Technology Leader with 23 years of strategic leadership experience in innovation, digital transformation, business development, client relationship management and delivery management. She is responsible for Overall Technology Strategy  & Digital Transformation at Enerji group with more than a decade experience building SaaS solutions & workflows for Publishing domain delivering disruptive solutions for global clients across US, Europe, UK helping customers with business transformation goals, workflows and process innovation.
+    top: 0
+    left: 0
+  - name: Dione Mentis
+    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
+    text: >-
+      Kotahi Technical Advisor 
+
+
+      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
+    top: 0
+    left: 0
+  - name: Hannah Drury
+    avatar: /static/images/uploads/qdtlzxal_400x400.jpeg
+    text: >-
+      Kotahi Technical Advisor 
+
+
+      Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
+    top: 0
+    left: 0
+  - name: John Kopanas
+    avatar: /static/images/uploads/giannis.jpg
+    text: >-
+      Kotahi Developer
+
+
+      Giannis has been a software engineer with over 10 years of experience in building web applications. Currently, he is the lead developer on the NCBI project and he enjoys using his skills to contribute to the exciting technological advances that happen every day at Coko. His passion for open source made him be involved and contributed to most of Coko's projects.
+    top: 0
+    left: 0
+  - name: Omo Oaiya
+    text: >-
+      Kotahi Publishing Advisor 
+
+
+      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
+    avatar: /static/images/uploads/image001-3-.jpg
+    top: 0
+    left: 0
+  - name: Paul Shannon
+    avatar: /static/images/uploads/paul-shannon.jpeg
+    text: >-
+      Kotahi Technical Advisor  
+
+
+      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
+    top: 0
+    left: 0
   - name: Sidorela Uku
     avatar: /static/images/uploads/sidorelauku-500x500.jpg
     text: >-
@@ -107,15 +108,6 @@ person:
 
 
       Sidorela is a front-end developer and really passionate about open source projects and open knowledge, contributing for more than 4 years to open source projects such as Wikipedia, OpenStreetMap and Nextcloud. Sidorela is working with Danjela from our new Albanian office.
-    top: 0
-    left: 0
-  - name: Yannis Barlas
-    avatar: /static/images/uploads/yannis-r.jpg
-    text: >-
-      Kotahi Developer
-
-
-      Yannis has many years experience developing full stack applications. Yannis is working on the rapid and robust development of front-end components for PubSweet including those used by the Editoria and micropublication.org platforms.
     top: 0
     left: 0
   - name: Manu Vazquez
@@ -127,13 +119,21 @@ person:
     avatar: /static/images/uploads/manu.jpg
     top: 0
     left: 0
-  - name: John Kopanas
-    avatar: /static/images/uploads/giannis.jpg
+  - name: "Venu Prasad Menon "
+    text: |-
+      Kotahi Publishing Services Advisor
+
+      Venu Prasad Menon  is the COO of Amnet Systems.
+    avatar: /static/images/uploads/venu.jpeg
+    top: -20
+    left: 0
+  - name: Yannis Barlas
+    avatar: /static/images/uploads/yannis-r.jpg
     text: >-
       Kotahi Developer
 
 
-      Giannis has been a software engineer with over 10 years of experience in building web applications. Currently, he is the lead developer on the NCBI project and he enjoys using his skills to contribute to the exciting technological advances that happen every day at Coko. His passion for open source made him be involved and contributed to most of Coko's projects.
+      Yannis has many years experience developing full stack applications. Yannis is working on the rapid and robust development of front-end components for PubSweet including those used by the Editoria and micropublication.org platforms.
     top: 0
     left: 0
 sponsors:
