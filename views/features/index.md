@@ -39,4 +39,4 @@ features:
     avatar: /static/images/uploads/kotahi-versioning.svg
 Whitepaper: White paper. A White paper coming soon!
 ---
-The following features are built into Kotahi 1.0beta. To see your feature ideas added to Kotahi join the Kotahi community!
+The following features are built into Kotahi 1.0. To see your feature ideas added to Kotahi join the Kotahi community!
