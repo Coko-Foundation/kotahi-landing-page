@@ -23,7 +23,7 @@ person:
   - name: Paul Shannon
     avatar: /static/images/uploads/paul-shannon.jpeg
     text: >-
-      Technical Advisor 
+      Kotahi Technical Advisor 
 
 
       Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
@@ -32,7 +32,7 @@ person:
   - name: Hannah Drury
     avatar: /static/images/uploads/qdtlzxal_400x400.jpeg
     text: >-
-      Technical Advisor
+      Kotahi Technical Advisor
 
 
       Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
@@ -40,7 +40,7 @@ person:
     left: 0
   - name: "Venu Prasad Menon "
     text: |-
-      Community Contributor
+      Kotahi Publishing Advisor
 
       Venu Prasad Menon  is the COO of Amnet Systems.
     avatar: /static/images/uploads/venu.jpeg
@@ -48,7 +48,7 @@ person:
     left: 0
   - name: Omo Oaiya
     text: >-
-      Technical Advisor 
+      Kotahi Publishing Advisor 
 
 
       Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
@@ -58,7 +58,7 @@ person:
   - name: Dione Mentis
     avatar: /static/images/uploads/dione-print-bw-500x500.jpg
     text: >-
-      Community Project Manager
+      Kotahi Technical Advisor
 
 
       Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
@@ -67,7 +67,7 @@ person:
   - name: Alison McGonagle-O'Connell
     avatar: /static/images/uploads/alisonpic-505x500.png
     text: >-
-      Publishing Adivsor 
+      Kotahi Publishing Advisor 
 
 
       Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
@@ -84,19 +84,20 @@ person:
     left: 0
   - name: Andrew Smeall
     text: >-
-      Technical Advisor
+      Kotahi Technical Advisor
 
 
-      Andrew Smeall is the Chief Strategy Officer at Hindawi Limited, an open access journal publisher. He has led a variety of growth and technology projects for Hindawi, including the development of Phenom, a free and open source journal publishing platform. 
+      Andrew Smeall is the Chief Strategy Officer at Hindawi Limited, an open access journal publisher. He has led a variety of growth and technology projects for Hindawi, including the development of Phenom, a free and open source journal publishing platform.
     avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
   - name: Dan Morgan
     avatar: /static/images/uploads/l1030225.jpg
-    text: Dan has worked in scholarly publishing and open science for 18+ years and
-      is currently Director of Communications & Community Relations at PLOS. He
-      is dedicated to simple and effective communication (see bio
-      <https://www.djjmorgan.com/blog/workbio>).
+    text: >-
+      Kotahi Publishign Advisor
+
+
+      Dan has worked in scholarly publishing and open science for 18+ years and is currently Director of Communications & Community Relations at PLOS. He is dedicated to simple and effective communication (see bio <https://www.djjmorgan.com/blog/workbio>).
     top: 0
     left: 0
   - name: Sidorela Uku
@@ -110,10 +111,11 @@ person:
     left: 0
   - name: Yannis Barlas
     avatar: /static/images/uploads/yannis-r.jpg
-    text: Yannis has many years experience developing full stack applications.
-      Yannis is working on the rapid and robust development of front-end
-      components for PubSweet including those used by the Editoria and
-      micropublication.org platforms.
+    text: >-
+      Kotahi Developer
+
+
+      Yannis has many years experience developing full stack applications. Yannis is working on the rapid and robust development of front-end components for PubSweet including those used by the Editoria and micropublication.org platforms.
     top: 0
     left: 0
   - name: Manu Vazquez
@@ -128,7 +130,7 @@ person:
   - name: John Kopanas
     avatar: /static/images/uploads/giannis.jpg
     text: >-
-      Technical Advisor 
+      Kotahi Developer
 
 
       Giannis has been a software engineer with over 10 years of experience in building web applications. Currently, he is the lead developer on the NCBI project and he enjoys using his skills to contribute to the exciting technological advances that happen every day at Coko. His passion for open source made him be involved and contributed to most of Coko's projects.
