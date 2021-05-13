@@ -20,13 +20,57 @@ person:
       Gayathri is the Senior Vice President - Technology & Digital Transformation. An Information Technology Leader with 23 years of strategic leadership experience in innovation, digital transformation, business development, client relationship management and delivery management. She is responsible for Overall Technology Strategy  & Digital Transformation at Enerji group with more than a decade experience building SaaS solutions & workflows for Publishing domain delivering disruptive solutions for global clients across US, Europe, UK helping customers with business transformation goals, workflows and process innovation. 
     top: 0
     left: 0
-  - name: Andrew Smeall
+  - name: Paul Shannon
+    avatar: /static/images/uploads/paul-shannon.jpeg
+    text: >-
+      Technical Advisor 
+
+
+      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
+    top: 0
+    left: 0
+  - name: Hannah Drury
+    avatar: /static/images/uploads/qdtlzxal_400x400.jpeg
     text: >-
       Technical Advisor
 
 
-      Andrew Smeall is the Chief Strategy Officer at Hindawi Limited, an open access journal publisher. He has led a variety of growth and technology projects for Hindawi, including the development of Phenom, a free and open source journal publishing platform. 
-    avatar: /static/images/uploads/andrew.jpeg
+      Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
+    top: 0
+    left: 0
+  - name: "Venu Prasad Menon "
+    text: |-
+      Community Contributor
+
+      Venu Prasad Menon  is the COO of Amnet Systems.
+    avatar: /static/images/uploads/venu.jpeg
+    top: -20
+    left: 0
+  - name: Omo Oaiya
+    text: >-
+      Technical Advisor 
+
+
+      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
+    avatar: /static/images/uploads/image001-3-.jpg
+    top: 0
+    left: 0
+  - name: Dione Mentis
+    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
+    text: >-
+      Community Project Manager
+
+
+      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
+    top: 0
+    left: 0
+  - name: Alison McGonagle-O'Connell
+    avatar: /static/images/uploads/alisonpic-505x500.png
+    text: >-
+      Publishing Adivsor 
+
+
+      Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
     top: 0
     left: 0
   - name: Agathe Baëz
@@ -38,21 +82,13 @@ person:
       Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web langages to design digital and printed publications.
     top: 0
     left: 0
-  - name: "Venu Prasad Menon "
-    text: |-
-      Community Contributor
-
-      Venu Prasad Menon  is the COO of Amnet Systems.
-    avatar: /static/images/uploads/venu.jpeg
-    top: -20
-    left: 0
-  - name: Dione Mentis
-    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
+  - name: Andrew Smeall
     text: >-
-      Community Project Manager
+      Technical Advisor
 
 
-      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
+      Andrew Smeall is the Chief Strategy Officer at Hindawi Limited, an open access journal publisher. He has led a variety of growth and technology projects for Hindawi, including the development of Phenom, a free and open source journal publishing platform. 
+    avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
   - name: Dan Morgan
@@ -87,42 +123,6 @@ person:
 
       Manu is a designer based in the South of France. He uses to work with web langages either for online or print creation.
     avatar: /static/images/uploads/manu.jpg
-    top: 0
-    left: 0
-  - name: Paul Shannon
-    avatar: /static/images/uploads/paul-shannon.jpeg
-    text: >-
-      Technical Advisor 
-
-
-      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
-    top: 0
-    left: 0
-  - name: Hannah Drury
-    avatar: /static/images/uploads/qdtlzxal_400x400.jpeg
-    text: >-
-      Technical Advisor
-
-
-      Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
-    top: 0
-    left: 0
-  - name: Alison McGonagle-O'Connell
-    avatar: /static/images/uploads/alisonpic-505x500.png
-    text: >-
-      Publishing Adivsor 
-
-
-      Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
-    top: 0
-    left: 0
-  - name: Omo Oaiya
-    text: >-
-      Technical Advisor 
-
-
-      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
-    avatar: /static/images/uploads/image001-3-.jpg
     top: 0
     left: 0
   - name: John Kopanas
