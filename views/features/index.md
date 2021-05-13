@@ -39,4 +39,4 @@ features:
     avatar: /static/images/uploads/kotahi-opensource-2.svg
 Whitepaper: More information coming soon!
 ---
-The following features are built into Kotahi 1.0. To see your feature ideas added to Kotahi join the Kotahi community! Hello
+The following features are built into Kotahi 1.0. To see your feature ideas added to Kotahi join the Kotahi community!
