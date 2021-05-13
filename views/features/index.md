@@ -37,6 +37,6 @@ features:
   - text: Versioning is supported so you can easily check changes to a submission.
     name: Versioning
     avatar: /static/images/uploads/kotahi-versioning.svg
-Whitepaper: White paper. A White paper coming soon!
+Whitepaper: More information coming soon!
 ---
 The following features are built into Kotahi 1.0. To see your feature ideas added to Kotahi join the Kotahi community! Hello
