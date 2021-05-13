@@ -107,6 +107,15 @@ person:
       Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
     top: 0
     left: 0
+  - name: Alison McGonagle-O'Connell
+    avatar: /static/images/uploads/alisonpic-505x500.png
+    text: >-
+      Publishing Adivsor 
+
+
+      Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
+    top: 0
+    left: 0
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-color.png
