@@ -40,7 +40,7 @@ person:
     left: 0
   - name: "Venu Prasad Menon "
     text: |-
-      Kotahi Publishing Servics Advisor
+      Kotahi Publishing Services Advisor
 
       Venu Prasad Menon  is the COO of Amnet Systems.
     avatar: /static/images/uploads/venu.jpeg
