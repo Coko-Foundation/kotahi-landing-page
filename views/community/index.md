@@ -116,6 +116,15 @@ person:
       Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
     top: 0
     left: 0
+  - name: Omo Oaiya
+    text: >-
+      Technical Advisor 
+
+
+      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
+    avatar: /static/images/uploads/image001-3-.jpg
+    top: 0
+    left: 1
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-color.png
