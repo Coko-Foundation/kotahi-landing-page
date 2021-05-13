@@ -16,12 +16,12 @@ person:
     text: |-
       Kotahi Technical Advisor
 
-      Gayathri is the CTO of Amnet Systems.
+      Gayathri is the Senior Vice President - Technology & Digital Transformation. An Information Technology Leader with 23 years of strategic leadership experience in innovation, digital transformation, business development, client relationship management and delivery management. She is responsible for Overall Technology Strategy  & Digital Transformation at Enerji group with more than a decade experience building SaaS solutions & workflows for Publishing domain delivering disruptive solutions for global clients across US, Europe, UK helping customers with business transformation goals, workflows and process innovation. 
     top: 0
     left: 0
   - name: Andrew Smeall
     text: |-
-      Technical Addvisor
+      Technical Advisor
 
       Andrew is the Chief Strategy Officer at Hindawi Publishing
     avatar: /static/images/uploads/andrew.jpeg
