@@ -3,6 +3,12 @@ layout: feature.njk
 title: Features
 class: featurepage
 features:
+  - text: Kotahi means 'unified' in Māori (we are grateful to iwi for allowing us to
+      use the term). Be part of the Kotahi movement - join the community
+      conversation to improve how research is shared and explore exciting new
+      ways of publishing.
+    name: Community
+    avatar: /static/images/uploads/kotahi-community.svg
   - text: Kotahi supports multiple workflows including the submission, peer review
       and publishing of everything from preprints, micropubs, journals, and
       books to exciting new types of publishing!
@@ -26,12 +32,6 @@ features:
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
     avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
-  - text: Kotahi means 'unified' in Māori (we are grateful to iwi for allowing us to
-      use the term). Be part of the Kotahi movement - join the community
-      conversation to improve how research is shared and explore exciting new
-      ways of publishing.
-    name: Community
-    avatar: /static/images/uploads/kotahi-community.svg
   - text: Open Source means you own it forever. No license costs, no fear of waking
       up and your publishing platform is owned by an organzation you don't know
       or like! Yours, forever.
