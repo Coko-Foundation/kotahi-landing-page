@@ -4,8 +4,11 @@ title: Community
 person:
   - name: Adam Hyde
     avatar: /static/images/uploads/adam.png
-    text: Kotahi Community Facilitator Adam is the Coko Founder Manager and has
-      worked in publishing for the past 14 years.
+    text: >-
+      Kotahi Community Facilitator 
+
+
+      Adam is the Coko Founder Manager and has worked in publishing for the past 14 years.
     top: 0
     left: 0
   - name: Gayathri Doraiswami
