@@ -38,4 +38,4 @@ features:
     name: Versioning
     avatar: /static/images/uploads/kotahi-versioning.svg
 ---
-The following features are built into Kotahi 1.0beta. To see your feature ideas added to Kotahi join the Kotahi community!
+- To see your feature ideas added to Kotahi join the Kotahi community!
