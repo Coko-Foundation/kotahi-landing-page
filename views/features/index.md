@@ -30,9 +30,8 @@ features:
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
     avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
-  - text: Open Source means you own it forever. No license costs, no fear of waking
-      up and your publishing platform is owned by an organzation you don't know
-      or like! Yours, forever.
+  - text: Open Source means you own it forever. No license costs. No vendor lock in.
+      Yours, forever.
     name: Open Source
     avatar: /static/images/uploads/kotahi-opensource-2.svg
   - name: Built for innovation
