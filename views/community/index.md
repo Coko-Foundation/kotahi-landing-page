@@ -125,6 +125,15 @@ person:
     avatar: /static/images/uploads/image001-3-.jpg
     top: 0
     left: 0
+  - name: John Kopanas
+    avatar: /static/images/uploads/giannis.jpg
+    text: >-
+      Technical Advisor 
+
+
+      Giannis has been a software engineer with over 10 years of experience in building web applications. Currently, he is the lead developer on the NCBI project and he enjoys using his skills to contribute to the exciting technological advances that happen every day at Coko. His passion for open source made him be involved and contributed to most of Coko's projects.
+    top: 0
+    left: 0
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-color.png
