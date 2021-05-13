@@ -32,7 +32,7 @@ features:
     name: Open Source
     avatar: /static/images/uploads/kotahi-opensource-2.svg
   - text: Edit or author articles in the browser!
-    name: Edit articles in the browser (in development)
+    name: Edit articles in the browser
     avatar: /static/images/uploads/kotahi-edit-browser.svg
   - text: Versioning is supported so you can easily check changes to a submission.
     name: Versioning
