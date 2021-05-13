@@ -8,7 +8,7 @@ person:
       Kotahi Community Facilitator
 
 
-      Adam us the Coko Founder Manager and has worked in publishing for the past 14 years.
+      Adam is the Coko Founder Manager and has worked in publishing for the past 14 years.
     top: 0
     left: 0
   - name: Gayathri Doraiswami
@@ -23,7 +23,7 @@ person:
     text: |-
       Technical Advisor
 
-      Andrew is the Chief Strategy Officer at Hindawi Publishing
+      Andrew Smeall is the Chief Strategy Officer at Hindawi Limited, an open access journal publisher. He has led a variety of growth and technology projects for Hindawi, including the development of Phenom, a free and open source journal publishing platform. 
     avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
@@ -33,7 +33,7 @@ person:
       Kotahi Designer
 
 
-      Agathe is a graphic designer passionate by books, paper and printing. She also likes to play with web langages to design digital and printed publication.
+      Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web langages to design digital and printed publications.
     top: 0
     left: 0
   - name: "Venu Prasad Menon "
