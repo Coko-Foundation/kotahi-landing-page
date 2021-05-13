@@ -13,15 +13,17 @@ person:
     left: 0
   - name: Gayathri Doraiswami
     avatar: /static/images/uploads/g3.jpeg
-    text: |-
+    text: >-
       Kotahi Technical Advisor
+
 
       Gayathri is the Senior Vice President - Technology & Digital Transformation. An Information Technology Leader with 23 years of strategic leadership experience in innovation, digital transformation, business development, client relationship management and delivery management. She is responsible for Overall Technology Strategy  & Digital Transformation at Enerji group with more than a decade experience building SaaS solutions & workflows for Publishing domain delivering disruptive solutions for global clients across US, Europe, UK helping customers with business transformation goals, workflows and process innovation. 
     top: 0
     left: 0
   - name: Andrew Smeall
-    text: |-
+    text: >-
       Technical Advisor
+
 
       Andrew Smeall is the Chief Strategy Officer at Hindawi Limited, an open access journal publisher. He has led a variety of growth and technology projects for Hindawi, including the development of Phenom, a free and open source journal publishing platform. 
     avatar: /static/images/uploads/andrew.jpeg
@@ -85,6 +87,15 @@ person:
 
       Manu is a designer based in the South of France. He uses to work with web langages either for online or print creation.
     avatar: /static/images/uploads/manu.jpg
+    top: 0
+    left: 0
+  - name: Paul Shannon
+    avatar: /static/images/uploads/paul-shannon.jpeg
+    text: >-
+      Technical Advisor 
+
+
+      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
     top: 0
     left: 0
 sponsors:
