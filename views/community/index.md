@@ -142,4 +142,4 @@ sponsors:
   - name: Amnet Systems
     logo: /static/images/uploads/kotahi-logo-white.svg
 ---
-Welcome to the Kotahi community. Below are some of the community members that are actively engaged in working with Kotahi. We meet regularly to work on the project. If you would like to join us then email us at community@kotahi.community Warning! : Only kind folks need join!
+Welcome to the Kotahi community. Below are some of the community members that are actively engaged in the Kotahi community. We meet regularly to work on the project. If you would like to join us then email us at community@kotahi.community Warning! : Only kind folks need join!
