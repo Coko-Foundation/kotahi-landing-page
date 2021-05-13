@@ -24,10 +24,6 @@ features:
   - text: Versioning is supported so you can easily check changes to a submission.
     name: Versioning
     avatar: /static/images/uploads/kotahi-versioning.svg
-  - name: Built for innovation
-    text: Kotahi is ready for your innovations and purposely designed to be a highly
-      modular and extensible system. The Kotahi community welcomes innovators!
-    avatar: /static/images/uploads/kotahi-innovation.svg
   - name: Realtime updates and chat
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
@@ -37,6 +33,10 @@ features:
       or like! Yours, forever.
     name: Open Source
     avatar: /static/images/uploads/kotahi-opensource-2.svg
-Whitepaper: More information coming soon!
+  - name: Built for innovation
+    text: Kotahi is ready for your innovations and purposely designed to be a highly
+      modular and extensible system. The Kotahi community welcomes innovators!
+    avatar: /static/images/uploads/kotahi-innovation.svg
+Whitepaper: For more information contact adam@coko.foundation
 ---
-The following features are built into Kotahi 1.0. To see your feature ideas added to Kotahi join the Kotahi community! Hello
+The following features are built into Kotahi 1.0. To see your feature ideas added to Kotahi join the Kotahi community!
