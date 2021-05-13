@@ -8,4 +8,6 @@ Manage the submission, review, and publication of all sorts of publications from
 
 Configure workflow to meet you needs! 
 
-Kotahi is 100% open source. The modern scholarly publishing system built for accelerating publishing, and stimulating innovation.
+100% open source. 
+
+Built for accelerating publishing, and stimulating innovation.
