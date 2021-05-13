@@ -98,6 +98,15 @@ person:
       Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
     top: 0
     left: 0
+  - name: Hannah Drury
+    avatar: /static/images/uploads/qdtlzxal_400x400.jpeg
+    text: >-
+      Technical Advisor
+
+
+      Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
+    top: 0
+    left: 0
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-color.png
