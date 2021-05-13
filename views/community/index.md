@@ -124,7 +124,7 @@ person:
       Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
     avatar: /static/images/uploads/image001-3-.jpg
     top: 0
-    left: 1
+    left: 0
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-color.png
