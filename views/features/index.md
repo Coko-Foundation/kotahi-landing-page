@@ -18,7 +18,9 @@ features:
       and various adapters are available for DB integrations.
     name: Ready to Integrate
     avatar: /static/images/uploads/kotahi-api-ready.svg
-  - text: Edit or author articles in the browser!
+  - text: Edit or author articles in the browser! Kotahi uses the state fo the art
+      Wax web-based word processor. Track Changes, annotations, math, grammar
+      checks etc all supported!
     name: Edit articles in the browser
     avatar: /static/images/uploads/kotahi-edit-browser.svg
   - text: Versioning is supported so you can easily check changes to a submission.
