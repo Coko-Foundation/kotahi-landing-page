@@ -151,7 +151,7 @@ person:
       Kotahi Publishing Services Advisor
 
       Venu Prasad Menon  is the COO of Amnet Systems.
-    avatar: /static/images/uploads/venu.jpeg
+    avatar: /static/images/uploads/venu.png
     top: -20
     left: 0
   - name: Yannis Barlas (Greece)
