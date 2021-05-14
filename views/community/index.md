@@ -38,10 +38,10 @@ person:
     avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
-  - name: Ben Whitemore (New Zealand)
+  - name: Ben Whitmore (New Zealand)
     avatar: /static/images/uploads/ben-suit-20201006-retouched.jpg
     text: >-
-      Kotahi LEad Developer 
+      Kotahi Lead Developer 
 
 
       Ben has a background in document automation using machine categorization, natural language processing and similarity detection.
@@ -57,14 +57,12 @@ person:
     top: 0
     left: 0
   - name: Gayathri Doraiswami (India)
-    avatar: /static/images/uploads/img_20210131_153313_5.jpg
-    text: Kotahi Technical Advisor Gayathri is the Senior Vice President -
-      Technology & Digital Transformation. An Information Technology Leader with
-      23 years of strategic leadership experience in innovation and digital
-      transformation with deep experience building SaaS solutions & workflows
-      for Publishing domain for global clients across US, Europe, UK. Gayathri
-      is responsible for Overall Technology Strategy & Digital Transformation at
-      Enerji group of companies.
+    avatar: /static/images/uploads/g3.jpeg
+    text: >-
+      Kotahi Technical Advisor 
+
+
+      Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems. An Information Technology Leader with 23 years of strategic leadership and over a decade experience building SaaS solutions & workflows for the Publishing domain delivering disruptive solutions for global clients across US, Europe, and the UK.
     top: 0
     left: 0
   - name: Dione Mentis (South Africa)
@@ -123,11 +121,10 @@ person:
     left: 0
   - name: Ryan Dix-Peek (South Africa)
     avatar: /static/images/uploads/ryandix-peek_profile.png
-    text: >-
+    text: |-
       Kotahi Project Manager
 
-
-      Ryan joins Coko with 10 years experience in edtech, creating content and enhacing learner management systems.
+      Something about Ryan.
     top: 0
     left: 5
   - name: Sidorela Uku (Albania)
