@@ -57,7 +57,7 @@ person:
     top: 0
     left: 0
   - name: Gayathri Doraiswami (India)
-    avatar: /static/images/uploads/g3.jpeg
+    avatar: /static/images/uploads/img_20210131_153313_5.jpg
     text: >-
       Kotahi Technical Advisor 
 
