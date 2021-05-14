@@ -1,8 +1,8 @@
 {
   "siteName": "Kotahi",
-  "Description": "The Modern Journal Publishing Platform",
+  "Description": "The Modern Scholarly Publishing Platform",
   "colorlogo": "Red",
-  "Footer": "Kotahi is a [Coko](https://coko.foundation/) community project.",
-  "Authors": "Coko foundation",
-  "Keywords": "The Modern Journal Publishing Platform"
+  "Footer": "Kotahi is a [Coko community project](https://coko.foundation/).",
+  "Authors": "Coko Foundation",
+  "Keywords": "The Modern Scholarly Publishing Platform"
 }
