@@ -147,10 +147,21 @@ person:
     left: 0
   - name: Ben Whitemore (New Zealand)
     avatar: /static/images/uploads/ben-suit-20201006-retouched.jpg
-    text: Ben has a background in document automation using machine categorization,
-      natural language processing and similarity detection
+    text: >-
+      Kotahi LEad Developer 
+
+
+      Ben has a background in document automation using machine categorization, natural language processing and similarity detection.
     top: 0
     left: 0
+  - name: Ryan Dix-Peek (South Africa)
+    avatar: /static/images/uploads/ryandix-peek_profile.png
+    text: |-
+      Kotahi Project Manager
+
+      Something about Ryan.
+    top: 0
+    left: 5
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-white.png
