@@ -57,7 +57,7 @@ person:
     top: 0
     left: 0
   - name: Gayathri Doraiswami (India)
-    avatar: /static/images/uploads/g3.jpeg
+    avatar: /static/images/uploads/img_20210131_153313_5.jpg
     text: Kotahi Technical Advisor Gayathri is the Senior Vice President -
       Technology & Digital Transformation. An Information Technology Leader with
       23 years of strategic leadership experience in innovation and digital
