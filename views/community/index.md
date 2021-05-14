@@ -58,11 +58,13 @@ person:
     left: 0
   - name: Gayathri Doraiswami (India)
     avatar: /static/images/uploads/g3.jpeg
-    text: >-
-      Kotahi Technical Advisor 
-
-
-      Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems. An Information Technology Leader with 23 years of strategic leadership and over a decade experience building SaaS solutions & workflows for the Publishing domain delivering disruptive solutions for global clients across US, Europe, and the UK.
+    text: Kotahi Technical Advisor Gayathri is the Senior Vice President -
+      Technology & Digital Transformation. An Information Technology Leader with
+      23 years of strategic leadership experience in innovation and digital
+      transformation with deep experience building SaaS solutions & workflows
+      for Publishing domain for global clients across US, Europe, UK. Gayathri
+      is responsible for Overall Technology Strategy & Digital Transformation at
+      Enerji group of companies.
     top: 0
     left: 0
   - name: Dione Mentis (South Africa)
