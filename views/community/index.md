@@ -168,5 +168,7 @@ sponsors:
     logo: /static/images/uploads/horizontal-white.png
   - name: Amnet Systems
     logo: /static/images/uploads/kotahi-logo-white.svg
+  - name: "Eko-Konnect "
+    logo: /static/images/uploads/eko-konnect_logo_final.jpeg
 ---
 Welcome to the Kotahi community. Below are some of the community members that are actively engaged in the Kotahi community. We meet regularly to work on the project. If you would like to join us then email us at community@kotahi.community Warning! : Only kind folks need join!
