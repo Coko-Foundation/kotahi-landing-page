@@ -101,6 +101,15 @@ person:
       Giannis has been a software engineer with over 10 years of experience in building web applications. Currently, he is the lead developer on the NCBI project and he enjoys using his skills to contribute to the exciting technological advances that happen every day at Coko. His passion for open source made him be involved and contributed to most of Coko's projects.
     top: 0
     left: 0
+  - name: Julien Taquet (France)
+    avatar: /static/images/uploads/julien.jpg
+    text: >-
+      Kotahi Designer
+
+
+      Julien is one of those designers who like to help others design their own things. After 10 years in the publishing world, sometimes he helps with his keyboard, sometimes with his ukulele.
+    top: 0
+    left: 0
   - name: Omo Oaiya (Nigeria)
     text: >-
       Kotahi Publishing Advisor 
@@ -110,6 +119,15 @@ person:
     avatar: /static/images/uploads/image001-3-.jpg
     top: -20
     left: 0
+  - name: "Owen Iyoha (Nigeria) "
+    avatar: /static/images/uploads/oweniyoha.jpeg
+    text: >-
+      Kotahi Publishing Advisor
+
+
+      Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
+    top: 0
+    left: -1
   - name: Paul Shannon (UK)
     avatar: /static/images/uploads/paul-shannon.jpeg
     text: >-
@@ -148,11 +166,11 @@ person:
     left: 0
   - name: Venu Prasad Menon (India)
     text: >-
-      Kotahi Publishing Advisor
+      Kotahi Publishing Services Advisor
 
 
-      Head of Publishing Services & Solutions of Amnet Systems.  Seasoned techno commercial professional with more than 2 decades of experience in the content solutions domain spanning education, publishing, eLearning, right shoring, and across all aspects of content right from creation to delivery across multiple mediums. Extensive experience on AI, cloud infrastructure, and legal analytics over the last decade and has presented a few projects, papers that have been featured in international publications. Venu has in depth understanding of the digital convergence, disruption and transmedia domains, and has built award winning products, solutions, and frameworks. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
-    avatar: /static/images/uploads/venucoko.jpg
+      Head of Publishing Services & Solutions of Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience in the content solutions domain spanning education, publishing, eLearning and more. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
+    avatar: /static/images/uploads/index2.jpeg
     top: -20
     left: 0
   - name: Yannis Barlas (Greece)
@@ -164,24 +182,6 @@ person:
       Yannis has many years experience developing full stack applications. Yannis is working on the rapid and robust development of front-end components for PubSweet including those used by the Editoria and micropublication.org platforms.
     top: 0
     left: 0
-  - name: Julien Taquet (France)
-    avatar: /static/images/uploads/julien.jpg
-    text: >-
-      Kotahi Designer
-
-
-      Julien is one of those designers who like to help others design their own things. After 10 years in the publishing world, sometimes he helps with his keyboard, sometimes with his ukulele.
-    top: 0
-    left: 0
-  - name: "Owen Iyoha (Nigeria) "
-    avatar: /static/images/uploads/oweniyoha.jpeg
-    text: >-
-      Kotahi Publishing Advisor
-
-
-      Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
-    top: 0
-    left: -1
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-white.png
