@@ -127,7 +127,7 @@ person:
       Kotahi Project Manager
 
 
-      Ryan joined Coko as a Project Manager with 10 years of experience in edtech, creating content and enhacing learner management systems.
+      Ryan joins Coko with 10 years experience in edtech, creating content and enhacing learner management systems.
     top: 0
     left: 5
   - name: Sidorela Uku (Albania)
