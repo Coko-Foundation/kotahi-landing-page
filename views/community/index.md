@@ -53,7 +53,7 @@ person:
       Kotahi Technical Advisor 
 
 
-      Gayathri is the Senior Vice President - Technology & Digital Transformation. An Information Technology Leader with 23 years of strategic leadership experience in innovation, digital transformation, business development, client relationship management and delivery management. She is responsible for Overall Technology Strategy  & Digital Transformation at Enerji group with more than a decade experience building SaaS solutions & workflows for Publishing domain delivering disruptive solutions for global clients across US, Europe, UK helping customers with business transformation goals, workflows and process innovation.
+      Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems. An Information Technology Leader with 23 years of strategic leadership and over a decade experience building SaaS solutions & workflows for the Publishing domain delivering disruptive solutions for global clients across US, Europe, and the UK.
     top: 0
     left: 0
   - name: Dione Mentis
@@ -72,6 +72,15 @@ person:
 
 
       Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
+    top: 0
+    left: 0
+  - name: John Chodacki
+    text: >-
+      Kotahi Publishing Advisor
+
+
+      Director, University of California Curation Center (UC3) at California Digital Library.
+    avatar: /static/images/uploads/round_head_jc.jpg
     top: 0
     left: 0
   - name: John Kopanas
