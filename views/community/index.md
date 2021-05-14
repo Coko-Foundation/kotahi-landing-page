@@ -148,7 +148,7 @@ person:
     left: 0
   - name: Venu Prasad Menon (India)
     text: >-
-      Kotahi Publishing Services Advisor
+      Kotahi Publishing Advisor
 
 
       Head of Publishing Services & Solutions of Amnet Systems.  Seasoned techno commercial professional with more than 2 decades of experience in the content solutions domain spanning education, publishing, eLearning, right shoring, and across all aspects of content right from creation to delivery across multiple mediums. Extensive experience on AI, cloud infrastructure, and legal analytics over the last decade and has presented a few projects, papers that have been featured in international publications. Venu has in depth understanding of the digital convergence, disruption and transmedia domains, and has built award winning products, solutions, and frameworks. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
@@ -173,6 +173,15 @@ person:
       Julien is one of those designers who like to help others design their own things. After 10 years in the publishing world, sometimes he helps with his keyboard, sometimes with his ukulele.
     top: 0
     left: 0
+  - name: "Owen Iyoha (Nigeria) "
+    avatar: /static/images/uploads/oweniyoha.jpeg
+    text: >-
+      Kotahi Publishing Advisor
+
+
+      Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
+    top: 0
+    left: -1
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-white.png
