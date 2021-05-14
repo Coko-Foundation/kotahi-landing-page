@@ -121,10 +121,11 @@ person:
     left: 0
   - name: Ryan Dix-Peek (South Africa)
     avatar: /static/images/uploads/ryandix-peek_profile.png
-    text: |-
+    text: >-
       Kotahi Project Manager
 
-      Something about Ryan.
+
+      Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems.
     top: 0
     left: 5
   - name: Sidorela Uku (Albania)
@@ -167,5 +168,7 @@ sponsors:
     logo: /static/images/uploads/horizontal-white.png
   - name: Amnet Systems
     logo: /static/images/uploads/kotahi-logo-white.svg
+  - name: "Eko-Konnect "
+    logo: /static/images/uploads/eko-konnect_logo_final.jpeg
 ---
 Welcome to the Kotahi community. Below are some of the community members that are actively engaged in the Kotahi community. We meet regularly to work on the project. If you would like to join us then email us at community@kotahi.community Warning! : Only kind folks need join!
