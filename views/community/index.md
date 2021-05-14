@@ -164,7 +164,7 @@ person:
       Yannis has many years experience developing full stack applications. Yannis is working on the rapid and robust development of front-end components for PubSweet including those used by the Editoria and micropublication.org platforms.
     top: 0
     left: 0
-  - name: "Julien Taquet "
+  - name: Julien Taquet (France)
     avatar: /static/images/uploads/julien.jpg
     text: >-
       Kotahi Designer
