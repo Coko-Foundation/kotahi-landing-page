@@ -38,6 +38,15 @@ person:
     avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
+  - name: Ben Whitemore (New Zealand)
+    avatar: /static/images/uploads/ben-suit-20201006-retouched.jpg
+    text: >-
+      Kotahi LEad Developer 
+
+
+      Ben has a background in document automation using machine categorization, natural language processing and similarity detection.
+    top: 0
+    left: 0
   - name: Dan Morgan (USA)
     avatar: /static/images/uploads/l1030225.jpg
     text: >-
@@ -110,6 +119,14 @@ person:
       Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
     top: 0
     left: 0
+  - name: Ryan Dix-Peek (South Africa)
+    avatar: /static/images/uploads/ryandix-peek_profile.png
+    text: |-
+      Kotahi Project Manager
+
+      Something about Ryan.
+    top: 0
+    left: 5
   - name: Sidorela Uku (Albania)
     avatar: /static/images/uploads/sidorelauku-500x500.jpg
     text: >-
@@ -145,23 +162,6 @@ person:
       Yannis has many years experience developing full stack applications. Yannis is working on the rapid and robust development of front-end components for PubSweet including those used by the Editoria and micropublication.org platforms.
     top: 0
     left: 0
-  - name: Ben Whitemore (New Zealand)
-    avatar: /static/images/uploads/ben-suit-20201006-retouched.jpg
-    text: >-
-      Kotahi LEad Developer 
-
-
-      Ben has a background in document automation using machine categorization, natural language processing and similarity detection.
-    top: 0
-    left: 0
-  - name: Ryan Dix-Peek (South Africa)
-    avatar: /static/images/uploads/ryandix-peek_profile.png
-    text: |-
-      Kotahi Project Manager
-
-      Something about Ryan.
-    top: 0
-    left: 5
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-white.png
