@@ -89,7 +89,7 @@ person:
 
 
       Director, University of California Curation Center (UC3) at California Digital Library.
-    avatar: /static/images/uploads/round_head_jc.jpg
+    avatar: /static/images/uploads/index3.jpeg
     top: 0
     left: 0
   - name: John Kopanas (Greece)
@@ -116,11 +116,11 @@ person:
 
 
       Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
-    avatar: /static/images/uploads/image001-3-.jpg
+    avatar: /static/images/uploads/index4.jpeg
     top: -20
     left: 0
   - name: "Owen Iyoha (Nigeria) "
-    avatar: /static/images/uploads/oweniyoha.jpeg
+    avatar: /static/images/uploads/index5.jpeg
     text: >-
       Kotahi Publishing Advisor
 
