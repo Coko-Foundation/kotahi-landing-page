@@ -147,11 +147,12 @@ person:
     top: 0
     left: 0
   - name: Venu Prasad Menon (India)
-    text: |-
+    text: >-
       Kotahi Publishing Services Advisor
 
-      Venu Prasad Menon  is the COO of Amnet Systems.
-    avatar: /static/images/uploads/venu.jpeg
+
+      Head of Publishing Services & Solutions of Amnet Systems.  Seasoned techno commercial professional with more than 2 decades of experience in the content solutions domain spanning education, publishing, eLearning, right shoring, and across all aspects of content right from creation to delivery across multiple mediums. Extensive experience on AI, cloud infrastructure, and legal analytics over the last decade and has presented a few projects, papers that have been featured in international publications. Venu has in depth understanding of the digital convergence, disruption and transmedia domains, and has built award winning products, solutions, and frameworks. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
+    avatar: /static/images/uploads/venucoko.jpg
     top: -20
     left: 0
   - name: Yannis Barlas (Greece)
@@ -161,6 +162,15 @@ person:
 
 
       Yannis has many years experience developing full stack applications. Yannis is working on the rapid and robust development of front-end components for PubSweet including those used by the Editoria and micropublication.org platforms.
+    top: 0
+    left: 0
+  - name: Julien Taquet (France)
+    avatar: /static/images/uploads/julien.jpg
+    text: >-
+      Kotahi Designer
+
+
+      Julien is one of those designers who like to help others design their own things. After 10 years in the publishing world, sometimes he helps with his keyboard, sometimes with his ukulele.
     top: 0
     left: 0
 sponsors:
