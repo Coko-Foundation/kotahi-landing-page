@@ -121,10 +121,11 @@ person:
     left: 0
   - name: Ryan Dix-Peek (South Africa)
     avatar: /static/images/uploads/ryandix-peek_profile.png
-    text: |-
+    text: >-
       Kotahi Project Manager
 
-      Something about Ryan.
+
+      Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems.
     top: 0
     left: 5
   - name: Sidorela Uku (Albania)
