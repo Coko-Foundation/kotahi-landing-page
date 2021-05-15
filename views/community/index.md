@@ -154,14 +154,6 @@ person:
       Ben has a background in document automation using machine categorization, natural language processing and similarity detection. Ben is Cokos lead developer for Kotahi.
     top: 0
     left: 0
-  - name: John Kopanas (Greece)
-    avatar: /static/images/uploads/giannis.jpg
-    text: |-
-      Kotahi Developer
-
-      Giannis is a Coko developer and has spent many months working on Kotahi.
-    top: 0
-    left: 0
   - name: Yannis Barlas (Greece)
     avatar: /static/images/uploads/yannis-r.jpg
     text: |-
