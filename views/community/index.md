@@ -30,7 +30,7 @@ person:
     top: 0
     left: 0
   - name: Hannah Drury (UK)
-    avatar: /static/images/uploads/qdtlzxal_400x400.jpeg
+    avatar: /static/images/uploads/hd.jpeg
     text: >-
       Kotahi Technical Advisor 
 
