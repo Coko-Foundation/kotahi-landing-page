@@ -125,7 +125,7 @@ person:
       Kotahi Project Manager
 
 
-      Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems.
+      Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems. Ryan leads the project management of Kotahi.
     top: 0
     left: 0
   - name: Agathe Baëz (France)
@@ -134,7 +134,7 @@ person:
       Kotahi Designer 
 
 
-      Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web langages to design digital and printed publications.
+      Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web languages to design digital and printed publications. Agathe designed the wonderful Kotahi logo.
     top: 0
     left: 0
   - name: Ben Whitmore (New Zealand)
@@ -143,16 +143,15 @@ person:
       Kotahi Lead Developer 
 
 
-      Ben has a background in document automation using machine categorization, natural language processing and similarity detection.
+      Ben has a background in document automation using machine categorization, natural language processing and similarity detection. Ben is Cokos lead developer for Kotahi.
     top: 0
     left: 0
   - name: John Kopanas (Greece)
     avatar: /static/images/uploads/giannis.jpg
-    text: >-
+    text: |-
       Kotahi Developer
 
-
-      Giannis has been a software engineer with over 10 years of experience in building web applications. Currently, he is the lead developer on the NCBI project and he enjoys using his skills to contribute to the exciting technological advances that happen every day at Coko. His passion for open source made him be involved and contributed to most of Coko's projects.
+      Giannis is a Coko developer and has spent many months working on Kotahi.
     top: 0
     left: 0
   - name: Julien Taquet (France)
@@ -161,16 +160,15 @@ person:
       Kotahi Designer
 
 
-      Julien is one of those designers who like to help others design their own things. After 10 years in the publishing world, sometimes he helps with his keyboard, sometimes with his ukulele.
+      Julien is one of those designers who likes to help others design their own things. CSS Pagedmedia and pagedjs guru.
     top: 5
     left: 0
   - name: Sidorela Uku (Albania)
     avatar: /static/images/uploads/sidorelauku-500x500.jpg
-    text: >-
+    text: |-
       Kotahi QA Engineer 
 
-
-      Sidorela is a front-end developer and really passionate about open source projects and open knowledge, contributing for more than 4 years to open source projects such as Wikipedia, OpenStreetMap and Nextcloud. Sidorela is working with Danjela from our new Albanian office.
+      Cokos talented QA Engineer.
     top: 0
     left: 0
   - name: Manu Vazquez (France)
@@ -178,17 +176,16 @@ person:
       Kotahi Designer 
 
 
-      Manu is a designer based in the South of France. He uses to work with web langages either for online or print creation.
+      Manu is a designer based in the South of France. He uses to work with web languages either for online or print creation.
     avatar: /static/images/uploads/manu.jpg
     top: 0
     left: 0
   - name: Yannis Barlas (Greece)
     avatar: /static/images/uploads/yannis-r.jpg
-    text: >-
+    text: |-
       Kotahi Developer
 
-
-      Yannis has many years experience developing full stack applications. Yannis is working on the rapid and robust development of front-end components for PubSweet including those used by the Editoria and micropublication.org platforms.
+      Cokos Lead Developer.
     top: 0
     left: 0
 sponsors:
