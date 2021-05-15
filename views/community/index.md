@@ -12,7 +12,7 @@ person:
     top: 0
     left: 0
   - name: Dione Mentis (South Africa)
-    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
+    avatar: /static/images/uploads/dione-mentis.jpg
     text: >-
       Kotahi Technical Advisor 
 
