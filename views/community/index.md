@@ -75,7 +75,7 @@ person:
     top: 0
     left: -1
   - name: Alison McGonagle-O'Connell (USA)
-    avatar: /static/images/uploads/alisonpic-505x500.png
+    avatar: /static/images/uploads/a2.png
     text: >-
       Kotahi Publishing Advisor  
 
