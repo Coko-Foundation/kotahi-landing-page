@@ -11,6 +11,15 @@ person:
       Adam is the Coko Founder Manager and has worked in publishing for the past 14 years.
     top: 0
     left: 0
+  - name: Dione Mentis (South Africa)
+    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
+    text: >-
+      Kotahi Technical Advisor 
+
+
+      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
+    top: 0
+    left: 0
   - name: Paul Shannon (UK)
     avatar: /static/images/uploads/paul-shannon.jpeg
     text: >-
@@ -99,15 +108,6 @@ person:
 
       Director, University of California Curation Center (UC3) at California Digital Library.
     avatar: /static/images/uploads/index3.jpeg
-    top: 0
-    left: 0
-  - name: Dione Mentis (South Africa)
-    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
-    text: >-
-      Kotahi Technical Advisor 
-
-
-      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
     top: 0
     left: 0
   - name: Ryan Dix-Peek (South Africa)
