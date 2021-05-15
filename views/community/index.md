@@ -63,7 +63,7 @@ person:
 
       Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
     avatar: /static/images/uploads/index4.jpeg
-    top: 0
+    top: 10
     left: 0
   - name: "Owen Iyoha (Nigeria) "
     avatar: /static/images/uploads/index5.jpeg
@@ -108,7 +108,7 @@ person:
 
       Director, University of California Curation Center (UC3) at California Digital Library.
     avatar: /static/images/uploads/index3.jpeg
-    top: 0
+    top: 20
     left: 0
   - name: Ryan Dix-Peek (South Africa)
     avatar: /static/images/uploads/ryandix-peek_profile.png
@@ -118,7 +118,7 @@ person:
 
       Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems.
     top: 0
-    left: 5
+    left: 0
   - name: Agathe Baëz (France)
     avatar: /static/images/uploads/agathe.jpg
     text: >-
