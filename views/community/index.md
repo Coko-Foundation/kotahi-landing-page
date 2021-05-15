@@ -68,7 +68,7 @@ person:
   - name: "Owen Iyoha (Nigeria) "
     avatar: /static/images/uploads/index5.jpeg
     text: >-
-      Kotahi Publishing Advisor
+      Kotahi Technical Advisor
 
 
       Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
