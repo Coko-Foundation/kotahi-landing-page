@@ -17,7 +17,7 @@ person:
       Kotahi Technical Advisor 
 
 
-      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
+      Dione is the Coko Technical Manager with a keen interest in optimising open-access production workflows and content development.
     top: 0
     left: 0
   - name: Paul Shannon (UK)
