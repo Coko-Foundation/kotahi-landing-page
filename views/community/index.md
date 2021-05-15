@@ -101,12 +101,12 @@ person:
     avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
-  - name: Jure Triglav
+  - name: Jure Triglav (Slovenia)
     text: >-
       Kotahi Technical Advisor
 
 
-      Jure wrote Cokos PubSweet framework and devoed many months to Kotahi development.
+      Jure wrote Cokos PubSweet framework and devoted many months to Kotahi development.
     top: 0
     left: 0
     avatar: /static/images/uploads/square.jpg
