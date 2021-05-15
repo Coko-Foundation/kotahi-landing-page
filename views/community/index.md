@@ -124,7 +124,7 @@ person:
     text: |-
       Kotahi QA Engineer 
 
-      Cokos talented QA Engineer.
+      Coko's talented QA Engineer.
     top: 0
     left: 0
   - name: Ryan Dix-Peek (South Africa)
