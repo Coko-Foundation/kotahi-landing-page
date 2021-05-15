@@ -101,6 +101,15 @@ person:
     avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
+  - name: Agathe Baëz (France)
+    avatar: /static/images/uploads/agathe.jpg
+    text: >-
+      Kotahi Designer 
+
+
+      Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web languages to design digital and printed publications. Agathe designed the wonderful Kotahi logo.
+    top: 0
+    left: 0
   - name: Jure Triglav (Slovenia)
     text: >-
       Kotahi Technical Advisor
@@ -134,15 +143,6 @@ person:
 
 
       Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems. Ryan leads the project management of Kotahi.
-    top: 0
-    left: 0
-  - name: Agathe Baëz (France)
-    avatar: /static/images/uploads/agathe.jpg
-    text: >-
-      Kotahi Designer 
-
-
-      Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web languages to design digital and printed publications. Agathe designed the wonderful Kotahi logo.
     top: 0
     left: 0
   - name: Ben Whitmore (New Zealand)
