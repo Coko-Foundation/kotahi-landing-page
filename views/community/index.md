@@ -162,24 +162,6 @@ person:
       Giannis is a Coko developer and has spent many months working on Kotahi.
     top: 0
     left: 0
-  - name: Julien Taquet (France)
-    avatar: /static/images/uploads/julien.jpg
-    text: >-
-      Kotahi Designer
-
-
-      Julien is one of those designers who likes to help others design their own things. CSS Pagedmedia and pagedjs guru.
-    top: 5
-    left: 0
-  - name: Manu Vazquez (France)
-    text: >-
-      Kotahi Designer 
-
-
-      Manu is a designer based in the South of France. He uses to work with web languages either for online or print creation.
-    avatar: /static/images/uploads/manu.jpg
-    top: 0
-    left: 0
   - name: Yannis Barlas (Greece)
     avatar: /static/images/uploads/yannis-r.jpg
     text: |-
