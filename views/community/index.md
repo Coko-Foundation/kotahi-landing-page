@@ -11,67 +11,13 @@ person:
       Adam is the Coko Founder Manager and has worked in publishing for the past 14 years.
     top: 0
     left: 0
-  - name: Agathe Baëz (France)
-    avatar: /static/images/uploads/agathe.jpg
+  - name: Paul Shannon (UK)
+    avatar: /static/images/uploads/paul-shannon.jpeg
     text: >-
-      Kotahi Designer 
+      Kotahi Technical Advisor  
 
 
-      Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web langages to design digital and printed publications.
-    top: 0
-    left: 0
-  - name: Alison McGonagle-O'Connell (USA)
-    avatar: /static/images/uploads/alisonpic-505x500.png
-    text: >-
-      Kotahi Publishing Advisor  
-
-
-      Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
-    top: 0
-    left: 0
-  - name: Andrew Smeall (UK/USA)
-    text: >-
-      Kotahi Technical Advisor 
-
-
-      Andrew Smeall is the Chief Strategy Officer at Hindawi Limited, an open access journal publisher. He has led a variety of growth and technology projects for Hindawi, including the development of Phenom, a free and open source journal publishing platform.
-    avatar: /static/images/uploads/andrew.jpeg
-    top: 0
-    left: 0
-  - name: Ben Whitmore (New Zealand)
-    avatar: /static/images/uploads/ben-suit-20201006-retouched.jpg
-    text: >-
-      Kotahi Lead Developer 
-
-
-      Ben has a background in document automation using machine categorization, natural language processing and similarity detection.
-    top: 0
-    left: 0
-  - name: Dan Morgan (USA)
-    avatar: /static/images/uploads/l1030225.jpg
-    text: >-
-      Kotahi Publishing Advisor 
-
-
-      Dan has worked in scholarly publishing and open science for 18+ years and is currently Director of Communications & Community Relations at PLOS. He is dedicated to simple and effective communication (see bio <https://www.djjmorgan.com/blog/workbio>).
-    top: 0
-    left: 0
-  - name: Gayathri Doraiswami (India)
-    avatar: /static/images/uploads/img_20210131_153313_5.jpg
-    text: >-
-      Kotahi Technical Advisor 
-
-
-      Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems. An Information Technology Leader with 23 years of strategic leadership and over a decade experience building SaaS solutions & workflows for the Publishing domain delivering disruptive solutions for global clients across US, Europe, and the UK.
-    top: 0
-    left: 0
-  - name: Dione Mentis (South Africa)
-    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
-    text: >-
-      Kotahi Technical Advisor 
-
-
-      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
+      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
     top: 0
     left: 0
   - name: Hannah Drury (UK)
@@ -83,6 +29,69 @@ person:
       Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
     top: 0
     left: 0
+  - name: Alison McGonagle-O'Connell (USA)
+    avatar: /static/images/uploads/alisonpic-505x500.png
+    text: >-
+      Kotahi Publishing Advisor  
+
+
+      Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
+    top: 0
+    left: 0
+  - name: Gayathri Doraiswami (India)
+    avatar: /static/images/uploads/img_20210131_153313_5.jpg
+    text: >-
+      Kotahi Technical Advisor 
+
+
+      Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems. An Information Technology Leader with 23 years of strategic leadership and over a decade experience building SaaS solutions & workflows for the Publishing domain delivering disruptive solutions for global clients across US, Europe, and the UK.
+    top: 0
+    left: 0
+  - name: Venu Prasad Menon (India)
+    text: >-
+      Kotahi Publishing Services Advisor
+
+
+      Head of Publishing Services & Solutions of Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience in the content solutions domain spanning education, publishing, eLearning and more. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
+    avatar: /static/images/uploads/index2.jpeg
+    top: -20
+    left: 0
+  - name: Omo Oaiya (Nigeria)
+    text: >-
+      Kotahi Publishing Advisor 
+
+
+      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
+    avatar: /static/images/uploads/index4.jpeg
+    top: 0
+    left: 0
+  - name: "Owen Iyoha (Nigeria) "
+    avatar: /static/images/uploads/index5.jpeg
+    text: >-
+      Kotahi Publishing Advisor
+
+
+      Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
+    top: 0
+    left: -1
+  - name: Dan Morgan (USA)
+    avatar: /static/images/uploads/l1030225.jpg
+    text: >-
+      Kotahi Publishing Advisor 
+
+
+      Dan has worked in scholarly publishing and open science for 18+ years and is currently Director of Communications & Community Relations at PLOS. He is dedicated to simple and effective communication (see bio <https://www.djjmorgan.com/blog/workbio>).
+    top: 0
+    left: 0
+  - name: Andrew Smeall (UK/USA)
+    text: >-
+      Kotahi Technical Advisor 
+
+
+      Andrew Smeall is the Chief Strategy Officer at Hindawi Limited, an open access journal publisher. He has led a variety of growth and technology projects for Hindawi, including the development of Phenom, a free and open source journal publishing platform.
+    avatar: /static/images/uploads/andrew.jpeg
+    top: 0
+    left: 0
   - name: John Chodacki (USA)
     text: >-
       Kotahi Publishing Advisor
@@ -90,6 +99,42 @@ person:
 
       Director, University of California Curation Center (UC3) at California Digital Library.
     avatar: /static/images/uploads/index3.jpeg
+    top: 0
+    left: 0
+  - name: Dione Mentis (South Africa)
+    avatar: /static/images/uploads/dione-print-bw-500x500.jpg
+    text: >-
+      Kotahi Technical Advisor 
+
+
+      Dione has been a publishing consultant for over 10 years experience in the industry. Her expertise lies in educational content production, particularly digital-first, multi-format books. She joins Coko as our Technical Manager with a keen interest in optimising open-access production workflows and content development.
+    top: 0
+    left: 0
+  - name: Ryan Dix-Peek (South Africa)
+    avatar: /static/images/uploads/ryandix-peek_profile.png
+    text: >-
+      Kotahi Project Manager
+
+
+      Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems.
+    top: 0
+    left: 5
+  - name: Agathe Baëz (France)
+    avatar: /static/images/uploads/agathe.jpg
+    text: >-
+      Kotahi Designer 
+
+
+      Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web langages to design digital and printed publications.
+    top: 0
+    left: 0
+  - name: Ben Whitmore (New Zealand)
+    avatar: /static/images/uploads/ben-suit-20201006-retouched.jpg
+    text: >-
+      Kotahi Lead Developer 
+
+
+      Ben has a background in document automation using machine categorization, natural language processing and similarity detection.
     top: 0
     left: 0
   - name: John Kopanas (Greece)
@@ -110,42 +155,6 @@ person:
       Julien is one of those designers who like to help others design their own things. After 10 years in the publishing world, sometimes he helps with his keyboard, sometimes with his ukulele.
     top: 0
     left: 0
-  - name: Omo Oaiya (Nigeria)
-    text: >-
-      Kotahi Publishing Advisor 
-
-
-      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
-    avatar: /static/images/uploads/index4.jpeg
-    top: 0
-    left: 0
-  - name: "Owen Iyoha (Nigeria) "
-    avatar: /static/images/uploads/index5.jpeg
-    text: >-
-      Kotahi Publishing Advisor
-
-
-      Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
-    top: 0
-    left: -1
-  - name: Paul Shannon (UK)
-    avatar: /static/images/uploads/paul-shannon.jpeg
-    text: >-
-      Kotahi Technical Advisor  
-
-
-      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
-    top: 0
-    left: 0
-  - name: Ryan Dix-Peek (South Africa)
-    avatar: /static/images/uploads/ryandix-peek_profile.png
-    text: >-
-      Kotahi Project Manager
-
-
-      Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems.
-    top: 0
-    left: 5
   - name: Sidorela Uku (Albania)
     avatar: /static/images/uploads/sidorelauku-500x500.jpg
     text: >-
@@ -163,15 +172,6 @@ person:
       Manu is a designer based in the South of France. He uses to work with web langages either for online or print creation.
     avatar: /static/images/uploads/manu.jpg
     top: 0
-    left: 0
-  - name: Venu Prasad Menon (India)
-    text: >-
-      Kotahi Publishing Services Advisor
-
-
-      Head of Publishing Services & Solutions of Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience in the content solutions domain spanning education, publishing, eLearning and more. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
-    avatar: /static/images/uploads/index2.jpeg
-    top: -20
     left: 0
   - name: Yannis Barlas (Greece)
     avatar: /static/images/uploads/yannis-r.jpg
