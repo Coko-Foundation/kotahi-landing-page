@@ -101,6 +101,15 @@ person:
     avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
+  - name: Jure Triglav
+    text: >-
+      Kotahi Technical Advisor
+
+
+      Jure wrote Cokos PubSweet framework and devoed many months to Kotahi development.
+    top: 0
+    left: 0
+    avatar: /static/images/uploads/square.jpg
   - name: John Chodacki (USA)
     text: >-
       Kotahi Publishing Advisor
@@ -182,15 +191,6 @@ person:
       Yannis has many years experience developing full stack applications. Yannis is working on the rapid and robust development of front-end components for PubSweet including those used by the Editoria and micropublication.org platforms.
     top: 0
     left: 0
-  - name: Jure Triglav
-    text: >-
-      Kotahi Technical Advisor
-
-
-      Jure wrote Cokos PubSweet framework and devoed many months to Kotahi development.
-    top: 0
-    left: 0
-    avatar: /static/images/uploads/square.jpg
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-white.png
