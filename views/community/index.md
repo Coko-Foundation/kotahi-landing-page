@@ -3,7 +3,7 @@ layout: community.njk
 title: Community
 person:
   - name: Adam Hyde (New Zealand)
-    avatar: /static/images/uploads/adam.png
+    avatar: /static/images/uploads/adam2.png
     text: >-
       Kotahi Community Facilitator
 
