@@ -110,14 +110,6 @@ person:
     top: 0
     left: 0
     avatar: /static/images/uploads/square.jpg
-  - name: Sidorela Uku (Albania)
-    avatar: /static/images/uploads/sidorelauku-500x500.jpg
-    text: |-
-      Kotahi QA Engineer 
-
-      Cokos talented QA Engineer.
-    top: 0
-    left: 0
   - name: John Chodacki (USA)
     text: >-
       Kotahi Publishing Advisor
@@ -125,6 +117,14 @@ person:
 
       Director, University of California Curation Center (UC3) at California Digital Library.
     avatar: /static/images/uploads/index3.jpeg
+    top: 0
+    left: 0
+  - name: Sidorela Uku (Albania)
+    avatar: /static/images/uploads/sidorelauku-500x500.jpg
+    text: |-
+      Kotahi QA Engineer 
+
+      Cokos talented QA Engineer.
     top: 0
     left: 0
   - name: Ryan Dix-Peek (South Africa)
