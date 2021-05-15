@@ -110,6 +110,14 @@ person:
     top: 0
     left: 0
     avatar: /static/images/uploads/square.jpg
+  - name: Sidorela Uku (Albania)
+    avatar: /static/images/uploads/sidorelauku-500x500.jpg
+    text: |-
+      Kotahi QA Engineer 
+
+      Cokos talented QA Engineer.
+    top: 0
+    left: 0
   - name: John Chodacki (USA)
     text: >-
       Kotahi Publishing Advisor
@@ -162,14 +170,6 @@ person:
 
       Julien is one of those designers who likes to help others design their own things. CSS Pagedmedia and pagedjs guru.
     top: 5
-    left: 0
-  - name: Sidorela Uku (Albania)
-    avatar: /static/images/uploads/sidorelauku-500x500.jpg
-    text: |-
-      Kotahi QA Engineer 
-
-      Cokos talented QA Engineer.
-    top: 0
     left: 0
   - name: Manu Vazquez (France)
     text: >-
