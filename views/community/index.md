@@ -108,7 +108,7 @@ person:
 
       Director, University of California Curation Center (UC3) at California Digital Library.
     avatar: /static/images/uploads/index3.jpeg
-    top: 20
+    top: 0
     left: 0
   - name: Ryan Dix-Peek (South Africa)
     avatar: /static/images/uploads/ryandix-peek_profile.png
