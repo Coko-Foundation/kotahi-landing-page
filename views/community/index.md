@@ -108,7 +108,7 @@ person:
 
       Director, University of California Curation Center (UC3) at California Digital Library.
     avatar: /static/images/uploads/index3.jpeg
-    top: 20
+    top: 0
     left: 0
   - name: Ryan Dix-Peek (South Africa)
     avatar: /static/images/uploads/ryandix-peek_profile.png
@@ -153,7 +153,7 @@ person:
 
 
       Julien is one of those designers who like to help others design their own things. After 10 years in the publishing world, sometimes he helps with his keyboard, sometimes with his ukulele.
-    top: 0
+    top: 5
     left: 0
   - name: Sidorela Uku (Albania)
     avatar: /static/images/uploads/sidorelauku-500x500.jpg
