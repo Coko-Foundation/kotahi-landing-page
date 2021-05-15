@@ -156,10 +156,11 @@ person:
     left: 0
   - name: Yannis Barlas (Greece)
     avatar: /static/images/uploads/yannis-r.jpg
-    text: |-
+    text: >-
       Kotahi Developer
 
-      Cokos Lead Developer.
+
+      Cokos Lead Developer. Yannis has worked on various parts of Kotahi including upgrading the deployment options.
     top: 0
     left: 0
 sponsors:
