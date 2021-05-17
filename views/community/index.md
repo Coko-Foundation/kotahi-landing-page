@@ -8,7 +8,7 @@ person:
       Kotahi Community Facilitator
 
 
-      Adam is the Coko Founder Manager and has worked in publishing for the past 14 years.
+      Coko Founder and Manager, Adam has worked in publishing for the past 14 years. Adam has also founded Pagedjs, Book Sprints, Booktype, FLOSS Manuals and other projects.
     top: 0
     left: 0
   - name: Dione Mentis (South Africa)
@@ -74,15 +74,6 @@ person:
       Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
     top: 0
     left: -1
-  - name: Redon Skikuli (Albania)
-    text: >-
-      Kotahi Hosting and Deployment Advisor
-
-
-      Redon does business development at [Cloud68.co](http://cloud68.co/). With almost a decade of experience in open source communities, Redon is now focused on helping small and medium teams to host and manage Kotahi as easy as possible.
-    avatar: /static/images/uploads/48024345951_67855a2235_c.jpg
-    top: 0
-    left: 0
   - name: Silva Arapi (Albania)
     text: >-
       Kotahi Hosting and Deployment Advisor
@@ -90,6 +81,15 @@ person:
 
       Silva has been active in the Free Software movement since 2015. Both her professional and volunteer work consist of promoting technological innovation through open standards, open source software and information security. Silva is one of the co-founders of [Cloud68.co](http://cloud68.co/), working to build a sustainable company which makes the use of open source digital infrastructure easy and convenient.
     avatar: /static/images/uploads/silva.jpeg
+    top: 0
+    left: 0
+  - name: Redon Skikuli (Albania)
+    text: >-
+      Kotahi Hosting and Deployment Advisor
+
+
+      Redon does business development at [Cloud68.co](http://cloud68.co/). With almost a decade of experience in open source communities, Redon is now focused on helping small and medium teams to host and manage Kotahi as easy as possible.
+    avatar: /static/images/uploads/48024345951_67855a2235_c.jpg
     top: 0
     left: 0
   - name: Alison McGonagle-O'Connell (USA)
