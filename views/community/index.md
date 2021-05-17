@@ -56,24 +56,6 @@ person:
       Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems. An Information Technology Leader with 23 years of strategic leadership and over a decade experience building SaaS solutions & workflows for the Publishing domain delivering disruptive solutions for global clients across US, Europe, and the UK.
     top: 0
     left: 0
-  - name: Omo Oaiya (Nigeria)
-    text: >-
-      Kotahi Publishing Advisor 
-
-
-      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
-    avatar: /static/images/uploads/index4.jpeg
-    top: 0
-    left: 0
-  - name: "Owen Iyoha (Nigeria) "
-    avatar: /static/images/uploads/index5.jpeg
-    text: >-
-      Kotahi Technical Advisor
-
-
-      Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
-    top: 0
-    left: -1
   - name: Silva Arapi (Albania)
     text: >-
       Kotahi Hosting and Deployment Advisor
@@ -92,6 +74,24 @@ person:
     avatar: /static/images/uploads/48024345951_67855a2235_c.jpg
     top: 0
     left: 0
+  - name: Omo Oaiya (Nigeria)
+    text: >-
+      Kotahi Publishing Advisor 
+
+
+      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
+    avatar: /static/images/uploads/index4.jpeg
+    top: 0
+    left: 0
+  - name: "Owen Iyoha (Nigeria) "
+    avatar: /static/images/uploads/index5.jpeg
+    text: >-
+      Kotahi Technical Advisor
+
+
+      Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
+    top: 0
+    left: -1
   - name: Alison McGonagle-O'Connell (USA)
     avatar: /static/images/uploads/a2.png
     text: >-
