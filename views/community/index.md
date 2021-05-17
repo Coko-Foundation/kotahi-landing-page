@@ -172,6 +172,15 @@ person:
     avatar: /static/images/uploads/48024345951_67855a2235_c.jpg
     top: 0
     left: 0
+  - name: Silva Arapi (Tirana, Albania)
+    text: >-
+      Kotahi Managed Hosting Facilitator
+
+
+      Silva has been active in the Free Software movement since 2015. Both her professional and volunteer work consist of promoting technological innovation through open standards, open source software and information security. Since 2018, she is part of the Board of Open Labs Albania, and has contributed to organizing important tech events in the region. Silva is one of the co-founders of [Cloud68.co](http://cloud68.co/), working to build a sustainable company which makes the use of open source digital infrastructure easy and convenient.
+    avatar: /static/images/uploads/silva.jpeg
+    top: 0
+    left: 0
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-white.png
