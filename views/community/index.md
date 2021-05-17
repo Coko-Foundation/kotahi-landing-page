@@ -163,6 +163,15 @@ person:
       Cokos Lead Developer. Yannis has worked on various parts of Kotahi including upgrading the deployment options.
     top: 0
     left: 0
+  - name: Redon Skikuli (Tirana, Albania)
+    text: >-
+      Kotahi Managed Hosting Facilitator
+
+
+      Business development at [Cloud68.co](http://cloud68.co/). With almost a decade of experience in open source communities, Redon is now focused on helping small and medium teams to host and manage Kotahi as easy as possible.
+    avatar: /static/images/uploads/48024345951_67855a2235_c.jpg
+    top: 0
+    left: 0
 sponsors:
   - name: Coko
     logo: /static/images/uploads/horizontal-white.png
