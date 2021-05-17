@@ -56,24 +56,6 @@ person:
       Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems. An Information Technology Leader with 23 years of strategic leadership and over a decade experience building SaaS solutions & workflows for the Publishing domain delivering disruptive solutions for global clients across US, Europe, and the UK.
     top: 0
     left: 0
-  - name: Silva Arapi (Albania)
-    text: >-
-      Kotahi Hosting and Deployment Advisor
-
-
-      Silva has been active in the Free Software movement since 2015. Both her professional and volunteer work consist of promoting technological innovation through open standards, open source software and information security. Silva is one of the co-founders of [Cloud68.co](http://cloud68.co/), working to build a sustainable company which makes the use of open source digital infrastructure easy and convenient.
-    avatar: /static/images/uploads/silva.jpeg
-    top: 0
-    left: 0
-  - name: Redon Skikuli (Albania)
-    text: >-
-      Kotahi Hosting and Deployment Advisor
-
-
-      Redon does business development at [Cloud68.co](http://cloud68.co/). With almost a decade of experience in open source communities, Redon is now focused on helping small and medium teams to host and manage Kotahi as easy as possible.
-    avatar: /static/images/uploads/48024345951_67855a2235_c.jpg
-    top: 0
-    left: 0
   - name: Omo Oaiya (Nigeria)
     text: >-
       Kotahi Publishing Advisor 
@@ -92,6 +74,24 @@ person:
       Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
     top: 0
     left: -1
+  - name: Silva Arapi (Albania)
+    text: >-
+      Kotahi Hosting and Deployment Advisor
+
+
+      Silva has been active in the Free Software movement since 2015. Both her professional and volunteer work consist of promoting technological innovation through open standards, open source software and information security. Silva is one of the co-founders of [Cloud68.co](http://cloud68.co/), working to build a sustainable company which makes the use of open source digital infrastructure easy and convenient.
+    avatar: /static/images/uploads/silva.jpeg
+    top: 0
+    left: 0
+  - name: Redon Skikuli (Albania)
+    text: >-
+      Kotahi Hosting and Deployment Advisor
+
+
+      Redon does business development at [Cloud68.co](http://cloud68.co/). With almost a decade of experience in open source communities, Redon is now focused on helping small and medium teams to host and manage Kotahi as easy as possible.
+    avatar: /static/images/uploads/48024345951_67855a2235_c.jpg
+    top: 0
+    left: 0
   - name: Alison McGonagle-O'Connell (USA)
     avatar: /static/images/uploads/a2.png
     text: >-
