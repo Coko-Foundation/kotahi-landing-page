@@ -189,6 +189,7 @@ sponsors:
   - name: "Eko-Konnect "
     logo: /static/images/uploads/eko-konnect_logo_white.png
   - name: Sciety
-    logo: /static/images/uploads/sciety-logo-white-text.svg
+    logo: /static/images/uploads/sciety1.png
 ---
+
 Welcome to the Kotahi community. Below are some of the community members that are actively engaged in the Kotahi community. We meet regularly to work on the project. If you would like to join us then there is a discussion list [here](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community). Warning! : Only kind folks need join!
