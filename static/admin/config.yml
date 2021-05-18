@@ -9,7 +9,7 @@ backend:
   auth_endpoint: oauth/authorize
   site_domain: https://kotahi.community/
 # local_backend: true # pour se connecter au cms en local
-publish_mode: editorial_workflow
+# publish_mode: editorial_workflow #remove editorial workflow as its in beta for gitlab
 media_folder: "static/images/uploads" # Media files will be stored in the repo under images/uploads
 collections:
   - name: "siteInfo" # Used in routes, e.g., /admin/collections/blog
