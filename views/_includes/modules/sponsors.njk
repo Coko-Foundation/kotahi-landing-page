@@ -6,9 +6,9 @@
 
 <ul>
     {% for item in sponsors %}
-        <li class="class="sponsorLogo">
+        <li class="sponsorLogo">
       {#   <figure > #}
-            <img src="{{item.logo | replace("/static", "")}}" alt="Logo of {{item.name}}"/>
+            <img src="{{item.logo | replace('/static', '')}}" alt="Logo of {{item.name}}"/>
        {# </figure> #}
         </li>
     {% endfor %}
