@@ -349,22 +349,31 @@ padding-bottom: 1em;
 
   /* Sponsors */
 
-.sponsors{
-    padding: 5%;
+.sponsors {
+    margin: 0;
+    padding: 2em 0;
 }
 
-.sponsors ul{
+.sponsors ul {
     list-style: none;
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
     padding: 0;
+    gap: 8em;
+    max-width: 80%;
+    margin: auto;
 }
 
-.sponsors figure img{
+.sponsors li {
+    margin: auto;
+}
+
+.sponsors img{
     min-width: 90%;
     max-width: 250px;
+    margin: auto;
 }
 
 
