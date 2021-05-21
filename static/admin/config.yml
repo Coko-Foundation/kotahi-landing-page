@@ -22,6 +22,18 @@ collections:
       - {label: "Site Keywords", name: "Keywords", widget: "markdown"}
       - {label: "Site Authors", name: "Authors", widget: "markdown"}
       - {label: "Footer", name: "Footer", widget: "markdown"}
+  - name: "sponsors" # Used in routes, e.g., /admin/collections/blog
+    label: "Sponsors" # Used in the UI
+    folder: "views/_data/" # The path to the folder where the documents are stored
+    format: "json"
+    widget: "list"
+    fields:
+      - label: "sponsor"
+        name: "sponsor"
+        widget: "list"
+        fields:
+          - {label: Name, name: name, widget: string}
+          - {label: Logo, name: logo, widget: image}
   - name: "index" # Used in routes, e.g., /admin/collections/blog
     label: "Index" # Used in the UI
     folder: "views/" # The path to the folder where the documents are stored
@@ -67,23 +79,4 @@ collections:
           - {label: text, name: text, widget: "markdown"}
           - {label: Image shift top, name: top, widget: "number"}
           - {label: Image shift from left, name: left, widget: "number"}
-      - label: "sponsors"
-        name: "sponsors"
-        widget: "list"
-        fields:
-          - {label: Name, name: name, widget: string}
-          - {label: logo, name: logo, widget: image}
-  
-  # - name: "sponsors" # Used in routes, e.g., /admin/collections/blog
-  #   label: "sponsors" # Used in the UI
-  #   folder: "views/community" # The path to the folder where the documents are stored
-  #   create: true # Allow users to create new documents in this collection
-  #   slug: "sponsors" # Filename template, e.g., YYYY-MM-DD-title.md
-  #   fields: # The fields for each document, usually in front matter
-  #     - label: sponsor
-  #       name: sponsor
-  #       widget: "list"
-  #       fields:
-  #         - {label: Name, name: name, widget: string}
-  #         - {label: logo, name: logo, widget: image}
-
+    
