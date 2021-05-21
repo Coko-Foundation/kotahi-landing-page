@@ -28,8 +28,8 @@ collections:
     format: "json"
     widget: "list"
     fields:
-      - label: "sponsors"
-        name: "sponsors"
+      - label: "person"
+        name: "person"
         widget: "list"
         fields:
           - {label: Name, name: name, widget: string}
