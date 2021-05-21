@@ -45,12 +45,14 @@
 {% block footer %}
 <footer class="green">
 {{site.Footer | markdownify | safe}}
+
+<p>For more information contact <a href="mailto:adam@coko.foundation">adam@coko.foundation</a></p>
 </footer>
 {% endblock %}
 
   <script>
-  {% include "js/form.js" %}
-  {% include "js/hidemodal.js" %}
+  {# {% include "js/form.js" %} #}
+  {# {% include "js/hidemodal.js" %} #}
   </script>
   
   </body>

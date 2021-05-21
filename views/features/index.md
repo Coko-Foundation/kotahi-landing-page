@@ -38,6 +38,6 @@ features:
     text: Kotahi is ready for your innovations and purposely designed to be a highly
       modular and extensible system. The Kotahi community welcomes innovators!
     avatar: /static/images/uploads/kotahi-innovation.svg
-Whitepaper: For more information contact adam@coko.foundation
+# Whitepaper: For more information contact adam@coko.foundation
 ---
 The following features are built into [Kotahi 1.0](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
