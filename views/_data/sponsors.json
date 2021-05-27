@@ -14,5 +14,9 @@
     {
         "name": "Sciety",
         "logo": "/static/images/uploads/sciety1.png"
+    },
+    {
+        "name": "eLife",
+        "logo": "/static/images/uploads/elife-white.svg"
     }
 ]
