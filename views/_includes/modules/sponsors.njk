@@ -7,7 +7,9 @@
 <ul>
     {% for item in sponsors %}
         <li class="sponsorLogo">
+        <a target="_blank" href="{{item.url}}">
             <img src="{{item.logo | replace('/static', '')}}" alt="Logo of {{item.name}}"/>
+            </a>
         </li>
     {% endfor %}
 </ul>
