@@ -38,6 +38,15 @@ features:
     text: Kotahi is ready for your innovations and purposely designed to be a highly
       modular and extensible system. The Kotahi community welcomes innovators!
     avatar: /static/images/uploads/kotahi-innovation.svg
-# Whitepaper: For more information contact adam@coko.foundation
+  - name: Host anywhere
+    text: Host Kotahi in your own organisation to protect your data, or host it with
+      a third party hosting provider. The choice is yours!
+    avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
+  - name: Design your own review process
+    text: Create the open, blind, double blind review process of your choice. Choose
+      if reviewers have individual reviews or can collaborate on a shared
+      review.
+    avatar: /static/images/uploads/kotahi-workflow.svg
+Whitepaper: <p></p>
 ---
 The following features are built into [Kotahi 1.0](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
