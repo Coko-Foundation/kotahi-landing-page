@@ -41,12 +41,12 @@ features:
   - name: Host anywhere
     text: Host Kotahi in your own organisation to protect your data, or host it with
       a third party hosting provider. The choice is yours!
-    avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
+    avatar: /static/images/uploads/kotahi-host-anywhere.svg
   - name: Design your own review process
     text: Create the open, blind, double blind review process of your choice. Choose
       if reviewers have individual reviews or can collaborate on a shared
       review.
-    avatar: /static/images/uploads/kotahi-workflow.svg
+    avatar: /static/images/uploads/kotahi-review-process.svg
 Whitepaper: <p></p>
 ---
 The following features are built into [Kotahi 1.0](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
