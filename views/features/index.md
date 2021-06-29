@@ -19,26 +19,26 @@ features:
       if reviewers have individual reviews or can collaborate on a shared
       review.
     avatar: /static/images/uploads/kotahi-review-process.svg
-  - text: Integrate with other publishing systems. Kotahi has a full featured API
-      and various adapters are available for DB integrations.
-    name: Ready to Integrate
-    avatar: /static/images/uploads/kotahi-api-ready.svg
   - text: Edit or author articles in the browser! Kotahi uses the state fo the art
       Wax web-based word processor. Track Changes, annotations, math, grammar
       checks etc all supported!
     name: Edit articles in the browser
     avatar: /static/images/uploads/kotahi-edit-browser.svg
-  - text: Versioning is supported so you can easily check changes to a submission.
-    name: Versioning
-    avatar: /static/images/uploads/kotahi-versioning.svg
   - name: Realtime updates and chat
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
     avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
+  - text: Versioning is supported so you can easily check changes to a submission.
+    name: Versioning
+    avatar: /static/images/uploads/kotahi-versioning.svg
   - name: Host anywhere
     text: Host Kotahi in your own organisation to protect your data, or host it with
       a third party hosting provider. The choice is yours!
     avatar: /static/images/uploads/kotahi-host-anywhere.svg
+  - text: Integrate with other publishing systems. Kotahi has a full featured API
+      and various adapters are available for DB integrations.
+    name: Ready to Integrate
+    avatar: /static/images/uploads/kotahi-api-ready.svg
   - text: Open Source means you own it forever. No license costs. No vendor lock in.
       Yours, forever.
     name: Open Source
