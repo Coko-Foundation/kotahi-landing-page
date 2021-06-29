@@ -14,6 +14,11 @@ features:
       books to exciting new types of publishing!
     name: Multiple Workflows
     avatar: /static/images/uploads/kotahi-workflow.svg
+  - name: Design your own review process
+    text: Create the open, blind, double blind review process of your choice. Choose
+      if reviewers have individual reviews or can collaborate on a shared
+      review.
+    avatar: /static/images/uploads/kotahi-review-process.svg
   - text: Integrate with other publishing systems. Kotahi has a full featured API
       and various adapters are available for DB integrations.
     name: Ready to Integrate
@@ -30,6 +35,10 @@ features:
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
     avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
+  - name: Host anywhere
+    text: Host Kotahi in your own organisation to protect your data, or host it with
+      a third party hosting provider. The choice is yours!
+    avatar: /static/images/uploads/kotahi-host-anywhere.svg
   - text: Open Source means you own it forever. No license costs. No vendor lock in.
       Yours, forever.
     name: Open Source
@@ -38,15 +47,6 @@ features:
     text: Kotahi is ready for your innovations and purposely designed to be a highly
       modular and extensible system. The Kotahi community welcomes innovators!
     avatar: /static/images/uploads/kotahi-innovation.svg
-  - name: Host anywhere
-    text: Host Kotahi in your own organisation to protect your data, or host it with
-      a third party hosting provider. The choice is yours!
-    avatar: /static/images/uploads/kotahi-host-anywhere.svg
-  - name: Design your own review process
-    text: Create the open, blind, double blind review process of your choice. Choose
-      if reviewers have individual reviews or can collaborate on a shared
-      review.
-    avatar: /static/images/uploads/kotahi-review-process.svg
 Whitepaper: <p></p>
 ---
 The following features are built into [Kotahi 1.0](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
