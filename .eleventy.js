@@ -14,6 +14,13 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy({"static/images":"images"});
   eleventyConfig.addPassthroughCopy({"static/font":"font"});
 
+
+  // module.exports = function(eleventyConfig) {
+  //   // Filter source file names using a glob
+  //   eleventyConfig.addCollection("news", function(collectionApi) {
+  //     return collectionApi.getFilteredByTags("news");
+  //   });
+  // };
   
 
   // packages for markdown

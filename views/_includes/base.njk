@@ -19,7 +19,8 @@
 
   </head>
 
-  <body class="{{class}}">
+
+  <body class="{{class}} {% block class %}{% endblock %}">
 
     {% block topbar %}
       <aside class="topbar" style="--logoColor: {{colorlogo}}">
@@ -39,7 +40,9 @@
 {% endblock %}
 
 {% block further %}
-<p>here is the Further</p>
+{# <p>here is the Further</p> #}
+{% include "modules/further.njk" %}
+{% include "modules/sponsors.njk" %}
 {% endblock %}
 
 {% block footer %}

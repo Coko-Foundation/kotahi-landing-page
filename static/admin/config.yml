@@ -1,5 +1,5 @@
 backend:
-  name: gitlab
+  # name: gitlab
   branch: main
   repo: kotahi/kotahi-landing-page
   auth_type: implicit # Required for implicit grant
@@ -79,10 +79,14 @@ collections:
   - name: "news"
     label: "news" # Used in the UI
     folder: "views/news/" # The path to the folder where the documents are stored
-    slug: YYYY-MM-DD-title.md 
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     create: true
     fields:
       - {label: "Layout", name: "layout", widget: "hidden", default: "newsSingle.njk"}
+      - {label: "tags", name: "tags", widget: "hidden", default: "[news]"}
+      - {label: "Date", name: "date", widget: "date"}
       - {label: Author, name: author, widget: string}
+      - {label: Title, name: title, widget: string}
       - {label: Big Picture, name: picture, widget: image, required: false}
-      - {label: The post, name: text, widget: "markdown"}
+      - {label: "The post", name: "body", widget: "markdown"}
+

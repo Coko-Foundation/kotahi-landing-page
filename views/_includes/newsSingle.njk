@@ -1,1 +1,19 @@
 {% extends "base.njk" %}
+
+{% block class %}newsingle{% endblock %}
+
+{% block content %}
+
+    <article>
+
+        <section>
+        <div class="date">{{page.date.getUTCDate()}} / {{page.date.getUTCMonth() + 1}} / {{page.date.getUTCFullYear()}} </div>
+            <h1>{{title}}</h1>
+            <div class="content">
+                {{content | safe}}
+            </div>
+        </section>
+
+    </article>
+
+{% endblock %}
