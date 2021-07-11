@@ -3,20 +3,13 @@
 {% block content %}
     <article>
 
-        <h1 class="pagetitle">News from the field</h1>
+        <h1 class="pagetitle">{{title}}</h1>
 
         {% for item in collections.news %}
-            {# <section>
-                <h2>
-                    <a href="{{item.url}}">{{item.data.title}}</a>
-                </h2>
-                <div class="content">
-                    {{content | safe}}
-                </div>
-            </section> #}
 
              <section>
-        <div class="date">{{item.date.getUTCDate()}} / {{item.date.getUTCMonth() + 1}} / {{item.date.getUTCFullYear()}} </div>
+        {# <div class="date"> {{item.date.getUTCMonth() + 1}} / {{item.date.getUTCDate()}} / {{item.date.getUTCFullYear()}} </div> #}
+        <div class="date"> {{item.date | fulldate}} </div>
             <h2>{{item.data.title}}</h2>
             <div class="content">
                 {{item.templateContent | safe}}

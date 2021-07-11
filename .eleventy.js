@@ -41,6 +41,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.setLibrary("md", markdownLib);
 
   eleventyConfig.addFilter('markdownify', value => markdownLib.render(value));
+  eleventyConfig.addFilter('fulldate', value => Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeStyle: 'short' }).format(value));
 
 
 
