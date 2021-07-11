@@ -1,10 +1,11 @@
 ---
 layout: newsSingle.njk
+tags:
+  - news
 date: 2021-07-11T20:58:54.218Z
 author: kotahi team
 title: Aperture is joining the Kotahi community!
-tags:
-  - news
+picture: https://www.humanbrainmapping.org/images/home-hero-content.png
 ---
 We are happy to announce that Aperture is joining the Kotahi community!
 
