@@ -1,5 +1,5 @@
 backend:
-  # name: gitlab
+  name: gitlab
   branch: main
   repo: kotahi/kotahi-landing-page
   auth_type: implicit # Required for implicit grant
