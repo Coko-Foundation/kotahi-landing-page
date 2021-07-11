@@ -671,3 +671,15 @@ input::placeholder {
   max-width: unset;
   margin-left: unset;
 }
+
+.news article figure {
+  clip-path: url(#blurb);
+  background-color: black;
+  margin: 0px 33px 0;
+  height: 350px;
+  float: right; 
+}
+
+.news article img {
+height: 350px; 
+}
