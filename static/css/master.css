@@ -413,14 +413,15 @@ footer {
 /* Modal */
 
 .modal {
-  width: 720px;
-  padding: 2em;
+  /* width: 720px; */
+  margin: 0 auto;
+  /* padding: 2em;
   border: 10px solid var(--color-body);
   position: absolute;
   top: 5%;
   left: 50%;
-  transform: translateX(-50%);
-  display: none;
+  transform: translateX(-50%); */
+  /* display: none; */
 }
 
 .modal fieldset,
@@ -628,7 +629,7 @@ input::placeholder {
 }
 
 
-.newsingle h1, .news h2 {
+.newsingle  h1, .news article h2 {
   color: var(--color-primary);
   margin-top: 0;
   margin-left: 10vw;
