@@ -1,4 +1,5 @@
 backend:
+  # name: git-gateway # for local update
   name: gitlab
   branch: main
   repo: kotahi/kotahi-landing-page
@@ -8,7 +9,6 @@ backend:
   base_url: https://gitlab.coko.foundation
   auth_endpoint: oauth/authorize
   site_domain: https://kotahi.community/
-  # name: git-gateway # for local update
 # local_backend: true # for local update
 # publish_mode: editorial_workflow #remove editorial workflow as its in beta for gitlab
 media_folder: "static/images/uploads" # Media files will be stored in the repo under images/uploads
