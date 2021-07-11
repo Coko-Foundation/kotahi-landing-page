@@ -1,4 +1,5 @@
-[
+{"entities": [
+   
     {
         "name": "Coko",
         "logo": "/static/images/uploads/horizontal-white.svg",
@@ -49,3 +50,4 @@
 
     
 ]
+}

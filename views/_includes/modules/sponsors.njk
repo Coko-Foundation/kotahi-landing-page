@@ -5,7 +5,7 @@
 <h2>Kotahi is supported by</h3>
 
 <ul>
-    {% for item in sponsors %}
+    {% for item in sponsors.entities %}
         <li class="sponsorLogo">
         <a target="_blank" href="{{item.url}}">
             <img src="{{item.logo | replace('/static', '')}}" alt="Logo of {{item.name}}"/>
