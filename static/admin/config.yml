@@ -1,5 +1,4 @@
 backend:
-  # name: git-gateway # for local update
   name: gitlab
   branch: main
   repo: kotahi/kotahi-landing-page
