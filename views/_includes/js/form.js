@@ -6,16 +6,14 @@ function sendMail(event) {
 
   const mail = document.querySelector("#mail").value;
   const name = document.querySelector("#name").value;
-  const orga = document.querySelector("#orga").value;
 
   if (document.querySelector("#gotcha").value == "") {
     var data = {
       name: name,
-      org: orga,
       mail: mail,
     };
 
-    smtp(name, orga, mail);
+    smtp(name, mail);
 
     axios
       .post(
@@ -37,13 +35,13 @@ function sendMail(event) {
   }
 }
 
-function smtp(name, org, mail) {
+function smtp(name, mail) {
   Email.send({
     SecureToken: "09d58181-ca21-4caf-9e20-0a4adc81d7b2",
     To: "adam@coko.foundation",
     From: `${mail}`,
     Subject: "a new request for a kotahi demo",
-    Body: `Hey Adam,  ${name} from ${org} just asked for a kotahi demo. Here their ${mail}, but you can contact them by answering this mail.`,
+    Body: `Hey Adam,  ${name} join kotahi group. Here their ${mail}, but you can contact them by answering this mail.`,
   }).then();
 }
 
