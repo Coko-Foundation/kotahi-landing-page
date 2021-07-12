@@ -389,7 +389,7 @@ footer {
   flex-wrap: wrap;
   justify-content: center;
   padding: 0;
-  gap: 8em;
+  gap: 4em;
   max-width: 80%;
   margin: auto;
 }
@@ -400,8 +400,8 @@ footer {
 }
 
 .sponsors img {
-  min-width: 200px;
-  max-width: 250px;
+  min-width: 180px;
+  max-width: 200px;
   margin: auto;
   padding-bottom: 20px;
 }
