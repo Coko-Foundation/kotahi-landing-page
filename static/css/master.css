@@ -638,9 +638,10 @@ input::placeholder {
   margin-left: 10vw;
 }
 
-.news section {
+.news article section {
   border-bottom: 2px dashed var(--color-primary-light);
   margin-bottom: 5em;
+  min-height: 400px;
 }
 
 .news .date,
@@ -673,13 +674,24 @@ input::placeholder {
 }
 
 .news article figure {
-  clip-path: url(#blurb);
-  background-color: black;
+  /* clip-path: url(#blurb); */
+  /* background-color: var(--color-primary-light); */
   margin: 0px 33px 0;
-  height: 350px;
   float: right; 
+  z-index: 3;
+height: 350px; 
+/* max-width: 250px */
+  border: 4px dashed var(--color-primary-light);
+  border-radius: 10%;
+  padding: 2em;
+  overflow: hidden;
 }
 
 .news article img {
-height: 350px; 
+  height: 100%; 
+max-width: 300px;
+object-fit: contain;
+
 }
+
+

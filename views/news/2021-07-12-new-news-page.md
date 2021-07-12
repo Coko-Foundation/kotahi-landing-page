@@ -1,6 +1,6 @@
 ---
 layout: newsSingle.njk
-tags: "[news]"
+tags: "news"
 date: 2021-07-10T01:00:04.225Z
 author: Kotahi team
 title: New news page
