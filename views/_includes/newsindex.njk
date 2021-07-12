@@ -5,7 +5,7 @@
 
         <h1 class="pagetitle">{{title}}</h1>
 
-        {% for item in collections.news %}
+        {% for item in collections.news | reverse%}
 
              <section>
         {# <div class="date"> {{item.date.getUTCMonth() + 1}} / {{item.date.getUTCDate()}} / {{item.date.getUTCFullYear()}} </div> #}
