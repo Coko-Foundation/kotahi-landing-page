@@ -1,53 +1,44 @@
-{"entities": [
-   
+{
+  "entities": [
     {
-        "name": "Coko",
-        "logo": "/static/images/uploads/horizontal-white.svg",
-        "url": "https://coko.foundation"
+      "name": "Coko",
+      "logo": "/static/images/uploads/horizontal-white.svg",
+      "url": "https://coko.foundation"
     },
     {
-        "name": "Amnet Systems",
-        "logo": "/static/images/uploads/amnet.png",
-        "url": "https://amnet-systems.com/"
+      "name": "Amnet Systems",
+      "logo": "/static/images/uploads/amnet.png",
+      "url": "https://amnet-systems.com/"
     },
     {
-        "name": "eLife",
-        "logo": "/static/images/uploads/elife-white.svg",
-        "url": "https://elifesciences.org/"
+      "name": "eLife",
+      "logo": "/static/images/uploads/elife-white.svg",
+      "url": "https://elifesciences.org/"
     },
     {
-        "name": "Aperture",
-        "logo": "/static/images/uploads/aperture.png",
-        "url": "https://www.humanbrainmapping.org/i4a/pages/index.cfm?pageid=4022"
-    },
-  {
-        "name": "Cloud68",
-        "logo": "/static/images/uploads/Cloud68_Logo_L.svg",
-        "url": "https://cloud68.co/instances/kotahi" 
-
+      "name": "Aperture",
+      "logo": "/static/images/uploads/aperture.png",
+      "url": "https://www.humanbrainmapping.org/i4a/pages/index.cfm?pageid=4022"
     },
     {
-        "name": "Sciety",
-        "logo": "/static/images/uploads/sciety1.png",
-        "url": "https://sciety.org/"
-        
-    }, 
-    {
-        "name": "Wacren",
-        "logo": "/static/images/uploads/wacren.png",
-        "url": "https://www.wacren.net/"
-        
-    },  {
-        "name": "Eko-Konnect",
-        "logo": "/static/images/uploads/eko-konnect_logo_white.png",
-        "url": "https://www.eko-konnect.org.ng/"
+      "name": "Cloud68",
+      "logo": "/static/images/uploads/Cloud68_Logo_L.svg",
+      "url": "https://cloud68.co/instances/kotahi"
     },
     {
-        "name": "Organization for Human Brain Mapping",
-        "logo": "/static/images/uploads/OHBM.png",
-        "url": "https://www.humanbrainmapping.org"
+      "name": "Sciety",
+      "logo": "/static/images/uploads/sciety1.png",
+      "url": "https://sciety.org/"
+    },
+    {
+      "name": "Wacren",
+      "logo": "/static/images/uploads/wacren.png",
+      "url": "https://www.wacren.net/"
+    },
+    {
+      "name": "Eko-Konnect",
+      "logo": "/static/images/uploads/eko-konnect_logo_white.png",
+      "url": "https://www.eko-konnect.org.ng/"
     }
-
-    
-]
+  ]
 }
