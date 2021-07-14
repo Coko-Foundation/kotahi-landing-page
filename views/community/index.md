@@ -181,6 +181,15 @@ person:
       Cokos Lead Developer. Yannis has worked on various parts of Kotahi including upgrading the deployment options.
     top: 0
     left: 0
+  - name: Tonya White
+    avatar: /static/images/uploads/tonya-white-2.jpg
+    text: >-
+      Editor-in-Chief of the Organization of Human Brain Mapping Journal. 
+
+
+      Tonya White received a Bachelors degree (magna cum laude) in Electrical Engineering from the University of Utah and a Masters Degree in Electrical Engineering from the University of Illinois. She obtained her Medical Degree from the University of Illinois (James Scholar). Thereafter she completed a combined residency in Pediatrics, Psychiatry, and Child and Adolescent Psychiatry at the University of Utah and a Research Fellowship in Neuroimaging from the University of Iowa. She was an assistant professor at the University of Minnesota for 8 years prior to joining the faculty at Erasmus University Medical Centre in 2009. She started a PhD in the Department of Biomedical Engineering at the University of Minnesota in 2005 and completed her PhD at the Erasmus University in September 2010.
+    top: 0
+    left: 0
 ---
 
 Welcome to the Kotahi community. Below are some of the community members that are actively engaged in the Kotahi community. We meet regularly to work on the project. If you would like to join us then there is a discussion list [here](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community). Warning! : Only kind folks need join!
