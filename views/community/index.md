@@ -97,7 +97,7 @@ person:
       Kotahi Hosting and Deployment Advisor
 
 
-      Silva has been active in the Free Software movement since 2015. Both her professional and volunteer work consist of promoting technological innovation through open standards, open source software and information security. Silva is one of the co-founders of [Cloud68.co](http://cloud68.co/), working to build a sustainable company which makes the use of open source digital infrastructure easy and convenient.
+      Silva has been active in the Free Software movement since 2015. Silva is one of the co-founders of [Cloud68.co](http://cloud68.co/), working to build a sustainable company which makes the use of open source digital infrastructure easy and convenient.
     avatar: /static/images/uploads/silva.jpeg
     top: 0
     left: 0
