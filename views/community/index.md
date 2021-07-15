@@ -84,7 +84,7 @@ person:
     top: 0
     left: 0
   - text: >-
-      Kotahi user
+      Kotahi User
 
 
       Associate Professor, Department of Neurology and Neurosurgery, McGill University. Dr. Poline is a leading researcher in the fields of fMRI, imaging genetics research, and the neuroinformatics technologies that make a big-data approach to neuroscience possible.
@@ -116,7 +116,7 @@ person:
       Kotahi Publishing Advisor  
 
 
-      Alison has worked in Scholarly Publishing for 18+ years, including several years working with Coko to develop and nurture healthy Community. She is a member of the Coko Advisory Board since 2019. As an independent industry Consultant, Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
+      Alison has worked in Scholarly Publishing for 18+ years. Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
     top: 0
     left: 0
   - name: Dan Morgan (USA)
