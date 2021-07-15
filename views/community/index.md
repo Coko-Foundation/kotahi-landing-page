@@ -74,6 +74,25 @@ person:
       Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
     top: 0
     left: -1
+  - name: Tonya White
+    avatar: /static/images/uploads/tonya-white-2.jpg
+    text: >-
+      Editor-in-Chief of the Organization of Human Brain Mapping Journal. 
+
+
+      Tonya White received a Bachelors degree (magna cum laude) in Electrical Engineering from the University of Utah and a Masters Degree in Electrical Engineering from the University of Illinois. She obtained her Medical Degree from the University of Illinois (James Scholar). Thereafter she completed a combined residency in Pediatrics, Psychiatry, and Child and Adolescent Psychiatry at the University of Utah and a Research Fellowship in Neuroimaging from the University of Iowa. She was an assistant professor at the University of Minnesota for 8 years prior to joining the faculty at Erasmus University Medical Centre in 2009. She started a PhD in the Department of Biomedical Engineering at the University of Minnesota in 2005 and completed her PhD at the Erasmus University in September 2010.
+    top: 0
+    left: 0
+  - text: >-
+      Associate Professor, Department of Neurology and Neurosurgery, McGill
+      University
+
+
+      The co-Chair of the NeuroHub and Chair of the Technical Steering Committee for the Canadian Open Neuroscience Platform (CONP) at the Montreal Neurological Institute & Hospital (the NEURO); and a Primary Investigator at the Ludmer Centre for Neuroinformatics & Mental Health. Dr Poline obtained an engineering degree (1983-88) in computer sciences and electronics in Paris, France. He completed a Masters in Biomathematics (1989-90) and a PhD in Image Analysis and Biostatistics (1990-93) at the Université Paris Diderot (Paris VII), France. Dr. Poline is a leading researcher in the fields of fMRI, imaging genetics research, and the neuroinformatics technologies that make a big-data approach to neuroscience possible.
+    name: Dr Jean-Baptiste (JB) Poline
+    top: 0
+    left: 0
+    avatar: /static/images/uploads/jb_poline.png
   - name: Silva Arapi (Albania)
     text: >-
       Kotahi Hosting and Deployment Advisor
@@ -179,15 +198,6 @@ person:
 
 
       Cokos Lead Developer. Yannis has worked on various parts of Kotahi including upgrading the deployment options.
-    top: 0
-    left: 0
-  - name: Tonya White
-    avatar: /static/images/uploads/tonya-white-2.jpg
-    text: >-
-      Editor-in-Chief of the Organization of Human Brain Mapping Journal. 
-
-
-      Tonya White received a Bachelors degree (magna cum laude) in Electrical Engineering from the University of Utah and a Masters Degree in Electrical Engineering from the University of Illinois. She obtained her Medical Degree from the University of Illinois (James Scholar). Thereafter she completed a combined residency in Pediatrics, Psychiatry, and Child and Adolescent Psychiatry at the University of Utah and a Research Fellowship in Neuroimaging from the University of Iowa. She was an assistant professor at the University of Minnesota for 8 years prior to joining the faculty at Erasmus University Medical Centre in 2009. She started a PhD in the Department of Biomedical Engineering at the University of Minnesota in 2005 and completed her PhD at the Erasmus University in September 2010.
     top: 0
     left: 0
 ---
