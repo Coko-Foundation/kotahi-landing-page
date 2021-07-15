@@ -43,7 +43,7 @@ person:
       Kotahi Publishing Services Advisor
 
 
-      Head of Publishing Services & Solutions of Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience in the content solutions domain spanning education, publishing, eLearning and more. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
+      Head of Publishing Services & Solutions of Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
     avatar: /static/images/uploads/index2.jpeg
     top: -20
     left: 0
@@ -53,7 +53,7 @@ person:
       Kotahi Technical Advisor 
 
 
-      Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems. An Information Technology Leader with 23 years of strategic leadership and over a decade experience building SaaS solutions & workflows for the Publishing domain delivering disruptive solutions for global clients across US, Europe, and the UK.
+      Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems with 23 years of strategic leadership and over a decade experience building and delivering disruptive solutions for global publishing clients across US, Europe, and the UK.
     top: 0
     left: 0
   - name: Omo Oaiya (Nigeria)
