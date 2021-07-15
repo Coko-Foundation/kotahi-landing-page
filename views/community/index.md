@@ -76,14 +76,18 @@ person:
     left: -1
   - name: Tonya White
     avatar: /static/images/uploads/tonya-white-2.jpg
-    text: Editor-in-Chief of the Organization of Human Brain Mapping Journal. Tonia
-      completed her PhD at the Erasmus University in September 2010.
+    text: >-
+      Kotahi User
+
+
+      Editor-in-Chief of the Organization of Human Brain Mapping Journal. Tonia completed her PhD at the Erasmus University in September 2010.
     top: 0
     left: 0
-  - text: Associate Professor, Department of Neurology and Neurosurgery, McGill
-      University. Dr. Poline is a leading researcher in the fields of fMRI,
-      imaging genetics research, and the neuroinformatics technologies that make
-      a big-data approach to neuroscience possible.
+  - text: >-
+      Kotahi user
+
+
+      Associate Professor, Department of Neurology and Neurosurgery, McGill University. Dr. Poline is a leading researcher in the fields of fMRI, imaging genetics research, and the neuroinformatics technologies that make a big-data approach to neuroscience possible.
     name: Dr Jean-Baptiste (JB) Poline
     top: 0
     left: 0
