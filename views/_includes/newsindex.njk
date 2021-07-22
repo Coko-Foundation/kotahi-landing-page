@@ -48,6 +48,18 @@
                         .classList
                         .toggle('hide');
                 })
+
+                document
+                    .querySelectorAll('.figuremodal')
+                    .forEach(modal => {
+                        modal.addEventListener('click', function (event) {
+                            event.preventDefault;
+                            this
+                                .classList
+                                .toggle('hide');
+                        })
+                    })
+
                 document
                     .querySelectorAll('.close')
                     .forEach(btn => {
