@@ -19,7 +19,6 @@
 
   </head>
 
-
   <body class="{{class}} {% block class %}{% endblock %}">
 
     {% block topbar %}
@@ -31,53 +30,67 @@
       </aside>
     {% endblock %}
 
-{% block content %}
-  
+    {% block content %}
+
       <h1>{{title}}</h1>
 
       {{content | safe}}
 
-{% endblock %}
+    {% endblock %}
 
-{% block further %}
-{# <p>here is the Further</p> #}
-{% include "modules/further.njk" %}
-{% include "modules/sponsors.njk" %}
-{% endblock %}
+    {% block further %}
+      {# <p>here is the Further</p> #}
+      {% include "modules/further.njk" %}
+      {% include "modules/sponsors.njk" %}
+    {% endblock %}
 
-{% block footer %}
-<footer class="green">
-{{site.Footer | markdownify | safe}}
+    {% block footer %}
+      <footer class="green">
+        {{site.Footer | markdownify | safe}}
 
-<p>For more information contact <a href="mailto:adam@coko.foundation">adam@coko.foundation</a></p>
-</footer>
-{% endblock %}
+        <p>For more information contact <a href="mailto:adam@coko.foundation">adam@coko.foundation</a>
+        </p>
+      </footer>
+    {% endblock %}
 
-  <script>
-  {% include "js/form.js" %}
-  {# {% include "js/hidemodal.js" %} #}
-  </script>
-  
+    <script>
+      {% include "js/form.js" %}
+      {# {% include "js/hidemodal.js" %}#}
+    </script>
 
-<!-- Matomo -->
-<script type="text/javascript">
-  var _paq = window._paq = window._paq || [];
-  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
-  _paq.push(["setDocumentTitle", document.domain + "/" + document.title]);
-  _paq.push(["setCookieDomain", "*.kotahi.community"]);
-  _paq.push(['trackPageView']);
-  _paq.push(['enableLinkTracking']);
-  (function() {
-    var u="https://stats.coko.foundation/";
-    _paq.push(['setTrackerUrl', u+'matomo.php']);
-    _paq.push(['setSiteId', '20']);
-    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
-    g.type='text/javascript'; g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
-  })();
-</script>
-<noscript><p><img src="https://stats.coko.foundation/matomo.php?idsite=20&amp;rec=1" style="border:0;" alt="" /></p></noscript>
-<!-- End Matomo Code -->
+    {% block scripts %}{% endblock %}
 
+    <!-- Matomo -->
+    <script type="text/javascript">
+      var _paq = window._paq = window._paq || [];
+      /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+      _paq.push([
+        "setDocumentTitle", document.domain + "/" + document.title
+      ]);
+      _paq.push(["setCookieDomain", "*.kotahi.community"]);
+      _paq.push(['trackPageView']);
+      _paq.push(['enableLinkTracking']);
+      (function () {
+        var u = "https://stats.coko.foundation/";
+        _paq.push([
+          'setTrackerUrl', u + 'matomo.php'
+        ]);
+        _paq.push(['setSiteId', '20']);
+        var d = document,
+          g = d.createElement('script'),
+          s = d.getElementsByTagName('script')[0];
+        g.type = 'text/javascript';
+        g.async = true;
+        g.src = u + 'matomo.js';
+        s
+          .parentNode
+          .insertBefore(g, s);
+      })();
+    </script>
+    <noscript>
+      <p><img src="https://stats.coko.foundation/matomo.php?idsite=20&amp;rec=1" style="border:0;" alt=""/></p>
+    </noscript>
+    <!-- End Matomo Code -->
 
   </body>
 </html>
