@@ -60,17 +60,17 @@
                         })
                     })
 
-                document
-                    .querySelectorAll('.close')
-                    .forEach(btn => {
-                        btn.addEventListener('click', function (event) {
-                            event.preventDefault;
-                            btn
-                                .closest('.figuremodal')
-                                .classList
-                                .toggle('hide');
-                        })
-                    })
+                //    document
+                //      .querySelectorAll('.close')
+                //    .forEach(btn => {
+                //       btn.addEventListener('click', function (event) {
+                //         event.preventDefault;
+                //       btn
+                //         .closest('.figuremodal')
+                //       .classList
+                //     .toggle('hide');
+                //  })
+                // })
 
             })
     </script>
@@ -83,7 +83,7 @@
         <figure><img style="left:{{left}}px; top:{{top}}px" src="{{image | replace("/static", "")}}"/></figure>
     </a>
     <div class="figuremodal hide" id="{{image | slug}}">
-        <button class="close">close</button>
+        {# <button class="close">close</button> #}
         <img id="{{image | slug}}" style="left:{{left}}px; top:{{top}}px" src="{{image | replace("/static", "")}}"/>
     </div>
 {% endmacro %}

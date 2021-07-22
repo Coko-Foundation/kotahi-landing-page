@@ -705,13 +705,14 @@ input::placeholder {
 
 .figuremodal {
   position: fixed;
-  inset: 2em;
+  inset: 10em;
   background: white;
-  border: 3px solid var(--color-primary);
+  border: 2px solid var(--color-primary);
   padding: 2em;
   display: flex;
-  border-radius: 8px;
+  border-radius: 6px;
   z-index: 60000;
+  box-shadow: 0 0 0 270px rgb(137, 210, 170);
 }
 
 .figuremodal .close {
@@ -745,3 +746,7 @@ input::placeholder {
   scroll-margin: 2em;
 }
 
+
+.figuremodal img, .figuremodal {
+  cursor: zoom-out; 
+}
