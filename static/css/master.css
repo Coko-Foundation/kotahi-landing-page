@@ -691,6 +691,12 @@ input::placeholder {
   overflow: hidden;
 }
 
+.imgLink {
+  cursor: -moz-zoom-in; 
+  cursor: -webkit-zoom-in; 
+  cursor: zoom-in;
+}
+
 .news article img {
   height: 100%;
   max-width: 300px;
