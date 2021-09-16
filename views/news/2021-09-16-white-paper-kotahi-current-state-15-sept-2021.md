@@ -10,4 +10,4 @@ The Kotahi workflow is very configurable and can support very linear, to very co
 
 This document outlines Kotahi as it is configured for a typical Journal workflow. Please note that this is just one configured pathway and many parts of what you will see in this document are configurable to meet your needs.
 
-Here's the link to the 'White Paper: Kotahi Current State (15 Sept 2021)'; https://coko.foundation/kotahi-current-state/
+Here's the link to the 'White Paper: Kotahi Current State (15 Sept 2021)'; <https://coko.foundation/kotahi-current-state/>
