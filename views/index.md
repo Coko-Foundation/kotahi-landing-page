@@ -4,6 +4,6 @@ class: home
 title: Kotahi
 subtitle: The Modern Scholarly Publishing Platform
 ---
-Manage the submission, review, and publication of preprints, micropubs, journals, data, code - whatever you like! 
+A platform for Journals, Micropubs, Preprints, PRC, Weblabs and more. 
 
 100% open source. Community driven.
