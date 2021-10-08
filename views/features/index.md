@@ -20,7 +20,7 @@ features:
       if reviewers have individual reviews or can collaborate on a shared
       review.
     avatar: /static/images/uploads/kotahi-review-process.svg
-  - text: Edit or author articles in the browser! Kotahi uses the state fo the art
+  - text: Edit or author articles in the browser! Kotahi uses the state of the art
       Wax web-based word processor. Track Changes, annotations, math, grammar
       checks etc all supported!
     name: Edit articles in the browser
