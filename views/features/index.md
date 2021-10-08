@@ -9,9 +9,10 @@ features:
       ways of publishing.
     name: Community
     avatar: /static/images/uploads/kotahi-community.svg
-  - text: Kotahi supports multiple workflows including the submission, peer review
-      and publishing of everything from preprints, micropubs, journals, and
-      books to exciting new types of publishing!
+  - text: Kotahi supports multiple workflows including PRC (Publish, Review, Curate)
+      and the submission, peer review and publishing of everything from
+      preprints, micropubs, journals, and books to exciting new types of
+      publishing!
     name: Multiple Workflows
     avatar: /static/images/uploads/kotahi-workflow.svg
   - name: Design your own review process
