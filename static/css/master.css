@@ -750,3 +750,12 @@ input::placeholder {
 .figuremodal img, .figuremodal {
   cursor: zoom-out; 
 }
+
+.newsingle ol, .news ol,
+.newsingle ul, .news ul {
+max-width: 60ch;
+margin-left: 10vw;
+font-size: var(--font-size);
+line-height: var(--font-lineHeight);
+}
+
