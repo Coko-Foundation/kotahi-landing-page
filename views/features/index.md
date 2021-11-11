@@ -48,6 +48,32 @@ features:
     text: Kotahi is ready for your innovations and purposely designed to be a highly
       modular and extensible system. The Kotahi community welcomes innovators!
     avatar: /static/images/uploads/kotahi-innovation.svg
+  - name: Communicate with authors from within Kotahi
+    avatar: /static/images/uploads/kotahi-communicate-authors.svg
+    text: "Use the chat function to communicate with authors or collaborate as an
+      editorial team.  "
+  - name: Copyedit your articles without leaving Kotahi
+    avatar: /static/images/uploads/kotahi-copyedit.svg
+    text: "Edit content using the Wax word processor. Additional features, such as
+      inline comments make it easy to discuss changes. "
+  - name: Automate the output of JATS from within Kotahi
+    avatar: /static/images/uploads/kotahi-jats.svg
+    text: "Export a manuscript as a valid Journal Article Tagging (JATS) Suite XML
+      file. "
+  - name: Manage all metadata from within Kotahi
+    avatar: /static/images/uploads/kotahi-metadata.svg
+    text: Use the form builder to capture, and the manuscript control and edit
+      manuscript metadata.
+  - name: Eliminate the need to continually upload and download documents
+    avatar: /static/images/uploads/kotahi-no-upload-download.svg
+    text: "Kotahi supports a single source publishing workflow where all
+      stakeholders are able to access the same manuscript in content creation
+      (peer review, editing etc.) and production (copyediting, semantic tagging
+      etc.). "
+  - name: Typeset your articles without leaving Kotahi
+    avatar: /static/images/uploads/kotahi-typsetting.svg
+    text: "Integraton with Pagedjs is planned for release in the near future. Watch
+      this space. "
 Whitepaper: <p></p>
 ---
 The following features are built into [Kotahi 1.0](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
