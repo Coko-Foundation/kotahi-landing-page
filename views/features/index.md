@@ -15,7 +15,7 @@ features:
       publishing!
     name: Multiple Workflows
     avatar: /static/images/uploads/kotahi-workflow.svg
-  - name: Design your own review process
+  - name: Design your own review process!
     text: Create the open, blind, double blind review process of your choice. Choose
       if reviewers have individual reviews or can collaborate on a shared
       review.
@@ -23,27 +23,28 @@ features:
   - text: Edit or author articles in the browser! Kotahi uses the state of the art
       Wax web-based word processor. Track Changes, annotations, math, grammar
       checks etc all supported!
-    name: Edit articles in the browser
+    name: Edit articles in Kotahi
     avatar: /static/images/uploads/kotahi-edit-browser.svg
-  - name: Automate the output of JATS from within Kotahi
+  - name: Automate the output of JATS
     avatar: /static/images/uploads/kotahi-jats.svg
     text: Export a manuscript as a valid Journal Article Tagging Suite (JATS) XML
-      file.
+      file. You don't need any specialised knowledge of XML or JATS to take
+      advantage of this feature.
   - name: Realtime updates and chat
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
     avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
-  - name: Copyedit your articles without leaving Kotahi
+  - name: Copyedit your articles in Kotahi
     avatar: /static/images/uploads/kotahi-copyedit.svg
     text: Edit content using the inbuilt browser-based word processor. Additional
       features, such as inline comments and track changes make it easy to follow
       and discuss changes. Addtionally the inbuilt word processor can integrate
       with copyediting tools such as Grammerly.
-  - name: Manage all metadata from within Kotahi
+  - name: Manage all metadata in Kotahi
     avatar: /static/images/uploads/kotahi-metadata.svg
     text: Use the inbrowser form builder to design your own submission forms to
       capture and manage metadata.
-  - name: Typeset your articles without leaving Kotahi
+  - name: Typeset your articles in Kotahi
     avatar: /static/images/uploads/kotahi-typsetting.svg
     text: "Integraton with Pagedjs is planned for release in the near future. Watch
       this space. "
