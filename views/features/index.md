@@ -50,26 +50,29 @@ features:
     avatar: /static/images/uploads/kotahi-innovation.svg
   - name: Communicate with authors from within Kotahi
     avatar: /static/images/uploads/kotahi-communicate-authors.svg
-    text: "Use the chat function to communicate with authors or collaborate as an
-      editorial team.  "
+    text: Use the live chat function to communicate with authors or collaborate as
+      an editorial team.
   - name: Copyedit your articles without leaving Kotahi
     avatar: /static/images/uploads/kotahi-copyedit.svg
-    text: "Edit content using the Wax word processor. Additional features, such as
-      inline comments make it easy to discuss changes. "
+    text: Edit content using the inbuilt browser-based word processor. Additional
+      features, such as inline comments and track changes make it easy to follow
+      and discuss changes. Addtionally the inbuilt word processor can integrate
+      with copyediting tools such as Grammerly.
   - name: Automate the output of JATS from within Kotahi
     avatar: /static/images/uploads/kotahi-jats.svg
-    text: "Export a manuscript as a valid Journal Article Tagging (JATS) Suite XML
-      file. "
+    text: Export a manuscript as a valid Journal Article Tagging Suite (JATS) XML
+      file.
   - name: Manage all metadata from within Kotahi
     avatar: /static/images/uploads/kotahi-metadata.svg
-    text: Use the form builder to capture, and the manuscript control and edit
-      manuscript metadata.
+    text: Use the inbrowser form builder to design your own submission forms to
+      capture and manage metadata.
   - name: Eliminate the need to continually upload and download documents
     avatar: /static/images/uploads/kotahi-no-upload-download.svg
-    text: "Kotahi supports a single source publishing workflow where all
-      stakeholders are able to access the same manuscript in content creation
-      (peer review, editing etc.) and production (copyediting, semantic tagging
-      etc.). "
+    text: Kotahi supports a single source publishing workflow where all stakeholders
+      are able to access the same manuscript in content creation (peer review,
+      editing etc.) and production (copyediting, semantic tagging etc.). No need
+      to upload and down load, email and ftp files all over the place and juggle
+      disparate versions.
   - name: Typeset your articles without leaving Kotahi
     avatar: /static/images/uploads/kotahi-typsetting.svg
     text: "Integraton with Pagedjs is planned for release in the near future. Watch
