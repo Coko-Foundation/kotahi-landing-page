@@ -199,6 +199,24 @@ person:
       Cokos Lead Developer. Yannis has worked on various parts of Kotahi including upgrading the deployment options.
     top: 0
     left: 0
+  - name: Ivo Verbeek (Netherlands)
+    text: >-
+      Kotahi Solution Provider
+
+
+      Ivo is a Solution Provider in Publishing, focusing on Open Access publishing activities and the transition to Open Access. Solutions include System Integration, Services as well as free, open source Tools. Ivo is Director for [Appetence](https://www.appetence.nl/) and co-founder at [Peerwith](https://www.peerwith.com/).
+    top: 0
+    left: 0
+    avatar: /static/images/uploads/ivo_profile_picture.jpeg
+  - name: Yuri Vorontsov (Netherlands)
+    text: >-
+      Kotahi Technical Advisor
+
+
+      Yuri is responsible for integration of a Kotahi backbone system, with [Peerwith.Systems](https://peerwith.systems/) tools and [Peerwith.com](https://www.peerwith.com/) services, resulting in a full-featured publishing platform for Diamond OA journals.
+    avatar: /static/images/uploads/yuri_profile_picture.jpeg
+    top: 0
+    left: 0
 ---
 
 Welcome to the Kotahi community. Below are some of the community members that are actively engaged in the Kotahi community. We meet regularly to work on the project. If you would like to join us then there is a discussion list [here](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community). Warning! : Only kind folks need join!
