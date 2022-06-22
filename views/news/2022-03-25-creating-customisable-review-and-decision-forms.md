@@ -12,4 +12,4 @@ The Form builder has been utilised to create dynamic and easily editable submis
 
 All current form field types will be available in both Review and Decision form builders; Supplementary Files, AbstractEditor, VisualAbstract, Authors Input, Links Input, Text Field, Checkbox Group, Select & Radio button Group options. Along with various advanced settings for 'required fields' or 'DOI validation' etc.
 
-Capturing of Review and Decsion form data in a structured manner offers an opportunity for more versatile and innovative publishing actions. With the added ability to select and send feedback components to select endpoints as desired.
+Capturing of Review and Decision form data in a structured manner offers an opportunity for more versatile and innovative publishing actions. With the added ability to select and send feedback components to select endpoints as desired.
