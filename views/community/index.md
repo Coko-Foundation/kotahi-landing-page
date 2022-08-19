@@ -29,6 +29,15 @@ person:
       Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
     top: 0
     left: 0
+  - name: Lesley Anson (UK)
+    text: >-
+      Kotahi User 
+
+
+      Lesley is the Executive Director of Science Colab; a nascent open knowledge ecosystem driven by the scholarly community. She originally trained as a neuroscientist and biophysicist before spending over 16 years as an editor at *Nature* journals and then founding an editorial and publishing consultancy.
+    avatar: /static/images/uploads/201104_la_portrait.jpg
+    top: 0
+    left: 0
   - name: Hannah Drury (UK)
     avatar: /static/images/uploads/hd.jpeg
     text: >-
