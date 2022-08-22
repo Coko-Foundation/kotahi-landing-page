@@ -14,4 +14,4 @@ If you’ve selected a manuscript or preprint for review, you can now invite a n
 
 A reviewer can ‘accept’ or ‘decline’ the invitation from links embedded in the email notification. Accepting the invitation automatically links the review to the manuscript in Kotahi. Editors can track the ‘accept’ or ‘decline’ response from the Control panel>Reviews page. 
 
-A reviewer  can log in and see their review on the Dashboard. They can access the review form, complete all requisite fields, accept the T&Cs and submit.
+A reviewer  can log in and see their review on the Dashboard. They can access the review form, complete all required fields, accept the T&Cs and submit.
