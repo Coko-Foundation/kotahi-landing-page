@@ -3,7 +3,7 @@ layout: newsSingle.njk
 tags: news
 date: 2022-11-04T12:38:52.005Z
 author: "kotahi team "
-title: "v1.3 Releas notes "
+title: "v1.3 Release notes "
 picture: /static/images/uploads/task_list.png
 ---
 Here's a link to the [Release notes](https://gitlab.coko.foundation/kotahi/kotahi/-/releases/1.3.0). 
