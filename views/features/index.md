@@ -171,13 +171,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>Deployment</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+   	<tr class="headerRow">
+			<th colspan="7">Deployment</th>
 		</tr>
 		<tr>
 			<td>Docker</td>
@@ -439,13 +434,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
     <tr class="headerRow">
 			<th colspan="7">Features</th>
 		</tr>
-		<tr>
-			<td>General</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+    <tr class="headerRow lvl2">
+			<th colspan="7">General</th>
 		</tr>
 		<tr>
 			<td>Modern interface</td>
@@ -519,13 +509,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>System</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+    <tr class="headerRow lvl2">
+			<th colspan="7">System</th>
 		</tr>
 		<tr>
 			<td>End to End Solution</td>
@@ -575,13 +560,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>Workflows</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+   	<tr class="headerRow lvl2">
+			<th colspan="7">Workflows</th>
 		</tr>
 		<tr>
 			<td>Journal workflows</td>
@@ -655,7 +635,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-   	<tr class="headerRow">
+   	<tr class="headerRow lvl2">
 			<th colspan="7">Admin</th>
 		</tr>
 		<tr>
@@ -730,13 +710,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td>✓</td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>Submission</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+    <tr class="headerRow lvl2">
+			<th colspan="7">Submission</th>
 		</tr>
 		<tr>
 			<td>Author dashboard</td>
@@ -858,7 +833,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-   	<tr class="headerRow">
+   	<tr class="headerRow lvl2">
 			<th colspan="7">Article Editing</th>
 		</tr>
 		<tr>
@@ -933,13 +908,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>Editorial</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+    <tr class="headerRow lvl2">
+			<th colspan="7">Editorial</th>
 		</tr>
 		<tr>
 			<td>Editorial dashboard</td>
@@ -1037,7 +1007,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-   	<tr class="headerRow">
+   	<tr class="headerRow lvl2">
 			<th colspan="7">Task Management</th>
 		</tr>
 		<tr>
@@ -1064,13 +1034,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>Review</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+    <tr class="headerRow lvl2">
+			<th colspan="7">Review</th>
 		</tr>
 		<tr>
 			<td>Reviewer Dashboard</td>
@@ -1128,13 +1093,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>Production</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+    <tr class="headerRow lvl2">
+			<th colspan="7">Production</th>
 		</tr>
 		<tr>
 			<td>Push button JATS export</td>
@@ -1208,13 +1168,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>Publishing</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+        <tr class="headerRow lvl2">
+			<th colspan="7">Publishing</th>
 		</tr>
 		<tr>
 			<td>Customisable publishing</td>
@@ -1256,13 +1211,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td>✓</td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>Reports</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
+    <tr class="headerRow lvl2">
+			<th colspan="7">Reports</th>
 		</tr>
 		<tr>
 			<td>Realtime reports</td>
