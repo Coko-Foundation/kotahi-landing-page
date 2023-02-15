@@ -171,8 +171,8 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td></td>
 			<td></td>
 		</tr>
-		<tr>
-			<td>Deployment</td>
+		<tr style="background-color:#d0eadb;">
+			<td >Deployment</td>
 			<td></td>
 			<td></td>
 			<td></td>
