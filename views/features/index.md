@@ -78,7 +78,7 @@ features:
       an editorial team.
 Whitepaper: <p></p>
 ---
-The following features are built into Kotahi (https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
+The following features are built into [Kotahi](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
 
 
 
