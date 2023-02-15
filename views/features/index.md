@@ -31,7 +31,7 @@ features:
       advantage of this feature. Cut your production costs down dramatically!
   - name: Push Button PDF and HTML Creation
     avatar: /static/images/uploads/kotahi-typsetting.svg
-    text: "Export bueatiful PDF and HTML at the push of a button. We can help you cut your production costs to zero."
+    text: "Export beautiful PDF and HTML at the push of a button. We can help you cut your production costs to zero."
   - name: Realtime updates and chat
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
@@ -51,7 +51,7 @@ features:
     text: Kotahi supports a single source publishing workflow where all stakeholders
       are able to access the same manuscript in content creation (peer review,
       editing etc.) and production (copyediting, semantic tagging etc.). No need
-      to upload and down load, email and ftp files all over the place and juggle
+      to upload and download, email and ftp files all over the place and juggle
       disparate versions.
   - text: Versioning is supported so you can easily check changes to a modified manuscript.
     name: Versioning
