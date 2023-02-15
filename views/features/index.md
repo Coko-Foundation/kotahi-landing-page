@@ -86,21 +86,21 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 </style>
 <table class="yeah" style="border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
 	<colgroup>
-		<col width="189">
-		<col width="65">
-		<col width="37">
-		<col width="33">
-		<col width="37">
-		<col width="33">
+		<col width="200">
+		<col width="70">
+		<col width="50">
+		<col width="50">
+		<col width="50">
+		<col width="50">
 	</colgroup>
 	<tbody>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Features&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Features</td>
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Current&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Current</td>
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Q1&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Q1</td>
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Q2&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Q2</td>
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Q3&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Q3</td>
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Q4&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Q4</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Features&quot;}" style="padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Features</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Current&quot;}" style="padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Current</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Q1&quot;}" style="padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Q1 2023</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Q2&quot;}" style="padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Q2 2023</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Q3&quot;}" style="padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Q3 2023</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Q4&quot;}" style="padding: 2px 3px 2px 3px;vertical-align: bottom;font-weight: bold;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Q4 2023</td>
 		</tr>
 		<tr style="height:21px;">
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Stack&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;background-color: #93c47d;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Stack</td>
@@ -621,10 +621,10 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 		<tr style="height:21px;">
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Plugin Architecture&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Plugin Architecture</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
+			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
-			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;background-color: #d9ead3;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Workflows</td>
