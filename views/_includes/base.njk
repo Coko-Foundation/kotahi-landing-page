@@ -30,6 +30,15 @@
       </aside>
     {% endblock %}
 
+{% block lines %}
+  
+  <div class="linesTest">
+    <div class="firstLine">{% include "modules/line.njk" %}</div>
+    <div class="secondLine">{% include "modules/line.njk" %}</div>
+  </div>
+
+{% endblock lines %}
+
     {% block content %}
 
       <h1>{{title}}</h1>
