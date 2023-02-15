@@ -627,7 +627,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td>✓</td>
 			<td></td>
 		</tr>
-		<tr class="headerRow">
+		<tr class="headerRow lvl2">
 			<th colspan="7">Notifications and communications</th>
 		</tr>
 		<tr>
