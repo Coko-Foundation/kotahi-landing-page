@@ -769,7 +769,7 @@ table {
 
   margin: 3em auto;
   position: relative;
-  border-collapse: collapse;
+  /* border-collapse: collapse; */
 }
 
 table thead tr {
@@ -781,8 +781,8 @@ table thead tr {
 }
 
 table thead th {
-  border-left: 2px solid white; 
-  border-right: 2px solid white; 
+  /* border-left: 1px solid white;  */
+  /* border-right: 2px solid white;  */
 }
 
 table :is(td, th) {
@@ -801,7 +801,7 @@ tbody :not(.lvl2) th {
 
 table tbody tr.lvl2 th {
   text-align: left;
-  /* text-transform: 8ppercase; */
+  /* text-transform: uppercase; */
   /* border-bottom: 2px solid var(--color-primary); */
   font-size: 1em;
   padding-top:2em;
