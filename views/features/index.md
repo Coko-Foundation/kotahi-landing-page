@@ -112,11 +112,11 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 		</tr>
 		<tr style="height:21px;">
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Node&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Node</td>
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
-			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
-			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
-			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
-			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">✓</td>
+			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">&nbsp;</td>
+			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">&nbsp;</td>
+			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">&nbsp;</td>
+			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;React&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">React</td>
@@ -239,7 +239,7 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;FLAX&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">FLAX (Publishing Frontend</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;FLAX&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">FLAX (Publishing Frontend)</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
