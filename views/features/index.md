@@ -76,6 +76,10 @@ features:
     avatar: /static/images/uploads/kotahi-communicate-authors.svg
     text: Use the live chat function to communicate with authors or collaborate as
       an editorial team.
+Whitepaper: <p></p>
+---
+The following features are built into Kotahi (https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
+
 
 
 <style type="text/css"><!--.yeah td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->
@@ -1368,6 +1372,3 @@ features:
 		</tr>
 	</tbody>
 </table>
-Whitepaper: <p></p>
----
-The following features are built into Kotahi (https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
