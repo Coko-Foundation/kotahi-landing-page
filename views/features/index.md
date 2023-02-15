@@ -86,12 +86,12 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 </style>
 <table class="yeah" style="border-collapse: collapse;mso-table-lspace: 0pt;mso-table-rspace: 0pt;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;">
 	<colgroup>
-		<col width="200">
-		<col width="70">
-		<col width="50">
-		<col width="50">
-		<col width="50">
-		<col width="50">
+		<col width="220">
+		<col width="80">
+		<col width="80">
+		<col width="80">
+		<col width="80">
+		<col width="80">
 	</colgroup>
 	<tbody>
 		<tr style="height:21px;">
