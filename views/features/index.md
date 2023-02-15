@@ -1051,7 +1051,7 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Versioned Manuscript and Metadata&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-family: Arial;font-weight: normal;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Versioned Manuscript and Metadata</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Versioned Manuscript and Metadata&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Versioned Manuscript and Metadata</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -1059,7 +1059,7 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Archiving Submissions&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-family: Arial;font-weight: normal;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Archiving Submissions</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Archiving Submissions&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Archiving Submissions</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -1067,7 +1067,7 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;State Indicators&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-family: Arial;font-weight: normal;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">State Indicators</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;State Indicators&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">State Indicators</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -1075,7 +1075,7 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Manuscrupt Grouping&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-family: Arial;font-weight: normal;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Manuscrupt Grouping</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Manuscrupt Grouping&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Manuscrupt Grouping</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -1083,7 +1083,7 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Simple Search&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-family: Arial;font-weight: normal;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Simple Search</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Simple Search&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Simple Search</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -1091,7 +1091,7 @@ The following features are built into Kotahi (https://gitlab.coko.foundation/kot
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Advanced Expression Search&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;font-family: Arial;font-weight: normal;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Advanced Expression Search</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Advanced Expression Search&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Advanced Expression Search</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
