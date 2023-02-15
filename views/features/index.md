@@ -9,10 +9,9 @@ features:
       ways of publishing.
     name: Community
     avatar: /static/images/uploads/kotahi-community.svg
-  - text: Kotahi supports multiple workflows including PRC (Publish, Review, Curate)
+  - text: Kotahi supports multiple workflows including Journal workflows, PRC (Publish, Review, Curate)
       and the submission, peer review and publishing of everything from
-      preprints, micropubs, journals, and books to exciting new types of
-      publishing!
+      funding proposals, micropubs, and more!
     name: Multiple Workflows
     avatar: /static/images/uploads/kotahi-workflow.svg
   - name: Design your own review process!
@@ -21,15 +20,18 @@ features:
       review.
     avatar: /static/images/uploads/kotahi-review-process.svg
   - text: Edit or author articles in the browser! Kotahi uses the state of the art
-      Wax web-based word processor. Track Changes, annotations, math, grammar
+      Wax web-based word processor. Track Changes, annotations, math, images, captions, grammar
       checks etc all supported!
     name: Edit articles in Kotahi
     avatar: /static/images/uploads/kotahi-edit-browser.svg
-  - name: Automate the output of JATS
+  - name: Push Button Creation of JATS
     avatar: /static/images/uploads/kotahi-jats.svg
     text: Export a manuscript as a valid Journal Article Tagging Suite (JATS) XML
       file. You don't need any specialised knowledge of XML or JATS to take
-      advantage of this feature.
+      advantage of this feature. Cut your production costs down dramatically!
+  - name: Push Button PDF and HTML Creation
+    avatar: /static/images/uploads/kotahi-typsetting.svg
+    text: "Export bueatiful PDF and HTML at the push of a button. We can help you cut your production costs to zero."
   - name: Realtime updates and chat
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
@@ -44,10 +46,6 @@ features:
     avatar: /static/images/uploads/kotahi-metadata.svg
     text: Use the inbrowser form builder to design your own submission forms to
       capture and manage metadata.
-  - name: Typeset your articles in Kotahi
-    avatar: /static/images/uploads/kotahi-typsetting.svg
-    text: "Integraton with Pagedjs is planned for release in the near future. Watch
-      this space. "
   - name: Eliminate the need to continually upload and download documents
     avatar: /static/images/uploads/kotahi-no-upload-download.svg
     text: Kotahi supports a single source publishing workflow where all stakeholders
@@ -55,7 +53,7 @@ features:
       editing etc.) and production (copyediting, semantic tagging etc.). No need
       to upload and down load, email and ftp files all over the place and juggle
       disparate versions.
-  - text: Versioning is supported so you can easily check changes to a submission.
+  - text: Versioning is supported so you can easily check changes to a modified manuscript.
     name: Versioning
     avatar: /static/images/uploads/kotahi-versioning.svg
   - name: Host anywhere
@@ -80,4 +78,4 @@ features:
       an editorial team.
 Whitepaper: <p></p>
 ---
-The following features are built into [Kotahi 1.0](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
+The following features are built into Kotahi (https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
