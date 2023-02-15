@@ -348,89 +348,6 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td>✓</td>
 			<td></td>
 		</tr>
-		<tr class="headerRow">
-			<th colspan="7">Notifications and communications</th>
-		</tr>
-		<tr>
-			<td>Live chat (editorial team)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Live chat (with author)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Video calls (editorial team)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Email notifications</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Event notifications</td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Task notifications</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Presence indicators</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Create / customise email notification templates (backend)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Interface to draft email notifcations (frontend)</td> 
-			<td></td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Threaded discussions</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr> 
     <tr class="headerRow">
 			<th colspan="7">Features</th>
 		</tr>
@@ -710,6 +627,89 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td>✓</td>
 			<td></td>
 		</tr>
+		<tr class="headerRow">
+			<th colspan="7">Notifications and communications</th>
+		</tr>
+		<tr>
+			<td>Live chat (editorial team)</td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Live chat (with author)</td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Video calls (editorial team)</td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Email notifications</td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Event notifications</td>
+			<td></td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Task notifications</td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Presence indicators</td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Create / customise email notification templates (backend)</td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Interface to draft email notifcations (frontend)</td> 
+			<td></td>
+			<td></td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Threaded discussions</td>
+			<td>✓</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr> 
     <tr class="headerRow lvl2">
 			<th colspan="7">Submission</th>
 		</tr>
