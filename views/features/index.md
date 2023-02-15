@@ -635,7 +635,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;background-color: #d9ead3;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Journal Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Journal Workflows</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Journal Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Journal workflows</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -651,7 +651,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;PRC Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">PRC Workflows</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;PRC Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">PRC workflows</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -659,7 +659,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Conference Proceedings Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Conference Proceedings Workflows</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Conference Proceedings Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Conference proceedings workflows</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -667,7 +667,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Review-only Workflow&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Review-only Workflow</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Review-only Workflow&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Review-only workflow</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -675,7 +675,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Submission-only Workflow&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Submission-only Workflow</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Submission-only Workflow&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Submission-only workflow</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -683,7 +683,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Production-only Workflow&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Production-only Workflow</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Production-only Workflow&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Production-only workflow</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -691,7 +691,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Micropubs Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Micropubs Workflows</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Micropubs Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Micropubs workflows</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
@@ -755,7 +755,7 @@ The following features are built into [Kotahi](https://gitlab.coko.foundation/ko
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 		</tr>
 		<tr style="height:21px;">
-			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Customisable Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Customisable Workflows</td>
+			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;Customisable Workflows&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">Customisable workflows</td>
 			<td data-sheets-value="{&quot;1&quot;:2,&quot;2&quot;:&quot;✓&quot;}" style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;text-align: center;">✓</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
 			<td style="overflow: hidden;padding: 2px 3px 2px 3px;vertical-align: bottom;mso-line-height-rule: exactly;-ms-text-size-adjust: 100%;-webkit-text-size-adjust: 100%;border: 1px solid #cccccc;">&nbsp;</td>
