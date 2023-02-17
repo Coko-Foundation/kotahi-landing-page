@@ -83,15 +83,6 @@ person:
       Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
     top: 0
     left: -1
-  - name: Tonya White
-    avatar: /static/images/uploads/tonya-white-2.jpg
-    text: >-
-      Kotahi User
-
-
-      Editor-in-Chief of the Organization of Human Brain Mapping Journal. Tonia completed her PhD at the Erasmus University in September 2010.
-    top: 0
-    left: 0
   - text: >-
       Kotahi User
 
