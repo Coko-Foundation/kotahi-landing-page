@@ -8,7 +8,7 @@ module.exports = async function (eleventyConfig) {
       .get(
         `${config.releaseApi.gitlaburl}/api/v4/projects/${config.releaseApi.projectId}/releases/`,
         {
-          headers: `PRIVATE-TOKEN ${config.releaseApi.token}`,
+          headers: `PRIVATE-TOKEN ${process.env["RELEASETOKEN"]}`,
         }
       )
       .then((response) => {

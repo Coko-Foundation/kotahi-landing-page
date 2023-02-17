@@ -1,3 +1,5 @@
+variables:
+  GITLAB_RELEASE_TOKEN: "$TOKEN"
 pages:
   image: node:lts-buster
   cache:
@@ -6,7 +8,7 @@ pages:
       - node_modules/
   script:
     - npm install
-    - npm run build
+    - TOKEN="$TOKEN" npm run build
   artifacts:
     paths:
       - public
