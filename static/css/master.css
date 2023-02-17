@@ -45,6 +45,7 @@
   --color-primary: rgb(47, 172, 102, 1);
   --color-primary-light: rgb(213, 238, 224);
   --color-body: black;
+  --color-grey: #efefef;
   --color-link: var(--color-primary);
   --logoColor: var(--color-primary);
   --font-body: 'Faune';
@@ -67,7 +68,11 @@ body {
   font-family: var(--font-body);
   line-height: 1.4;
   margin: 0 auto;
-  max-width: 1700px;
+}
+
+article {
+    max-width: 2000px;
+    margin: auto;
 }
 
 .linesTest {
@@ -78,7 +83,7 @@ body {
   left: 0;
   position: absolute;
   width: 98vw;
-  height: 500vh;
+  height: 100%;
   overflow: hidden;
   opacity: 0.8;
 }
@@ -283,7 +288,8 @@ aside.topbar ul li {
 
 /* Flexlist layout */
 .intro {
-  margin: 0 auto 3em;
+/* max-widt: 10ch; */
+  margin-bottom: 3em;
 }
 
 .intro p {
@@ -562,7 +568,7 @@ input::placeholder {
     grid-template-columns: auto;
     grid-gap: 0%;
   }
-  .news .imgLink {
+  :is(.news, .releases) .imgLink {
     display: none;
   }
   aside.topbar nav {
@@ -651,40 +657,40 @@ input::placeholder {
   }
 }
 
-.news header {
+:is(.news, .releases) header {
   font-size: 1.2em;
   margin-bottom: 4em;
 }
 
-.news article {
+:is(.news, .releases) article {
   max-width: 1800px;
   margin: 2em auto;
 }
 
-.news article h2 {
+:is(.news, .releases) article h2 {
   color: var(--color-primary);
   margin-top: 0;
 }
 
-:is(.newsingle, .news) main :is(p, li) {
+:is(.releases, .newsingle, .news) main :is(p, li) {
   max-width: 60ch;
   font-size: 1.3em;
 }
 
-.news article section {
+:is(.news, .releases) article section {
   border-bottom: 2px dashed var(--color-primary-light);
   margin-bottom: 5em;
   min-height: 400px;
 }
 
-.news .date,
+:is(.news, .releases) .date,
 .newsingle {
   border-top: 1px solid var(--color-primary);
   display: inline-block;
   margin-bottom: 0;
 }
 
-.news .pagetitle {
+:is(.news, .releases) .pagetitle {
   text-transform: uppercase;
   color: var(--color-body, black);
   margin-left: 10vw;
@@ -696,7 +702,7 @@ input::placeholder {
   font-weight: 300;
 }
 
-.news footer p,
+:is(.news, .releases) footer p,
 .newsingle footer p {
   max-width: unset;
   margin-left: unset;
@@ -722,7 +728,7 @@ input::placeholder {
   cursor: zoom-in;
 }
 
-.news article img {
+:is(.news, .releases) article img {
   height: 100%;
   max-width: 300px;
   object-fit: contain;
@@ -756,7 +762,7 @@ input::placeholder {
   color: white;
 }
 
-.news article .figuremodal img {
+:is(.news, .releases) article .figuremodal img {
   width: 100%;
   height: auto;
   object-fit: contain;
@@ -767,7 +773,7 @@ input::placeholder {
   display: none;
 }
 
-.news h2 {
+h2 {
   scroll-margin: 2em;
 }
 
@@ -777,7 +783,7 @@ input::placeholder {
 }
 
 .newsingle ol,
-.news ol,
+:is(.news, .releases) ol,
 .newsingle ul,
 .news ul {
   max-width: 60ch;
@@ -864,3 +870,32 @@ and also iPads specifically.
     padding: 0;
   }
 }
+
+.releases article section {
+  max-width: 80ch;
+}
+
+pre {
+  background: #efefef;
+  padding: 1em 2ch;
+  overflow-x: auto;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.8em;
+  margin-bottom: 4em;
+}
+.releases .release-entry {
+  margin: 3em auto;
+}
+
+.releases .release-entry img {
+  border: 1px solid var(--color-grey);
+  display: block;
+  width: 100%;
+  margin-top: 1em;
+  margin-bottom: 4em;
+  max-width: unset;
+}
+
+

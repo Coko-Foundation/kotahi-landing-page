@@ -1,0 +1,80 @@
+---
+title: 'Releases'
+permalink: '/releases/'
+class: releases
+intro: Release source code and further formation for each release can be found here.
+---
+{% extends "base.njk" %}
+{% block content %}
+    <article>
+        <div class="intro">
+            <h1 class="">{{ title }}</h1>
+            {{ intro | markdownify | safe }}
+        </div>
+        {% for release in gitlabReleases  %}
+            <section class="release-entry">
+                <div class="date">{{ release.date | fulldate }}</div>
+                <h2 id="{{ release.name | slug }}">{{ release.name }}</h2>
+                <div class="content">{{ release.description | markdownify | safe }}</div>
+            </section>
+        {% endfor %}
+    </article>
+{% endblock %}
+
+
+{% block scripts %}
+    <script>
+        document
+            .querySelectorAll('.imgLink')
+            .forEach(el => {
+                console.log(el);
+                el.addEventListener('click', function (event) {
+                    event.preventDefault;
+                    el
+                        .nextElementSibling
+                        .classList
+                        .toggle('hide');
+                })
+
+                document
+                    .querySelectorAll('.figuremodal')
+                    .forEach(modal => {
+                        modal.addEventListener('click', function (event) {
+                            event.preventDefault;
+                            this
+                                .classList
+                                .toggle('hide');
+                        })
+                    })
+
+                //    document
+                //      .querySelectorAll('.close')
+                //    .forEach(btn => {
+                //       btn.addEventListener('click', function (event) {
+                //         event.preventDefault;
+                //       btn
+                //         .closest('.figuremodal')
+                //       .classList
+                //     .toggle('hide');
+                //  })
+                // })
+
+            })
+    </script>
+{% endblock %}
+{% macro createBlorp(image, top, left) %}
+    <a class="imgLink" href="#{{ image | slug }}">
+        <figure>
+            <img style="left:{{ left }}px;
+                        top:{{ top }}px"
+                 src="{{ image | replace("/static", "")}}"/>
+        </figure>
+    </a>
+    <div class="figuremodal hide" id="{{ image | slug }}">
+        {# <button class="close">close</button> #}
+        <img id="{{ image | slug }}"
+             style="left:{{ left }}px;
+                    top:{{ top }}px"
+             src="{{ image | replace("/static", "")}}"/>
+    </div>
+{% endmacro %}

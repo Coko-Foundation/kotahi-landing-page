@@ -1,40 +1,27 @@
 {% extends "base.njk" %}
-
 {% block content %}
-
-  <div class="linesTest">
-    <div class="firstLine">{% include "modules/line.njk" %}</div>
-    <div class="secondLine">{% include "modules/line.njk" %}</div>
-  </div>
-  
-  <article class="features">
-    <div class="intro">
-    <h2>{{title}}</h2>
-    {{content | safe}}
-    </div>
-
-    {% for feature in features %}
-      <section class="flexlist">
-        <div>
-        <h3>{{feature.name}}</h3>
-        {{feature.text | markdownify | safe}}
-        </div>
-        <figure>    
-        <img src="{{feature.avatar | replace("/static", "")}}"/>
-        </figure>
-      </section>
-    {% endfor %}
- 
-  </article>
+    <article class="features">
+        <header class="intro">
+            <h1>{{ title }}</h1>
+            {{ content | safe }}
+        </header>
+        {% for feature in features %}
+            <section class="flexlist">
+                <div>
+                    <h3>{{ feature.name }}</h3>
+                    {{ feature.text | markdownify | safe }}
+                </div>
+                <figure>
+                    <img src="{{ feature.avatar | replace("/static", "")}}"/>
+                </figure>
+            </section>
+        {% endfor %}
+    </article>
 {% endblock %}
-
-
 {# {% block further %}
   {% include "modules/further.njk" %}
 {% endblock %} #}
-
 {% block further %}
-{% include "modules/further.njk" %}
-
-{% include "modules/sponsors.njk" %}
+    {% include "modules/further.njk" %}
+    {% include "modules/sponsors.njk" %}
 {% endblock %}
