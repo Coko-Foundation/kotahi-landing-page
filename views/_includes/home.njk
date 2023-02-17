@@ -20,9 +20,11 @@
         {% block content %}
             <header>
                 {% include "modules/logo.njk" %}
-                <h2 class="subtitle">{{ subtitle }}</h2>
-                {{ content | safe }}
-        {% include "modules/menu.njk" %}
+                <div class="header-text">
+                    <h2 class="subtitle">{{ subtitle }}</h2>
+                    {{ content | safe }}
+                {% include "modules/menu.njk" %}
+                </div>
             </header>
         {% endblock %}
         {% block footer %}

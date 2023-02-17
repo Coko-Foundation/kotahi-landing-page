@@ -75,9 +75,9 @@ collections:
             fields:
               - {label: Name, name: name, widget: string}
               - {label: Logo, name: logo, widget: image}
-  - name: "news"
+  - name: "releases"
     label: "news" # Used in the UI
-    folder: "views/news/" # The path to the folder where the documents are stored
+    folder: "views/releases/" # The path to the folder where the documents are stored
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     create: true
     fields:

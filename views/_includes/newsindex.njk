@@ -1,44 +1,30 @@
 {% extends "base.njk" %}
-
 {% block content %}
     <article>
-
-        <h1 class="pagetitle">{{title}}</h1>
-
-    <p>Release source code and further formation for each release can be found <a href='https://gitlab.coko.foundation/kotahi/kotahi/-/releases'>here</a>.</p><br>
-
-        {% for item in collections.news | reverse%}
-
+        <header>
+            <h1 class="">{{ title }}</h1>
+            <p>
+                Release source code and further formation for each release can be found <a href='https://gitlab.coko.foundation/kotahi/kotahi/-/releases'>here</a>.
+            </p>
+            <br>
+        </header>
+        {% for item in collections.news | reverse %}
             <section>
-                {# <div class="date"> {{item.date.getUTCMonth() + 1}} / {{item.date.getUTCDate()}} / {{item.date.getUTCFullYear()}} </div> #}
-                <div class="date">
-                    {{item.date | fulldate}}
-                </div>
-                {% if item.data.picture %}
-
-                    {{createBlorp(item.data.picture, 0, 0)}}
-                {% endif %}
-
-                <h2 id="{{item.data.title | slug}}">{{item.data.title}}</h2>
-                <div class="content">
-                    {{item.templateContent | safe}}
-                </div>
+                {# <div class="date">{{item.date.getUTCMonth() + 1}} / {{item.date.getUTCDate()}} / {{item.date.getUTCFullYear()}}</div> #}
+                <div class="date">{{ item.date | fulldate }}</div>
+                {% if item.data.picture %}{{ createBlorp(item.data.picture, 0, 0)}}{% endif %}
+                <h2 id="{{ item.data.title | slug }}">{{ item.data.title }}</h2>
+                <div class="content">{{ item.templateContent | safe }}</div>
             </section>
         {% endfor %}
-
     </article>
-
 {% endblock %}
-
 {% block further %}
     {% include "modules/further.njk" %}
-
     {% include "modules/sponsors.njk" %}
 {% endblock %}
-
 {% block scripts %}
     <script>
-
         document
             .querySelectorAll('.imgLink')
             .forEach(el => {
@@ -76,16 +62,20 @@
 
             })
     </script>
-
 {% endblock %}
-
 {% macro createBlorp(image, top, left) %}
-
-    <a class="imgLink" href="#{{image | slug}}">
-        <figure><img style="left:{{left}}px; top:{{top}}px" src="{{image | replace("/static", "")}}"/></figure>
+    <a class="imgLink" href="#{{ image | slug }}">
+        <figure>
+            <img style="left:{{ left }}px;
+                        top:{{ top }}px"
+                 src="{{ image | replace("/static", "")}}"/>
+        </figure>
     </a>
-    <div class="figuremodal hide" id="{{image | slug}}">
+    <div class="figuremodal hide" id="{{ image | slug }}">
         {# <button class="close">close</button> #}
-        <img id="{{image | slug}}" style="left:{{left}}px; top:{{top}}px" src="{{image | replace("/static", "")}}"/>
+        <img id="{{ image | slug }}"
+             style="left:{{ left }}px;
+                    top:{{ top }}px"
+             src="{{ image | replace("/static", "")}}"/>
     </div>
 {% endmacro %}
