@@ -251,14 +251,13 @@ aside.topbar figure.logo {
   min-width: 200px;
 }
 
-aside.topbar nav {
+.topbar nav {
   text-align: right;
   display: flex;
   flex-direction: column;
   align-items: end;
   justify-content: end;
-  font-size: 1.4em;
-  margin-right: 20px;
+  font-size: 1.3em;
 }
 
 aside.topbar ul {
@@ -667,7 +666,7 @@ input::placeholder {
   margin-top: 0;
 }
 
-:is(.newsingle, .news) :is(p, li) {
+:is(.newsingle, .news) main :is(p, li) {
   max-width: 60ch;
   font-size: 1.3em;
 }
