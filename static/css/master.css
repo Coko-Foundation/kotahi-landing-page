@@ -654,6 +654,7 @@ input::placeholder {
 
 .news header {
   font-size: 1.2em;
+  margin-bottom: 4em;
 }
 
 .news article {
