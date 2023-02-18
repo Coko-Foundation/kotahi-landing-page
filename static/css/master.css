@@ -148,6 +148,7 @@ a:hover {
   color: white;
   grid-template-columns: [logoflower-start] .8fr [logoflower-end logotext-start] 5fr [logotext-end];
   /* grid-template-rows: [logoflower-start] 15.4% [logoflower-end logotext-start] 1fr [logotext-end]; */
+
 }
 
 .home header p {
@@ -899,4 +900,38 @@ pre {
   max-width: unset;
 }
 
+.links {
+  margin-bottom: 3em;
+}
 
+
+.links h3  {
+  /* display: none; */
+  text-transform: uppercase;
+  font-weight:400;
+  font-size: .9em;
+
+}
+
+.links ul {
+  width: auto;
+  list-style-type: none;;
+  padding: 0;
+  display: flex;
+}
+.links ul li {
+  display: inline-block;
+  margin-right: 4ch;
+  background: var(--color-primary-light);
+  padding: .4em 2ch;
+  text-align: center;
+}
+
+
+.links ul li a {
+  border: none;
+}
+.links ul li:hover a {
+  background: var(--color-primary);
+  color: white;
+}

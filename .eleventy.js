@@ -4,6 +4,7 @@ let blockEmbedPlugin = require('markdown-it-block-embed')
 let html5Embed = require('markdown-it-html5-embed')
 let frame = require('markdown-it-iframe')
 let gitlabReleases = require('./plugins/gitlabRelease.js')
+var flatten = require('flat')
 
 module.exports = function (eleventyConfig) {
   // getGitlabReleaseApi
@@ -16,13 +17,6 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ 'static/admin': 'admin' })
   eleventyConfig.addPassthroughCopy({ 'static/images': 'images' })
   eleventyConfig.addPassthroughCopy({ 'static/font': 'font' })
-
-  // module.exports = function(eleventyConfig) {
-  //   // Filter source file names using a glob
-  //   eleventyConfig.addCollection("news", function(collectionApi) {
-  //     return collectionApi.getFilteredByTags("news");
-  //   });
-  // };
 
   // packages for markdown
   let markdownLib = markdownIt({ html: true })
@@ -47,6 +41,10 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addFilter('markdownify', (value) => markdownLib.render(value))
 
+  eleventyConfig.addFilter('showAvailableMeta', function (value) {
+    return propertiesToArray(value)
+  })
+
   eleventyConfig.addFilter('fulldate', (value) => {
     const options = {
       year: 'numeric',
@@ -65,4 +63,15 @@ module.exports = function (eleventyConfig) {
       includes: '_includes',
     },
   }
+}
+
+function propertiesToArray(value) {
+  let stuff = flatten(value, { maxDepth: 10 })
+  let content = ''
+  for (var key in stuff) {
+    content += `<section><div class="meta">${key}</div><div class="value">${
+      stuff[key] != null ? stuff[key] : ''
+    }</div></section>`
+  }
+  return content
 }

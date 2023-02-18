@@ -15,52 +15,63 @@ intro: Release source code and further formation for each release can be found h
             <section class="release-entry">
                 <div class="date">{{ release.created_at | fulldate }}</div>
                 <h2 id="{{ release.name | slug }}">{{ release.name }}</h2>
+                {# links #}   <div class="links">
+
+                    {# {{release._links}} #}
+                    <h3>Downloads</h3>
+                    <ul class="downloadLinks">
+                        {% for link in release.assets.sources %}
+                            <li>
+                                <a href="{{ link.url }}">{{ release.tag_name }} ({{ link.format }})</a>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+
                 <div class="content">{{ release.description | markdownify | safe }}</div>
-            </section>
+                         </section>
         {% endfor %}
     </article>
 {% endblock %}
-
-
 {% block scripts %}
-    <script>
-        document
-            .querySelectorAll('.imgLink')
-            .forEach(el => {
-                console.log(el);
-                el.addEventListener('click', function (event) {
-                    event.preventDefault;
-                    el
-                        .nextElementSibling
-                        .classList
-                        .toggle('hide');
-                })
-
-                document
-                    .querySelectorAll('.figuremodal')
-                    .forEach(modal => {
-                        modal.addEventListener('click', function (event) {
-                            event.preventDefault;
-                            this
-                                .classList
-                                .toggle('hide');
-                        })
-                    })
-
-                //    document
-                //      .querySelectorAll('.close')
-                //    .forEach(btn => {
-                //       btn.addEventListener('click', function (event) {
-                //         event.preventDefault;
-                //       btn
-                //         .closest('.figuremodal')
-                //       .classList
-                //     .toggle('hide');
-                //  })
-                // })
-
-            })
-    </script>
+    {# <script> #}
+    {#     document #}
+    {#         .querySelectorAll('.imgLink') #}
+    {#         .forEach(el => { #}
+    {#             console.log(el); #}
+    {#             el.addEventListener('click', function (event) { #}
+    {#                 event.preventDefault; #}
+    {#                 el #}
+    {#                     .nextElementSibling #}
+    {#                     .classList #}
+    {#                     .toggle('hide'); #}
+    {#             }) #}
+    {##}
+    {#             document #}
+    {#                 .querySelectorAll('.figuremodal') #}
+    {#                 .forEach(modal => { #}
+    {#                     modal.addEventListener('click', function (event) { #}
+    {#                         event.preventDefault; #}
+    {#                         this #}
+    {#                             .classList #}
+    {#                             .toggle('hide'); #}
+    {#                     }) #}
+    {#                 }) #}
+    {##}
+    {#             //    document #}
+    {#             //      .querySelectorAll('.close') #}
+    {#             //    .forEach(btn => { #}
+    {#             //       btn.addEventListener('click', function (event) { #}
+    {#             //         event.preventDefault; #}
+    {#             //       btn #}
+    {#             //         .closest('.figuremodal') #}
+    {#             //       .classList #}
+    {#             //     .toggle('hide'); #}
+    {#             //  }) #}
+    {#             // }) #}
+    {##}
+    {#         }) #}
+    {# </script> #}
 {% endblock %}
 {% macro createBlorp(image, top, left) %}
     <a class="imgLink" href="#{{ image | slug }}">
