@@ -22,7 +22,7 @@ intro: Release source code and further formation for each release can be found h
                     <ul class="downloadLinks">
                         {% for link in release.assets.sources %}
                             <li>
-                                <a href="{{ link.url }}">{{ release.tag_name }} ({{ link.format }})</a>
+                                <a href="{{ link.url }}">Source code {{ release.tag_name }} ({{ link.format }})</a>
                             </li>
                         {% endfor %}
                     </ul>
