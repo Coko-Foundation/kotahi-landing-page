@@ -13,7 +13,7 @@ intro: Release source code and further formation for each release can be found h
         </div>
         {% for release in gitlabReleases  %}
             <section class="release-entry">
-                <div class="date">{{ release.date | fulldate }}</div>
+                <div class="date">{{ release.created_at | fulldate }}</div>
                 <h2 id="{{ release.name | slug }}">{{ release.name }}</h2>
                 <div class="content">{{ release.description | markdownify | safe }}</div>
             </section>

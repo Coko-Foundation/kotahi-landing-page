@@ -9,8 +9,7 @@ module.exports = function (eleventyConfig) {
   // getGitlabReleaseApi
   // eleventyConfig.addCollection('gitlabReleases', gitlabReleases)
 
-
-  eleventyConfig.addPlugin(gitlabReleases);
+  eleventyConfig.addPlugin(gitlabReleases)
 
   eleventyConfig.addPassthroughCopy({ 'static/css': 'css' })
   eleventyConfig.addPassthroughCopy({ 'static/js': 'js' })
@@ -47,12 +46,17 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.setLibrary('md', markdownLib)
 
   eleventyConfig.addFilter('markdownify', (value) => markdownLib.render(value))
-  eleventyConfig.addFilter('fulldate', (value) =>
-    Intl.DateTimeFormat('en-GB', {
-      dateStyle: 'medium',
-      timeStyle: 'short',
-    }).format(value)
-  )
+
+  eleventyConfig.addFilter('fulldate', (value) => {
+    const options = {
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric',
+    }
+    const date = new Date(value)
+    if (isNaN(date)) return value
+    return Intl.DateTimeFormat('en-GB', options).format(date)
+  })
 
   return {
     dir: {
