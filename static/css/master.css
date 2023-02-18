@@ -146,8 +146,8 @@ a:hover {
   font-size: 1.2em;
   display: grid;
   color: white;
-  grid-template-columns: [logoflower-start] 15.4% [logoflower-end logotext-start] 1fr [logotext-end];
-  grid-template-rows: [logoflower-start] 15.4% [logoflower-end logotext-start] 1fr [logotext-end];
+  grid-template-columns: [logoflower-start] .8fr [logoflower-end logotext-start] 5fr [logotext-end];
+  /* grid-template-rows: [logoflower-start] 15.4% [logoflower-end logotext-start] 1fr [logotext-end]; */
 }
 
 .home header p {
@@ -160,7 +160,8 @@ a:hover {
 
 .home figure.logo {
   grid-column: 1/-1;
-  width: 40%;
+  max-width: 500px;
+  /* width: 40%; */
 }
 
 .home figure.logo svg {
