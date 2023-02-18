@@ -931,7 +931,7 @@ pre {
 .links ul li a {
   border: none;
 }
-.links ul li:hover a {
+.links ul li:hover {
   background: var(--color-primary);
   color: white;
 }
