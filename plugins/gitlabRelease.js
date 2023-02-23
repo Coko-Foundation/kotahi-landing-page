@@ -8,16 +8,21 @@ module.exports = async function (eleventyConfig) {
       .get(
         `${config.releaseApi.gitlaburl}/api/v4/projects/${config.releaseApi.projectId}/releases/`,
         {
-          headers: `PRIVATE-TOKEN ${process.env["RELEASETOKEN"]}`,
+          method: 'GET',
+          mode: 'cors',
+          headers: process.env['RELEASETOKEN']
+            ? `PRIVATE-TOKEN ${process.env['RELEASETOKEN']}`
+            : '',
         }
       )
       .then((response) => {
         // console.log(response.data)
         let urlregex = /\]\(\/uploads/g
+
         response.data.forEach((entry) => {
-          entry.description = entry.description.replace(
+          entry.description.description = response.data.description.replace(
             urlregex,
-            `](${config.releaseApi.gitlaburl}/${config.releaseApi.gitlabgroup}/${config.releaseApi.gitlabproject}/uploads`
+            `](${config.releaseApi.gitlaburl}/uploads`
           )
         })
 
