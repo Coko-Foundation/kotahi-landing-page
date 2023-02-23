@@ -7,8 +7,6 @@ let gitlabReleases = require('./plugins/gitlabRelease.js')
 var flatten = require('flat')
 
 module.exports = function (eleventyConfig) {
-  // getGitlabReleaseApi
-  // eleventyConfig.addCollection('gitlabReleases', gitlabReleases)
 
   eleventyConfig.addPlugin(gitlabReleases)
 
