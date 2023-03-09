@@ -15,6 +15,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ 'static/admin': 'admin' })
   eleventyConfig.addPassthroughCopy({ 'static/images': 'images' })
   eleventyConfig.addPassthroughCopy({ 'static/font': 'font' })
+  eleventyConfig.addPassthroughCopy({ 'static/images/favicons': '/' })
 
   // packages for markdown
   let markdownLib = markdownIt({ html: true })

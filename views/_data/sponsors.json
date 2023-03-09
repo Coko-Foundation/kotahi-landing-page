@@ -31,6 +31,11 @@
       "url": "https://sciety.org/"
     },
     {
+      "name": "Collab",
+      "logo": "/static/images/uploads/biophysics-colab.svg",
+      "url": "https://www.sciencecolab.org/biophysics-colab"
+    },
+    {
       "name": "Wacren",
       "logo": "/static/images/uploads/wacren.png",
       "url": "https://www.wacren.net/"
