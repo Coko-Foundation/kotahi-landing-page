@@ -8,1178 +8,199 @@ Whitepaper: <p></p>
 
 You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
 
-<table>
-  <thead>
-		<tr>
-			<th>Features</th>
-			<th>Current</th>
-			<th>Q1 2023</th>
-			<th>Q2 2023</th>
-			<th>Q3 2023</th>
-			<th>Q4 2023</th>
-		</tr>
-    </thead>
-	<tbody>
-		<tr class="headerRow">
-			<th colspan="7">Stack</th>
-		</tr>
-		<tr>
-			<td>Node</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>React</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Expressjs</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>GraphQL</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Postgres</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Minio</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>CokoServer</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr class="headerRow">
-			<th colspan="7">Tests</th>
-		</tr>
-		<tr>
-			<td>Continuous Integration</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Cypress</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-   	<tr class="headerRow">
-			<th colspan="7">Deployment</th>
-		</tr>
-		<tr>
-			<td>Docker</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr class="headerRow">
-			<th colspan="7">Microservices</th>
-		</tr>
-		<tr>
-			<td>XSweet (MS Word conversion)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Pagedjs (PDF rendering)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Anystyle (Citation parser)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>FLAX (Publishing frontend)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr class="headerRow">
-			<th colspan="7">Integrations</th>
-		</tr>
-		<tr>
-			<td>Import API</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Export API</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Sciety</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>bioRxiv</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>medRxiv</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>PubMed</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>EuropePMC</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Semantic Scholar</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>ORCID</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>CrossRef</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Hypothesis</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>COAR notify</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>DocMaps</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>SSO Support</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>FLAX</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>ROR</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-		</tr>
-    <tr class="headerRow">
-			<th colspan="7">Features</th>
-		</tr>
-    <tr class="headerRow lvl2">
-			<th colspan="7">General</th>
-		</tr>
-		<tr>
-			<td>Modern interface</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Role based</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Single Login for all roles</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>1 User, multiple roles</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Integrated dashboards</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Open Source</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>White labelable</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Intuitive UI</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>S3 compatible storage</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-    <tr class="headerRow lvl2">
-			<th colspan="7">System</th>
-		</tr>
-		<tr>
-			<td>End to End Solution</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Single Source Publishing</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Multitenancy (seperate groups)</td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Multitenancy (move data between groups)</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>✓</td>
-		</tr>
-		<tr>
-			<td>Configureable workflows</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Plugin architecture</td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-   	<tr class="headerRow lvl2">
-			<th colspan="7">Workflows</th>
-		</tr>
-		<tr>
-			<td>Journal workflows</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Preprint reviews</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>PRC workflows</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Conference proceedings workflows</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Review-only workflow</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Submission-only workflow</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Production-only workflow</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Micropubs workflows</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Arbitary workflows (book reviews, funding proposals etc)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-   	<tr class="headerRow lvl2">
-			<th colspan="7">Admin</th>
-		</tr>
-		<tr>
-			<td>User management</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Customisable submission forms</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Customisable review forms</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Customisable decision forms</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Editorial team management</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Customisable workflows</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Frontend configuration manager</td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Customisable manuscripts table display</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Payment Processor</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-		</tr>
-		<tr class="headerRow lvl2">
-			<th colspan="7">Notifications and communications</th>
-		</tr>
-		<tr>
-			<td>Live chat (editorial team)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Live chat (with author)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Video calls (editorial team)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Email notifications</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Event notifications</td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Task notifications</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Presence indicators</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Create / customise email notification templates (backend)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Interface to draft email notifcations (frontend)</td> 
-			<td></td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Threaded discussions</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr> 
-    <tr class="headerRow lvl2">
-			<th colspan="7">Submission</th>
-		</tr>
-		<tr>
-			<td>Author dashboard</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>User profile pages</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Automatic ingestion</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Manual submission</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Ad-hoc submission</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Invited submissions</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Author invitation</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Attachments</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>URL submission support</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Inbrowser article editing</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Citation parsing</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Docx ingestion</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Submission attachments (LaTeX, zip files etc)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Support data attachments</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Validate DOIs on submission/import</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-   	<tr class="headerRow lvl2">
-			<th colspan="7">Article Editing</th>
-		</tr>
-		<tr>
-			<td>Math support</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Semantic markup</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Citation parsing</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Tables</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Images</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Comments</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Track changes</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Concurrent editing</td>
-			<td></td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Asset manager</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-    <tr class="headerRow lvl2">
-			<th colspan="7">Editorial</th>
-		</tr>
-		<tr>
-			<td>Editorial dashboard</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Tokenised reviewer invitations</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Tokenised author Invitations</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Manuscript sorting</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Customisable taxonomy</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Peer review cycle overview dashboard</td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Versioned manuscript and metadata</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Archiving submissions</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>State indicators</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Manuscrupt grouping</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Simple search</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Advanced expression search</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-   	<tr class="headerRow lvl2">
-			<th colspan="7">Task Management</th>
-		</tr>
-		<tr>
-			<td>Task manager</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Customisable Task Templates</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Duration and Date Tracking</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-    <tr class="headerRow lvl2">
-			<th colspan="7">Review</th>
-		</tr>
-		<tr>
-			<td>Reviewer Dashboard</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Customisable review process</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Double blind</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Single blind</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Open peer review</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Shared review writing</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Independent review writing</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-    <tr class="headerRow lvl2">
-			<th colspan="7">Production</th>
-		</tr>
-		<tr>
-			<td>Push button JATS export</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Push button PDF export</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Push Button HTML Export</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Automated typesetting</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Copy editing</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Author proofs</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Corrections</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Semantic tagging (XML markup)</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Math</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-        <tr class="headerRow lvl2">
-			<th colspan="7">Publishing</th>
-		</tr>
-		<tr>
-			<td>Customisable publishing</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Easily 'select and publish' form field data</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Publish anywhere</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Staged publishing</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>FLAX management UI</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>✓</td>
-			<td></td>
-		</tr>
-    <tr class="headerRow lvl2">
-			<th colspan="7">Reports</th>
-		</tr>
-		<tr>
-			<td>Realtime reports</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Summary</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>By role</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Date range filtering</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<td>Status board</td>
-			<td>✓</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-	</tbody>
-</table>
+{% featureTable %}
+{% featureTitle "Stack" %}
+{% feature "Stack" %}
+{% feature "Node" %}
+{% feature "React" %}
+{% feature "Expressjs" %}
+{% feature "GraphQL" %}
+{% feature "Postgres" %}
+{% feature "Minio" %}
+{% feature "CokoServer" %}
+
+{% featureTitle "Tests" %}
+{% feature "Tests" %}
+{% feature "Continuous Integration" %}
+{% feature "Cypress" %}
+
+{% featureTitle "Deployment" %}
+{% feature "Deployment" %}
+{% feature "Docker" %}
+
+{% featureTitle "Microservices" %}
+{% feature "Microservices" %}
+{% feature "XSweet (MS Word conversion)" %}
+{% feature "Pagedjs (PDF rendering)" %}
+{% feature "Anystyle (Citation parser)" %}
+{% feature "FLAX (Publishing frontend)" %}
+
+{% featureTitle "Integrations" %}
+{% feature "Integrations" %}
+{% feature "Import API" %}
+{% feature "Export API" %}
+{% feature "Sciety" %}
+{% feature "bioRxiv" %}
+{% feature "medRxiv" %}
+{% feature "PubMed" %}
+{% feature "EuropePMC" %}
+{% feature "Semantic Scholar" %}
+{% feature "ORCID" %}
+{% feature "CrossRef" %}
+{% feature "Hypothesis" %}
+{% feature "COAR notify", "23q3" %}
+{% feature "DocMaps" %}
+{% feature "SSO Support" %}
+{% feature "FLAX" %}
+{% feature "ROR" , "23q3" %}
+
+{% featureTitle "Features" %}
+{% feature "Features" %}
+
+{% featureTitle "General" %}
+{% feature "General" %}
+{% feature "Modern interface" %}
+{% feature "Role based" %}
+{% feature "Single Login for all roles" %}
+{% feature "1 User, multiple roles" %}
+{% feature "Integrated dashboards" %}
+{% feature "Open Source" %}
+{% feature "White labelable" %}
+{% feature "Intuitive UI" %}
+{% feature "S3 compatible storage" %}
+
+{% featureTitle "System" %}
+{% feature "System" %}
+{% feature "End to End Solution" %}
+{% feature "Single Source Publishing" %}
+{% feature "Multitenancy (seperate groups)" , "23q1" %}
+{% feature "Multitenancy (move data between groups)", "23q4" %}
+{% feature "Configureable workflows" %}
+{% feature "Plugin architecture" , "23q1" %}
+
+{% featureTitle "Workflows" %}
+{% feature "Workflows" %}
+{% feature "Journal workflows" %}
+{% feature "Preprint reviews" %}
+{% feature "PRC workflows" %}
+{% feature "Conference proceedings workflows" %}
+{% feature "Review-only workflow" %}
+{% feature "Submission-only workflow" %}
+{% feature "Production-only workflow" %}
+{% feature "Micropubs workflows" %}
+{% feature "Arbitary workflows (book reviews, funding proposals etc)" %}
+
+{% featureTitle "Admin" %}
+{% feature "Admin" %}
+{% feature "User management" %}
+{% feature "Customisable submission forms" %}
+{% feature "Customisable review forms" %}
+{% feature "Customisable decision forms" %}
+{% feature "Editorial team management" %}
+{% feature "Customisable workflows" %}
+{% feature "Frontend configuration manager", "23q1" %}
+{% feature "Customisable manuscripts table display" %}
+{% feature "Payment Processor" , "23q3" %}
+
+{% featureTitle "Notifications and communications" %}
+{% feature "Notifications and communications" %}
+{% feature "Live chat (editorial team)" %}
+{% feature "Live chat (with author)" %}
+{% feature "Video calls (editorial team)" %}
+{% feature "Email notifications" %}
+{% feature "Event notifications", "23q1" %}
+{% feature "Task notifications" %}
+{% feature "Presence indicators" %}
+{% feature "Create / customise email notification templates (backend)" %}
+{% feature "Interface to draft email notifcations (frontend)", "23q2" %}
+{% feature "Threaded discussions" %}
+
+{% featureTitle "Submission" %}
+{% feature "Submission" %}
+{% feature "Author dashboard" %}
+{% feature "User profile pages" %}
+{% feature "Automatic ingestion" %}
+{% feature "Manual submission" %}
+{% feature "Ad-hoc submission" %}
+{% feature "Invited submissions" %}
+{% feature "Author invitation" %}
+{% feature "Attachments" %}
+{% feature "URL submission support" %}
+{% feature "Inbrowser article editing" %}
+{% feature "Citation parsing" %}
+{% feature "Docx ingestion" %}
+{% feature "Submission attachments (LaTeX, zip files etc)" %}
+{% feature "Support data attachments" %}
+{% feature "Validate DOIs on submission/import" %}
+
+{% featureTitle "Article Editing" %}
+{% feature "Article Editing" %}
+{% feature "Math support" %}
+{% feature "Semantic markup" %}
+{% feature "Citation parsing" %}
+{% feature "Tables" %}
+{% feature "Images" %}
+{% feature "Comments" %}
+{% feature "Track changes" %}
+{% feature "Concurrent editing", "23q2" %}
+{% feature "Asset manager" %}
+
+{% featureTitle "Editorial" %}
+{% feature "Editorial" %}
+{% feature "Editorial dashboard" %}
+{% feature "Tokenised reviewer invitations" %}
+{% feature "Tokenised author Invitations" %}
+{% feature "Manuscript sorting" %}
+{% feature "Customisable taxonomy" %}
+{% feature "Peer review cycle overview dashboard", "23q1" %}
+{% feature "Versioned manuscript and metadata" %}
+{% feature "Archiving submissions" %}
+{% feature "State indicators" %}
+{% feature "Manuscrupt grouping" %}
+{% feature "Simple search" %}
+{% feature "Advanced expression search" %}
+
+{% featureTitle "Task Management" %}
+{% feature "Task Management" %}
+{% feature "Task manager" %}
+{% feature "Customisable Task Templates" %}
+{% feature "Duration and Date Tracking" %}
+
+{% featureTitle "Review" %}
+{% feature "Review" %}
+{% feature "Reviewer Dashboard" %}
+{% feature "Customisable review process" %}
+{% feature "Double blind" %}
+{% feature "Single blind" %}
+{% feature "Open peer review" %}
+{% feature "Shared review writing" %}
+{% feature "Independent review writing" %}
+
+{% featureTitle "Production" %}
+{% feature "Production" %}
+{% feature "Push button JATS export" %}
+{% feature "Push button PDF export" %}
+{% feature "Push Button HTML Export" %}
+{% feature "Automated typesetting" %}
+{% feature "Copy editing" %}
+{% feature "Author proofs" %}
+{% feature "Corrections" %}
+{% feature "Semantic tagging (XML markup)" %}
+{% feature "Math" %}
+
+{% featureTitle "Publishing" %}
+{% feature "Publishing" %}
+{% feature "Customisable publishing" %}
+{% feature "Easily 'select and publish' form field data" %}
+{% feature "Publish anywhere" %}
+{% feature "Staged publishing" %}
+{% feature "FLAX management UI", "23q3" %}
+
+{% featureTitle "Reports" %}
+{% feature "Reports" %}
+{% feature "Realtime reports" %}
+{% feature "Summary" %}
+{% feature "By role" %}
+{% feature "Date range filtering" %}
+{% feature "Status board" %}
+{% endfeatureTable %}

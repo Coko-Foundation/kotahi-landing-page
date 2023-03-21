@@ -5,10 +5,12 @@ let html5Embed = require('markdown-it-html5-embed')
 let frame = require('markdown-it-iframe')
 let gitlabReleases = require('./plugins/gitlabRelease.js')
 var flatten = require('flat')
+const featureTable = require('./plugins/featureTable.js')
 
 module.exports = function (eleventyConfig) {
 
   eleventyConfig.addPlugin(gitlabReleases)
+  eleventyConfig.addPlugin(featureTable)
 
   eleventyConfig.addPassthroughCopy({ 'static/css': 'css' })
   eleventyConfig.addPassthroughCopy({ 'static/js': 'js' })
@@ -16,6 +18,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ 'static/images': 'images' })
   eleventyConfig.addPassthroughCopy({ 'static/font': 'font' })
   eleventyConfig.addPassthroughCopy({ 'static/images/favicons': '/' })
+
 
   // packages for markdown
   let markdownLib = markdownIt({ html: true })
