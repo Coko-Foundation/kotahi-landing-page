@@ -1,6 +1,7 @@
 ---
 layout: feature.njk
 title: Overview
+permalink: /overview
 class: featurepage
 features:
   - text: Kotahi means 'unified' in Māori (we are grateful to iwi for allowing us to

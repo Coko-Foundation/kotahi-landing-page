@@ -1,6 +1,7 @@
 ---
 layout: feature.njk
 title: Features
+permalink: /features/
 class: featurepage
 features:
 Whitepaper: <p></p>

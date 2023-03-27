@@ -1,5 +1,6 @@
 ---
 layout: community.njk
+permalink: /community/
 title: Community
 person:
   - name: Adam Hyde (New Zealand)
