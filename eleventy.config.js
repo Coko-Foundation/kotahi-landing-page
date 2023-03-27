@@ -1,24 +1,31 @@
-let markdownIt = require('markdown-it')
-let implicitFigures = require('markdown-it-implicit-figures')
-let blockEmbedPlugin = require('markdown-it-block-embed')
-let html5Embed = require('markdown-it-html5-embed')
-let frame = require('markdown-it-iframe')
-let gitlabReleases = require('./plugins/gitlabRelease.js')
-var flatten = require('flat')
+const blockEmbedPlugin = require('markdown-it-block-embed')
+const frame = require('markdown-it-iframe')
+const flatten = require('flat')
 const featureTable = require('./plugins/featureTable.js')
+const gitlabreleases = require('./plugins/gitlabreleases.js')
+const html5Embed = require('markdown-it-html5-embed')
+const implicitFigures = require('markdown-it-implicit-figures')
+const markdownIt = require('markdown-it')
 
 module.exports = function (eleventyConfig) {
+  // plugins
 
-  eleventyConfig.addPlugin(gitlabReleases)
+  eleventyConfig.addPlugin(gitlabreleases, {
+    gitlaburl: 'https://gitlab.coko.foundation',
+    gitlabprojectid: '373',
+    gitlabgroup: 'kotahi',
+    gitlabproject: 'kotahi',
+  })
+
   eleventyConfig.addPlugin(featureTable)
 
+  // files copy
   eleventyConfig.addPassthroughCopy({ 'static/css': 'css' })
   eleventyConfig.addPassthroughCopy({ 'static/js': 'js' })
   eleventyConfig.addPassthroughCopy({ 'static/admin': 'admin' })
   eleventyConfig.addPassthroughCopy({ 'static/images': 'images' })
   eleventyConfig.addPassthroughCopy({ 'static/font': 'font' })
   eleventyConfig.addPassthroughCopy({ 'static/images/favicons': '/' })
-
 
   // packages for markdown
   let markdownLib = markdownIt({ html: true })
@@ -60,9 +67,10 @@ module.exports = function (eleventyConfig) {
 
   return {
     dir: {
-      input: 'views',
+      input: 'src',
       output: 'public',
-      includes: '_includes',
+      includes: 'layouts',
+      data: 'data',
     },
   }
 }

@@ -1,0 +1,88 @@
+{% extends "base.njk" %}
+{% block bodyclass %}book-single{% endblock %}
+{% block content %}
+    <section class="next-previous">
+        {# previous and next stuff #}
+        {% for item in collections.sortedByOrder %}
+            {% if (book == item.data.book) and (item.data.order == order - 1) %}
+                <span class="previous">
+                    <span>←</span>
+                    <a href="{{ item.url }}">{{ item.data.title }}</a>
+                </span>
+            {% endif %}
+        {% endfor %}
+        {% for item in collections.sortedByOrder %}
+            {% if (book == item.data.book) and (item.data.order == order + 1) %}
+                <span class="next">
+                    <a href="{{ item.url }}">{{ item.data.title }}</a>
+                    <span>→</span>
+                </span>
+            {% endif %}
+        {% endfor %}
+    </section>
+    <main>
+        <header>
+            <p class="chap-number">{{ order }}</p>
+            <h1>{{ title }}</h1>
+        </header>
+        <section class="chap-content">
+            {{ content | addID(page.url) | safe }}
+        </section>
+    </main>
+{% endblock %}
+{% block side %}
+    {# <aside class="sidebar"> #}
+    {#     {% include "_partials/readbuttons.njk" %} #}
+    {#     <nav class="book-toc"> #}
+    {#         {% include "_partials/booktoc.njk" %} #}
+    {#     </nav> #}
+    {# </aside> #}
+{% endblock %}
+
+{% block footer %}
+{#    #}
+{# <div class="onglets"> #}
+{#     <div class="premier"> #}
+{#         <a alt="gitlab.coko.foundation/ketida/ketida" #}
+{#            href="https://gitlab.coko.foundation/editoria/editoria">Code on Gitlab</a> #}
+{#     </div> #}
+{#     <div class="second"> #}
+{#         <a alt="info@coko.foundation" href="mailto:info@coko.foundation">Request a demo</a> #}
+{#     </div> #}
+{# </div> #}
+<footer>
+    <div class="footer-main">
+        <div class="col foot1">
+            <ul>
+                <li>
+                    <a class="social"
+                       href="https://twitter.com/editoriapub"
+                       alt="twitter.com/editoriapub">
+                        {% include "./icons/twitter.njk" %}
+                    </a>
+                </li>
+                <li>
+                    <a class="social"
+                       href="https://vimeo.com/showcase/5206683"
+                       alt="vimeo.com/showcase">
+                        {% include "./icons/vimeo.njk" %}
+                    </a>
+                </li>
+                <li>
+                    <a class="social"
+                       href="https://gitlab.coko.foundation/editoria/editoria"
+                       alt="gitlab.coko.foundation">
+                        {% include "./icons/git.njk" %}
+                    </a>
+                </li>
+            </ul>
+            <p>
+                <strong>Ketida</strong> is a <a href="https://coko.foundation/">Coko community project</a>.
+                <br>
+                For more information contact <a class="email" href="mailto:adam@coko.foundation">adam@coko.foundation</a>
+            </p>
+            <p>© 2021 Copyright Ketida. All&nbsp;rights reserved.</p>
+        </div>
+    </div>
+</footer>
+{% endblock footer %}

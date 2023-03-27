@@ -71,8 +71,8 @@ body {
 }
 
 article {
-    max-width: 2000px;
-    margin: auto;
+  max-width: 2000px;
+  margin: auto;
 }
 
 .linesTest {
@@ -146,9 +146,8 @@ a:hover {
   font-size: 1.2em;
   display: grid;
   color: white;
-  grid-template-columns: [logoflower-start] .8fr [logoflower-end logotext-start] 5fr [logotext-end];
+  grid-template-columns: [logoflower-start] 0.8fr [logoflower-end logotext-start] 5fr [logotext-end];
   /* grid-template-rows: [logoflower-start] 15.4% [logoflower-end logotext-start] 1fr [logotext-end]; */
-
 }
 
 .home header p {
@@ -290,7 +289,7 @@ aside.topbar ul li {
 
 /* Flexlist layout */
 .intro {
-/* max-widt: 10ch; */
+  /* max-widt: 10ch; */
   margin-bottom: 3em;
 }
 
@@ -887,11 +886,11 @@ pre {
   font-size: 0.8em;
   margin-bottom: 4em;
 }
-.releases .release-entry {
+.releases .gitlab-release-entry {
   margin: 3em auto;
 }
 
-.releases .release-entry img {
+.releases .gitlab-release-entry img {
   border: 1px solid var(--color-grey);
   display: block;
   width: 100%;
@@ -900,38 +899,35 @@ pre {
   max-width: unset;
 }
 
-.links {
+.gitlab-release-downloadLinks {
   margin-bottom: 3em;
 }
 
-
-.links h3  {
+.gitlab-release-downloadLinks3 {
   /* display: none; */
   text-transform: uppercase;
-  font-weight:400;
-  font-size: .9em;
-
+  font-weight: 400;
+  font-size: 0.9em;
 }
 
-.links ul {
+.gitlab-release-downloadLinks {
   width: auto;
-  list-style-type: none;;
+  list-style-type: none;
   padding: 0;
   display: flex;
 }
-.links ul li {
+.gitlab-release-downloadLinks li {
   display: inline-block;
   margin-right: 4ch;
   background: var(--color-primary-light);
-  padding: .4em 2ch;
+  padding: 0.4em 2ch;
   text-align: center;
 }
 
-
-.links ul li a {
+.gitlab-release-downloadLinks li a {
   border: none;
 }
-.links ul li:hover {
+.gitlab-release-downloadLinks li:hover {
   background: var(--color-primary);
   color: white;
 }

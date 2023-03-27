@@ -25,6 +25,7 @@
     "dotenv": "^16.0.3",
     "flat": "^5.0.2",
     "markdown-it": "^11.0.1",
+    "markdown-it-anchor": "^8.6.7",
     "markdown-it-block-embed": "0.0.3",
     "markdown-it-html5-embed": "^1.0.0",
     "markdown-it-iframe": "^1.0.0",

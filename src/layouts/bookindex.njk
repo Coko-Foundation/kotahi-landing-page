@@ -1,0 +1,17 @@
+{% extends "base.njk" %}
+{% block bodyclass %}book-index{% endblock %}
+{% block content %}
+    <main>
+        <header>
+            <h1 class="booktitle">{{ title }}</h1>
+            <section class="intro">
+                {{ content | safe }}
+            </section>
+        </header>
+        <article>
+            <ul>
+                {% include "_partials/booktoc.njk" %}
+            </ul>
+        </article>
+    </main>
+{% endblock %}
