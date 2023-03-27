@@ -3,9 +3,11 @@ const frame = require('markdown-it-iframe')
 const flatten = require('flat')
 const featureTable = require('./plugins/featureTable.js')
 const gitlabreleases = require('./plugins/gitlabreleases.js')
+const addId = require('./plugins/addID.js')
 const html5Embed = require('markdown-it-html5-embed')
 const implicitFigures = require('markdown-it-implicit-figures')
 const markdownIt = require('markdown-it')
+const pluginTOC = require('eleventy-plugin-nesting-toc')
 
 module.exports = function (eleventyConfig) {
   // plugins
@@ -17,7 +19,31 @@ module.exports = function (eleventyConfig) {
     // gitlabproject: 'kotahi',
   })
 
+  eleventyConfig.addPlugin(pluginTOC, {
+    tags: ['h2', 'h3', 'h4'], // which heading tags are selected headings must each have an ID attribute
+    wrapper: 'nav', // element to put around the root `ol`/`ul`
+    wrapperClass: 'toc', // class for the element around the root `ol`/`ul`
+    ul: false, // if to use `ul` instead of `ol`
+    flat: false,
+  })
+
   eleventyConfig.addPlugin(featureTable)
+  eleventyConfig.addPlugin(addId)
+
+  eleventyConfig.addFilter('prependLinks', function (value, prepend) {
+    let regex = /<a href="/g
+    return value.replace(regex, `<a href="${prepend}`)
+  })
+
+  eleventyConfig.addCollection('sortedByOrder', function (collectionApi) {
+    return collectionApi.getAll().sort((a, b) => {
+      if (a.data.order > b.data.order) return 1
+      else if (a.data.order < b.data.order) return -1
+      else return 0
+    })
+  })
+
+
 
   // files copy
   eleventyConfig.addPassthroughCopy({ 'static/css': 'css' })

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+{# from https://www.matuzo.at/blog/html-boilerplate/ #}
+<html lang="{% if lang %}{{ lang }}{% else %} {{ site.lang }}{% endif %}"
+      class="no-js">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <title>{{ title }} — {{ site.title }}</title>
+        <link rel="stylesheet" href="{{"/" | url }}css/utils/interface.css">
+        {# if the page as a theme var #}
+        {% if theme %}
+            <link rel="stylesheet" href="{{"/" | url }}css/{{ theme }}/print.css">
+        {% else %}
+            <link rel="stylesheet"
+                  href="{{"/" | url }}css/{{ site.configuration.theme }}/print.css">
+        {% endif %}
+        {# <script src="{{"/js/" | url }}paged.polyfill.js"></script> #}
+        <script src="https://unpkg.com/pagedjs@0.4.0-beta.3/dist/paged.polyfill.js"></script>
+        {% for script in scripts %}<script src="{{"/" | url }}js/pagedjs-plugins/{{script }}"></script>{% endfor %}
+    </head>
+    <body>
+        <main>
+            {% for item in collections.sortedByOrder %}
+                {% if item.data.type == "cover" and book == item.data.book %}
+                    <section class="title page">
+                    <img src="{{item.data.coverImage}}" />
+                    <h1>{{ item.data.title }}</h1>
+                        {% if item.data.authors %}<p class="author">{{ item.data.authors }}</p>{% endif %}
+                        {{ item.templateContent | markdownify | safe }}
+                    </section>
+                {% endif %}
+            {% endfor %}
+            <section class="toc">
+                <h2>Table of contents</h2>
+                <ul>
+                    {% for item in collections.sortedByOrder %}
+                        {% if book == item.data.book %}
+                            {% if (item.data.layout == 'print.njk')
+                                or(item.data.layout == 'bookindex.njk')
+                                or(item.data.order == '0') %}
+                                {# do nothing #}
+                            {% else  %}
+                                <li class="toc-level2">
+                                    <a class="toc-folio" href="#{{ item.data.title | slugify }}">
+                                        <span id="{{ item.data.title }}">{{ item.data.title }}</span>
+                                    </a>
+                                </li>
+                                {{ item.templateContent | toc(tags=['h2']) | safe }}
+                            {% endif %}
+                        {% endif %}
+                    {% endfor %}
+                </ul>
+            </section>
+            {% for item in collections.sortedByOrder %}
+                {% if book == item.data.book %}
+                    {% if (item.data.layout == 'print.njk')
+                        or(item.data.layout == 'bookindex.njk')
+                        or(item.data.order == '0') %}
+                        {# do nothing #}
+                    {% else  %}
+                        <section id="{{ item.data.title | slugify }}">
+                            {{ item.templateContent | safe }}
+                        </section>
+                    {% endif %}
+                {% endif %}
+            {% endfor %}
+        </main>
+    </body>

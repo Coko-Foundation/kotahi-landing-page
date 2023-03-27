@@ -1,0 +1,36 @@
+
+.readMenu {
+  position: fixed;
+  left: 4ch;
+  top: 30vh;
+  justify-items: flex-start;
+  z-index: 20001;
+}
+
+.readMenu button {
+  display: block;
+}
+
+
+.book-toc {
+  overflow: auto;
+  opacity: 0;
+  font-size: .8em;
+  position: fixed;
+  z-index: -200;
+  margin: 2em;
+  background: var(--color-primary);
+  border: 7px solid var(--color-background);
+  padding: 1em 3ch 1em 3ch;
+  bottom: 10vh;
+  max-height: 80vh;
+  box-shadow: 0 0 0 3px var(--color-background), 0 0 0 3px inset var(--color-background);
+  /* resize: both; */
+  left: 5vw;
+  border-radius: 8px; 
+}
+
+.book-toc.show {
+  z-index: 2000;
+  opacity: 1;
+}

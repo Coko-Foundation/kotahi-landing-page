@@ -52,6 +52,7 @@
   --font-head: 'Faune';
   --font-link: 'Faune';
   --blurb-width: 256px;
+  --color-background: white;
 }
 
 html {

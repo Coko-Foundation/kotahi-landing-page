@@ -1,0 +1,70 @@
+---
+title: "Core workflows"
+class: "component-body  chapter "
+order: 6
+---
+
+      
+        <p class="">The
+ workflow for submission, peer review, and publishing can look very 
+different depending on the publishing culture. Kotahi supports multiple 
+different workflows by design, but can be easily configured to support 
+two core workflows:</p><ol><li><p class=""><strong>Traditional journal publishing workflow</strong> (<code>aperture</code> instance archetype)</p></li><li><p class=""><strong>Preprint review/Publish, Review, Curate (PRC) workflow</strong> (<code>colab</code> instance archetype)</p></li></ol><p class="">Defining
+ these two core workflows enables a developer to install Kotahi and 
+select a workflow configuration (instance archetype) that best supports a
+ group/organisation’s intended workflow.</p><p class="">Utilising
+ a core workflow serves as a foundational configuration where components
+ such as the submission form structure, preprint import query, or 
+publishing endpoint can still be modified as required.</p><h3>Traditional journal publishing workflow</h3><p class="">Kotahi
+ supports an end-to-end traditional journal publishing workflow in which
+ the author submits and editors triage, with support for multiple peer 
+review cycles and publishing to Crossref and other endpoints, including 
+export to PDF and JATS.&nbsp;</p><ol><li><p class="">Author creates new submission&nbsp;</p></li><li><p class="">Author completes submission data requirements&nbsp;</p></li><li><p class="">Admin checks submission&nbsp;</p><ol><li><p class="">Admin may reject the article (feedback to author)&nbsp;</p></li><li><p class="">Admin corresponds with Author if necessary for changes&nbsp;</p></li><li><p class="">Author optionally amends submission and resubmits&nbsp;</p></li></ol></li><li><p class="">Admin passes submission to the Editor in Chief (EiC)&nbsp;</p></li><li><p class="">EiC selects Handling Editor (HE)&nbsp;</p></li><li><p class="">HE invites reviewers&nbsp;</p></li><li><p class="">Reviewers write reviews&nbsp;</p></li><li><p class="">HE evaluates reviews&nbsp;</p><ol><li><p class="">HE provides feedback to Author&nbsp;</p></li><li><p class="">Author might amend submission and resubmit</p></li><li><p class="">Another Review round might be initiated (go to 6)&nbsp;</p></li></ol></li><li><p class="">HE passes submission to EiC for final check&nbsp;</p></li><li><p class="">EiC confirms publication&nbsp;</p></li><li><p class="">EiC or HE can then publish the content</p></li></ol><figure><img src="/images/17a1ef1b7e43_medium.jpeg" alt="" data-fileid="10b84f0f-60d2-4394-8592-6a31bbc4386e"><figcaption id="77e4e754-ffed-4f1c-8d20-1997d8f33f8f" class="decoration">Traditional journal publishing workflow (<code>aperture</code> instance archetype).</figcaption></figure><h3>Preprint Review/Publish, Review, Curate (PRC) Workflow</h3><p class="">The
+ ‘publish, review, curate’ model of publishing (PRC) is a process that 
+has emerged in recent years as a way to manage the increasing volume of 
+online content, particularly in academic and scientific fields.</p><p class="">In
+ this model, the first step is Publishing, which involves making 
+research or other content available online through a variety of 
+channels, most commonly institutional repositories and preprint servers.
+ The next step is Review, where the content is evaluated by peers in the
+ same field, often through anonymous peer review handled by one or more 
+editors. Finally, Curate involves organising or selecting the content 
+for promotion and highlighting, sometimes with a statement summarising 
+the reviewers’ assessment of the paper or the editor’s or curator’s 
+reasons for endorsing the work. The increased amount of publicly 
+available material with the PRC workflow means it is more 
+straightforward (as less secrecy is involved), and there are more 
+opportunities to publish artefacts from the whole process, including the
+ reviews and assessments, as objects in their own right.</p><p class="">Kotahi
+ supports this model through an end-to-end workflow that broadly 
+encompasses elements such as importing manuscripts from a preprint 
+server, editor triage, customisable submission, review and evaluation 
+forms, and publishing endpoints.&nbsp;</p><p class="">The 
+following example is based on Biophysics Colab’s implementation of the 
+PRC model, where they use a mixture of author submissions and 
+submissions suggested by AI or from the latest research posted on 
+bioRxiv (a preprint server focusing on biology)</p><ol><li><p class="">Admin/automated import of preprints from bioRxiv / Author creates new submission</p></li><li><p class="">Curator selects preprints for review&nbsp;</p></li><li><p class="">Curator assigns Handling Editor (HE) to selected preprint</p></li><li><p class="">HE selects Reviewers&nbsp;</p><p class="">HE invites Reviewers&nbsp;</p><ol><li><p class="">Selects the type of peer review (shared vs blind)</p></li></ol></li><li><p class="">Reviewer completes a review form&nbsp;</p></li><li><p class="">Reviewer submits review&nbsp;</p></li><li><p class="">HE collates all reviews for sharing with Author</p><ol><li><p class="">HE applies shared review settings (e.g. share ‘anonymously’)&nbsp;</p></li></ol></li><li><p class="">HE shares review with Author&nbsp;</p></li><li><p class="">Author reads reviews or review summary</p></li><li><p class="">Author submits response and a new manuscript version</p></li><li><p class="">HE initiates second round of review&nbsp;</p></li><li><p class="">(go to step 5)&nbsp;</p></li><li><p class="">Curator/HE publishes</p></li></ol><figure><img src="/images/b0cf44178216_medium.png" alt="" data-fileid="1f9118bc-f0f4-4d91-8409-44be636389f3"><figcaption id="c3a84edb-8197-4b53-b319-19cea20d983d" class="decoration">Preprint review/PRC workflow (<code>colab</code> instance archetype).</figcaption></figure><h3>Kotahi also supports some other preprint workflows ‘out of the box’</h3><p class="">Kotahi
+ comes with some preset configuration templates to support specific 
+workflows. Each of these can also be further configured.</p><h3><code>elife</code> workflow</h3><p class="">eLife,
+ an open-access publisher and innovator, uses a single submission form 
+to capture and publish metadata, peer reviews and/or evaluation reports.
+ Their submission and peer review processes are currently managed using a
+ separate system. This is the right choice if your team is not required 
+to manage an end-to-end workflow, and you need a lightweight solution 
+that’s easy to use for publishing reviews and related content through 
+multiple channels.&nbsp;</p><figure><img src="/images/1646940ad073_medium.jpeg" alt="" data-fileid="f6496faf-b0b4-4832-a9dd-40316fe57946"><figcaption id="b693ad95-35ee-482c-aef8-0ccff9df1ad8" class="decoration"></figcaption></figure><h3><code>ncrc</code> workflow</h3><p class="">The
+ Novel Coronavirus Research Compendium, a publicly available resource 
+from Johns Hopkins Bloomberg School of Public Health, US, that rapidly 
+curates and reviews emerging scientific evidence about SARS-CoV-2 and 
+COVID-19, uses Kotahi for writing and administering their review 
+content. To aid their workflow, Kotahi imports newly posted manuscripts 
+from a preprint server, categorises them to a set number of research 
+fields, and allows the team to quickly triage papers suitable for 
+review. The workflow uses a single submission form to capture and 
+publish metadata, peer reviews and/or evaluation reports to an endpoint.
+ This configuration makes use of a Manuscripts table, where there is an 
+overview of all objects in the system, with specific features to support
+ the triage process.&nbsp;</p><p class="">This is the right 
+choice if your team is not required to manage a submissions workflow but
+ wants an end-to-end workflow that is lightweight, open and easy to 
+use.&nbsp;</p><figure><img src="/images/1fed738cd2fe_medium.jpeg" alt="" data-fileid="6970e46d-69d7-44f1-9774-caf8851fffb8"><figcaption id="6d3749ef-23fa-4705-b8d7-85c4b79b7249" class="decoration"></figcaption></figure>
