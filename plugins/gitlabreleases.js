@@ -36,42 +36,42 @@ module.exports = async function (eleventyConfig, options = {}) {
       }
 
       //check if there is an override
-      if (!gitlaburlOveride) {
+      if (gitlaburlOveride) {
         console.log(
-          '[eleventy-plugin-gitlab-releases] gitlaburl is not defined in the shortcode, using the eleventy config one'
+          '[eleventy-plugin-gitlab-releases] gitlaburl is defined in the shortcode'
         )
       } else if (!options.gitlaburl || options.gitlaburl == undefined) {
-        throw new Error(
+        console.log(
           '[eleventy-plugin-gitlab-releases] Please add the gitlab url'
         )
       }
-      if (!projectIdOveride) {
+      if (projectIdOveride) {
         console.log(
-          '[eleventy-plugin-gitlab-releases] The Gitlab project id is not defined in the shortcode, using the eleventy config one'
+          '[eleventy-plugin-gitlab-releases] The Gitlab project id is defined in the shortcode'
         )
       } else if (
         !options.gitlabprojectid ||
         options.gitlabprojectid == undefined
       ) {
-        throw new Error(
+        console.log(
           '[eleventy-plugin-gitlab-releases] Please add the project ID from gitlab'
         )
       }
-      if (!gitlabgroupOveride) {
+      if (gitlabgroupOveride) {
         console.log(
-          '[eleventy-plugin-gitlab-releases] gitlab group name is not defined in the shortcode, using the eleventy config one'
+          '[eleventy-plugin-gitlab-releases] gitlab group name is defined in the shortcode'
         )
       } else if (!options.gitlabgroup || options.gitlabgroup == undefined) {
-        throw new Error(
+        console.log(
           '[eleventy-plugin-gitlab-releases] Please add the group the project'
         )
       }
-      if (!gitlabprojectOveride) {
+      if (gitlabprojectOveride) {
         console.log(
-          '[eleventy-plugin-gitlab-releases] gitlab project name is not defined in the shortcode, using the eleventy config one'
+          '[eleventy-plugin-gitlab-releases] gitlab project name is defined in the shortcode'
         )
       } else if (!options.gitlabproject || options.gitlabproject == undefined) {
-        throw new Error(
+        console.log(
           '[eleventy-plugin-gitlab-releases] Please add the name of the project'
         )
       }
@@ -99,10 +99,14 @@ module.exports = async function (eleventyConfig, options = {}) {
         throw new Error('[eleventy-plugin-gitlab-releases] no projectid found')
       }
       if (!options.gitlabgroup) {
-        throw new Error('[eleventy-plugin-gitlab-releases] no gitlabgroup found')
+        throw new Error(
+          '[eleventy-plugin-gitlab-releases] no gitlabgroup found'
+        )
       }
       if (!options.gitlabproject) {
-        throw new Error('[eleventy-plugin-gitlab-releases] no gitlaproject found')
+        throw new Error(
+          '[eleventy-plugin-gitlab-releases] no gitlaproject found'
+        )
       }
 
       const response = await axios

@@ -13,26 +13,7 @@ intro: Release source code and further formation for each release can be found h
             <h1 class="">{{ title }}</h1>
             {{ intro | markdownify | safe }}
         </div>
-        
-     {% gitlabreleases %}
-     
+     {% gitlabreleases 'https://gitlab.coko.foundation', '373', 'kotahi', 'kotahi' %}
+    </article>
 {% endblock %}
-
-{% macro createBlorp(image, top, left) %}
-    <a class="imgLink" href="#{{ image | slug }}">
-        <figure>
-            <img style="left:{{ left }}px;
-                        top:{{ top }}px"
-                 src="{{ image | replace("/static", "")}}"/>
-        </figure>
-    </a>
-    <div class="figuremodal hide" id="{{ image | slug }}">
-        {# <button class="close">close</button> #}
-        <img id="{{ image | slug }}"
-             style="left:{{ left }}px;
-                    top:{{ top }}px"
-             src="{{ image | replace("/static", "")}}"/>
-    </div>
-{% endmacro %}
-
 

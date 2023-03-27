@@ -11,10 +11,10 @@ module.exports = function (eleventyConfig) {
   // plugins
 
   eleventyConfig.addPlugin(gitlabreleases, {
-    gitlaburl: 'https://gitlab.coko.foundation',
-    gitlabprojectid: '373',
-    gitlabgroup: 'kotahi',
-    gitlabproject: 'kotahi',
+    // gitlaburl: 'https://gitlab.coko.foundation',
+    // gitlabprojectid: '373',
+    // gitlabgroup: 'kotahi',
+    // gitlabproject: 'kotahi',
   })
 
   eleventyConfig.addPlugin(featureTable)
