@@ -930,4 +930,8 @@ pre {
 .gitlab-release-downloadLinks li:hover {
   background: var(--color-primary);
   color: white;
+
+}
+.gitlab-release-project {
+  display: none;
 }
