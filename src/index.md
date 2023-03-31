@@ -1,6 +1,6 @@
 ---
-layout: home.njk
-class: home
+layout: feature.njk
+class: featurepage
 title: Kotahi
 subtitle: Kotahi, a modern and flexible way to publish content
 ---
