@@ -15,7 +15,7 @@ features:
     avatar: /static/images/uploads/kotahi-opensource-2.svg
     -name: Modern online user experience
     text:Kotahi works with you and your community, everywhere they are. Balancing elegance with accessibility, Our optimised article layouts are designed for readability and accessibility. <br>Try Kotahi now ->
-    avatar:/static/images/uploads/kotahi-edit-browser.svg
+    avatar: /static/images/uploads/kotahi-edit-browser.svg
 Whitepaper: <p></p>
 ---
 Kotahi aims to provide your teams with scalable and adaptable workflows while delivering beautiful content to your readers. Kotahi continuously adds new features, so be sure to check back regularly for updates. 
