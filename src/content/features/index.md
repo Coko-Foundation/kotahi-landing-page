@@ -4,7 +4,7 @@ title: Features
 permalink: /features/
 menu: Features
 class: featurepage
-order: 100
+order: 500
 features:
   - text: Kotahi means 'unified' in Māori (we are grateful to iwi for allowing us to
       use the term). Be part of the Kotahi movement - join the community
