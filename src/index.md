@@ -14,7 +14,7 @@ features:
     text: Kotahi prioritizes quality software development from start to finish. We follow industry best practices like test-driven development, automated testing, and continuous integration, ensuring that quality is kept to the highest standards. And with our commitment to being open in everything we do, you can trust that we're always striving to deliver the best. Using open source technologies, we follow the best available development practices for distributed systems. Experience the difference with Kotahi.<br>Visit our GitLab repo -><br>Join our Mattermost channel ->
     avatar: /static/images/uploads/kotahi-opensource-2.svg
     -name: Modern online user experience
-    text:Kotahi works with you and your community, everywhere they are. Balancing elegance with accessibility, Our optimised article layouts are designed for readability and accessibility. <br>Try Kotahi now ->
+    text: Kotahi works with you and your community, everywhere they are. Balancing elegance with accessibility, Our optimised article layouts are designed for readability and accessibility. <br>Try Kotahi now ->
     avatar: /static/images/uploads/kotahi-edit-browser.svg
 Whitepaper: <p></p>
 ---
