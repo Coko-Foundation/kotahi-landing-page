@@ -12,12 +12,7 @@ const pluginTOC = require('eleventy-plugin-nesting-toc')
 module.exports = function (eleventyConfig) {
   // plugins
 
-  eleventyConfig.addPlugin(gitlabreleases, {
-    // gitlaburl: 'https://gitlab.coko.foundation',
-    // gitlabprojectid: '373',
-    // gitlabgroup: 'kotahi',
-    // gitlabproject: 'kotahi',
-  })
+  eleventyConfig.addPlugin(gitlabreleases)
 
   eleventyConfig.addPlugin(pluginTOC, {
     tags: ['h2', 'h3', 'h4'], // which heading tags are selected headings must each have an ID attribute
@@ -43,6 +38,9 @@ module.exports = function (eleventyConfig) {
     })
   })
 
+  eleventyConfig.addCollection('featuresTable', function (collectionApi) {
+    return collectionApi.getFilteredByGlob('./src/content/features/featureList.md')
+  })
 
 
   // files copy

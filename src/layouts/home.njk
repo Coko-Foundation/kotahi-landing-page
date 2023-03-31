@@ -1,33 +1,33 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <title>{{ site.siteName }}</title>
-        <meta name="description" content="{{ site.Description }}">
-        <meta name="keywords" content="{{ site.Keywords }}">
-        <meta name="author" content="{{ site.Authors }}">
-        <base href="./">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        {# <link rel="manifest" href="site.webmanifest"> #}
-        {# <link rel="apple-touch-icon" href="icon.png"> #}
-        {% block styles %}<link rel="stylesheet" href="/css/master.css">{% endblock %}
-    </head>
-    <body class="{{ class }}">
-        <div class="linesTest">
-            <div class="firstLine">{% include "modules/line.njk" %}</div>
-            <div class="secondLine">{% include "modules/line.njk" %}</div>
-        </div>
-        {% block content %}
-            <header>
-                {% include "modules/logo.njk" %}
-                <div class="header-text">
-                    <h2 class="subtitle">{{ subtitle }}</h2>
-                    {{ content | safe }}
-                {% include "modules/menu.njk" %}
+
+
+{% extends "base.njk" %}
+{% block content %}
+    <article class="features">
+        <header class="intro">
+            <h1>{{ title }}</h1>
+            {{ content | safe }}
+        </header>
+        {% for feature in features %}
+            <section class="flexlist">
+                <div>
+                    <h3>{{ feature.name }}</h3>
+                    {{ feature.text | markdownify | safe }}
                 </div>
-            </header>
-        {% endblock %}
-        {% block footer %}
-            {% include "modules/sponsors.njk" %}
-        {% endblock %}
-    </body>
+                <figure>
+                    <img src="{{ feature.avatar | replace("/static", "")}}"/>
+                </figure>
+            </section>
+        {% endfor %}
+    </article>
+
+
+    
+
+{% endblock %}
+{# {% block further %}
+  {% include "modules/further.njk" %}
+{% endblock %} #}
+{% block further %}
+    {% include "modules/further.njk" %}
+    {% include "modules/sponsors.njk" %}
+{% endblock %}

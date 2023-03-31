@@ -2,206 +2,89 @@
 layout: feature.njk
 title: Features
 permalink: /features/
+menu: Features
 class: featurepage
+order: 100
 features:
+  - text: Kotahi means 'unified' in Māori (we are grateful to iwi for allowing us to
+      use the term). Be part of the Kotahi movement - join the community
+      conversation to improve how research is shared and explore exciting new
+      ways of publishing.
+    name: Community
+    avatar: /static/images/uploads/kotahi-community.svg
+  - text: Kotahi supports multiple workflows including Journal workflows, PRC (Publish, Review, Curate)
+      and the submission, peer review and publishing of everything from
+      funding proposals, micropubs, and more!
+    name: Multiple Workflows
+    avatar: /static/images/uploads/kotahi-workflow.svg
+  - name: Design your own review process!
+    text: Create the open, blind, double blind review process of your choice. Choose
+      if reviewers have individual reviews or can collaborate on a shared
+      review.
+    avatar: /static/images/uploads/kotahi-review-process.svg
+  - text: Edit or author articles in the browser! Kotahi uses the state of the art
+      Wax web-based word processor. Track Changes, annotations, math, images, captions, grammar
+      checks etc all supported!
+    name: Edit articles in Kotahi
+    avatar: /static/images/uploads/kotahi-edit-browser.svg
+  - name: Push Button Creation of JATS
+    avatar: /static/images/uploads/kotahi-jats.svg
+    text: Export a manuscript as a valid Journal Article Tagging Suite (JATS) XML
+      file. You don't need any specialised knowledge of XML or JATS to take
+      advantage of this feature. Cut your production costs down dramatically!
+  - name: Push Button PDF and HTML Creation
+    avatar: /static/images/uploads/kotahi-typsetting.svg
+    text: "Export beautiful PDF and HTML at the push of a button. We can help you cut your production costs to zero."
+  - name: Realtime updates and chat
+    text: Kotahi is built to get the best from web collaboration and supports
+      realtime notifications, chat, synchronized updates and more!
+    avatar: /static/images/uploads/kotahi-realtime-updates-2.svg
+  - name: Copyedit your articles in Kotahi
+    avatar: /static/images/uploads/kotahi-copyedit.svg
+    text: Edit content using the inbuilt browser-based word processor. Additional
+      features, such as inline comments and track changes make it easy to follow
+      and discuss changes. Addtionally the inbuilt word processor can integrate
+      with copyediting tools such as Grammerly.
+  - name: Manage all metadata in Kotahi
+    avatar: /static/images/uploads/kotahi-metadata.svg
+    text: Use the inbrowser form builder to design your own submission forms to
+      capture and manage metadata.
+  - name: Eliminate the need to continually upload and download documents
+    avatar: /static/images/uploads/kotahi-no-upload-download.svg
+    text: Kotahi supports a single source publishing workflow where all stakeholders
+      are able to access the same manuscript in content creation (peer review,
+      editing etc.) and production (copyediting, semantic tagging etc.). No need
+      to upload and download, email and ftp files all over the place and juggle
+      disparate versions.
+  - text: Versioning is supported so you can easily check changes to a modified manuscript.
+    name: Versioning
+    avatar: /static/images/uploads/kotahi-versioning.svg
+  - name: Host anywhere
+    text: Host Kotahi in your own organisation to protect your data, or host it with
+      a third party hosting provider. The choice is yours!
+    avatar: /static/images/uploads/kotahi-host-anywhere.svg
+  - text: Integrate with other publishing systems. Kotahi has a full featured API
+      and various adapters are available for DB integrations.
+    name: Ready to Integrate
+    avatar: /static/images/uploads/kotahi-api-ready.svg
+  - text: Open Source means you own it forever. No license costs. No vendor lock in.
+      Yours, forever.
+    name: Open Source
+    avatar: /static/images/uploads/kotahi-opensource-2.svg
+  - name: Built for innovation
+    text: Kotahi is ready for your innovations and purposely designed to be a highly
+      modular and extensible system. The Kotahi community welcomes innovators!
+    avatar: /static/images/uploads/kotahi-innovation.svg
+  - name: Communicate with authors from within Kotahi
+    avatar: /static/images/uploads/kotahi-communicate-authors.svg
+    text: Use the live chat function to communicate with authors or collaborate as
+      an editorial team.
 Whitepaper: <p></p>
 ---
 
-You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
+Kotahi is a modern scholarly publishing platform capable of supporting multiple end-to-end publishing workflows. Below are some of the systems highlights. For more detail see the features page.
 
-{% featureTable %}
-{% featureTitle "Stack" %}
-{% feature "Stack" %}
-{% feature "Node" %}
-{% feature "React" %}
-{% feature "Expressjs" %}
-{% feature "GraphQL" %}
-{% feature "Postgres" %}
-{% feature "Minio" %}
-{% feature "CokoServer" %}
 
-{% featureTitle "Tests" %}
-{% feature "Tests" %}
-{% feature "Continuous Integration" %}
-{% feature "Cypress" %}
 
-{% featureTitle "Deployment" %}
-{% feature "Deployment" %}
-{% feature "Docker" %}
+<!-- the features comes from the featuresList.md in the same folder -->
 
-{% featureTitle "Microservices" %}
-{% feature "Microservices" %}
-{% feature "XSweet (MS Word conversion)" %}
-{% feature "Pagedjs (PDF rendering)" %}
-{% feature "Anystyle (Citation parser)" %}
-{% feature "FLAX (Publishing frontend)" %}
-
-{% featureTitle "Integrations" %}
-{% feature "Integrations" %}
-{% feature "Import API" %}
-{% feature "Export API" %}
-{% feature "Sciety" %}
-{% feature "bioRxiv" %}
-{% feature "medRxiv" %}
-{% feature "PubMed" %}
-{% feature "EuropePMC" %}
-{% feature "Semantic Scholar" %}
-{% feature "ORCID" %}
-{% feature "CrossRef" %}
-{% feature "Hypothesis" %}
-{% feature "COAR notify", "23q3" %}
-{% feature "DocMaps" %}
-{% feature "SSO Support" %}
-{% feature "FLAX" %}
-{% feature "ROR" , "23q3" %}
-
-{% featureTitle "Features" %}
-{% feature "Features" %}
-
-{% featureTitle "General" %}
-{% feature "General" %}
-{% feature "Modern interface" %}
-{% feature "Role based" %}
-{% feature "Single Login for all roles" %}
-{% feature "1 User, multiple roles" %}
-{% feature "Integrated dashboards" %}
-{% feature "Open Source" %}
-{% feature "White labelable" %}
-{% feature "Intuitive UI" %}
-{% feature "S3 compatible storage" %}
-
-{% featureTitle "System" %}
-{% feature "System" %}
-{% feature "End to End Solution" %}
-{% feature "Single Source Publishing" %}
-{% feature "Multitenancy (seperate groups)" , "23q1" %}
-{% feature "Multitenancy (move data between groups)", "23q4" %}
-{% feature "Configureable workflows" %}
-{% feature "Plugin architecture" , "23q1" %}
-
-{% featureTitle "Workflows" %}
-{% feature "Workflows" %}
-{% feature "Journal workflows" %}
-{% feature "Preprint reviews" %}
-{% feature "PRC workflows" %}
-{% feature "Conference proceedings workflows" %}
-{% feature "Review-only workflow" %}
-{% feature "Submission-only workflow" %}
-{% feature "Production-only workflow" %}
-{% feature "Micropubs workflows" %}
-{% feature "Arbitary workflows (book reviews, funding proposals etc)" %}
-
-{% featureTitle "Admin" %}
-{% feature "Admin" %}
-{% feature "User management" %}
-{% feature "Customisable submission forms" %}
-{% feature "Customisable review forms" %}
-{% feature "Customisable decision forms" %}
-{% feature "Editorial team management" %}
-{% feature "Customisable workflows" %}
-{% feature "Frontend configuration manager", "23q1" %}
-{% feature "Customisable manuscripts table display" %}
-{% feature "Payment Processor" , "23q3" %}
-
-{% featureTitle "Notifications and communications" %}
-{% feature "Notifications and communications" %}
-{% feature "Live chat (editorial team)" %}
-{% feature "Live chat (with author)" %}
-{% feature "Video calls (editorial team)" %}
-{% feature "Email notifications" %}
-{% feature "Event notifications", "23q1" %}
-{% feature "Task notifications" %}
-{% feature "Presence indicators" %}
-{% feature "Create / customise email notification templates (backend)" %}
-{% feature "Interface to draft email notifcations (frontend)", "23q2" %}
-{% feature "Threaded discussions" %}
-
-{% featureTitle "Submission" %}
-{% feature "Submission" %}
-{% feature "Author dashboard" %}
-{% feature "User profile pages" %}
-{% feature "Automatic ingestion" %}
-{% feature "Manual submission" %}
-{% feature "Ad-hoc submission" %}
-{% feature "Invited submissions" %}
-{% feature "Author invitation" %}
-{% feature "Attachments" %}
-{% feature "URL submission support" %}
-{% feature "Inbrowser article editing" %}
-{% feature "Citation parsing" %}
-{% feature "Docx ingestion" %}
-{% feature "Submission attachments (LaTeX, zip files etc)" %}
-{% feature "Support data attachments" %}
-{% feature "Validate DOIs on submission/import" %}
-
-{% featureTitle "Article Editing" %}
-{% feature "Article Editing" %}
-{% feature "Math support" %}
-{% feature "Semantic markup" %}
-{% feature "Citation parsing" %}
-{% feature "Tables" %}
-{% feature "Images" %}
-{% feature "Comments" %}
-{% feature "Track changes" %}
-{% feature "Concurrent editing", "23q2" %}
-{% feature "Asset manager" %}
-
-{% featureTitle "Editorial" %}
-{% feature "Editorial" %}
-{% feature "Editorial dashboard" %}
-{% feature "Tokenised reviewer invitations" %}
-{% feature "Tokenised author Invitations" %}
-{% feature "Manuscript sorting" %}
-{% feature "Customisable taxonomy" %}
-{% feature "Peer review cycle overview dashboard", "23q1" %}
-{% feature "Versioned manuscript and metadata" %}
-{% feature "Archiving submissions" %}
-{% feature "State indicators" %}
-{% feature "Manuscrupt grouping" %}
-{% feature "Simple search" %}
-{% feature "Advanced expression search" %}
-
-{% featureTitle "Task Management" %}
-{% feature "Task Management" %}
-{% feature "Task manager" %}
-{% feature "Customisable Task Templates" %}
-{% feature "Duration and Date Tracking" %}
-
-{% featureTitle "Review" %}
-{% feature "Review" %}
-{% feature "Reviewer Dashboard" %}
-{% feature "Customisable review process" %}
-{% feature "Double blind" %}
-{% feature "Single blind" %}
-{% feature "Open peer review" %}
-{% feature "Shared review writing" %}
-{% feature "Independent review writing" %}
-
-{% featureTitle "Production" %}
-{% feature "Production" %}
-{% feature "Push button JATS export" %}
-{% feature "Push button PDF export" %}
-{% feature "Push Button HTML Export" %}
-{% feature "Automated typesetting" %}
-{% feature "Copy editing" %}
-{% feature "Author proofs" %}
-{% feature "Corrections" %}
-{% feature "Semantic tagging (XML markup)" %}
-{% feature "Math" %}
-
-{% featureTitle "Publishing" %}
-{% feature "Publishing" %}
-{% feature "Customisable publishing" %}
-{% feature "Easily 'select and publish' form field data" %}
-{% feature "Publish anywhere" %}
-{% feature "Staged publishing" %}
-{% feature "FLAX management UI", "23q3" %}
-
-{% featureTitle "Reports" %}
-{% feature "Reports" %}
-{% feature "Realtime reports" %}
-{% feature "Summary" %}
-{% feature "By role" %}
-{% feature "Date range filtering" %}
-{% feature "Status board" %}
-{% endfeatureTable %}

@@ -69,6 +69,9 @@ body {
   font-family: var(--font-body);
   line-height: 1.4;
   margin: 0 auto;
+  position: relative;
+  overflow-x: hidden;
+  /* overflow-y: auto; */
 }
 
 article {
@@ -76,18 +79,6 @@ article {
   margin: auto;
 }
 
-.linesTest {
-  margin: 0;
-  padding: 0;
-  z-index: -1;
-  top: 0;
-  left: 0;
-  position: absolute;
-  width: 98vw;
-  height: 100%;
-  overflow: hidden;
-  opacity: 0.8;
-}
 
 aside {
   margin: 5%;
@@ -98,9 +89,24 @@ article {
   /* overflow: hidden; */
   position: relative;
 }
+h1,
+h2,
+h3 {
+  margin-top: 1.2em;
+  margin-bottom: 0.4em;
+  color: var(--color-primary);
+}
+
+p {
+  max-width: 70ch;
+}
 
 h1 {
   font-size: 2.6em;
+  text-decoration: underline;
+  text-decoration-color: var(--color-primary-light);
+  text-decoration-thickness: 10px;
+  /* text-underline-offset: -3px; */
 }
 
 h2 {
@@ -137,111 +143,9 @@ a:hover {
 }
 
 /* Page Home */
-
-.home {
-  background-color: var(--color-primary);
-}
-
-.home header {
-  margin: 10vh 8vw;
-  font-size: 1.2em;
-  display: grid;
-  color: white;
-  grid-template-columns: [logoflower-start] 0.8fr [logoflower-end logotext-start] 5fr [logotext-end];
-  /* grid-template-rows: [logoflower-start] 15.4% [logoflower-end logotext-start] 1fr [logotext-end]; */
-}
-
-.home header p {
-  font-size: 1.3em;
-}
-
-.home header .header-text {
-  grid-column: 2;
-}
-
-.home figure.logo {
-  grid-column: 1/-1;
-  max-width: 500px;
-  /* width: 40%; */
-}
-
-.home figure.logo svg {
-  fill: white;
-}
-
-.home .linesTest {
-  position: fixed;
-  width: 100vw;
-  opacity: 0.5;
-}
-
-.home .firstLine figure.line {
-  /* stroke: white; */
-  /* stroke-width: 3; */
-  /* position: fixed; */
-  /* width: 1470px; */
-  /* z-index: -1; */
-  /* top: -510px; */
-  /* left: 60%; */
-}
-
-.home .secondLine figure.line {
-  /* stroke: white; */
-  /* stroke-width: 4; */
-  /* width: 1470px; */
-  /* z-index: -2; */
-  /* top: -508px; */
-  /* left: 60.1%; */
-  /* position: fixed; */
-}
-
-.home h2.subtitle {
-  margin-top: -22px;
-}
-
-.home nav ul li.later,
-aside.topbar ul li.later {
-  display: none;
-}
-
-.home ul {
-  list-style-type: none;
-  /* display: flex; */
-  --color-link: white;
-  font-size: 1.3em;
-  font-weight: 800;
-  /* align-items: space-between; */
-  padding: 0;
-}
-
-.home ul li {
-  display: inline;
-  margin: 0;
-  padding: 0;
-  margin-right: 3ch;
-}
-
-.home .sponsors {
-  background: transparent;
-}
-
-.home .sponsors ul {
-  align-items: center;
-  gap: 0;
-}
-.home .sponsors li {
-  min-width: unset;
-  width: 140px;
-  margin: 0 2ch;
-}
-.home .sponsors li img {
-  width: 100%;
-  min-width: unset;
-  max-width: unset;
-}
+/* removed home page*/
 
 /* Top bar  */
-
 aside.topbar {
   display: grid;
   grid-template-columns: 25% auto;
@@ -319,9 +223,7 @@ aside.topbar ul li {
 
 .flexlist div {
   align-self: center;
-  display: flex;
   align-items: baseline;
-  flex-wrap: wrap;
   font-size: 1.2em;
   max-width: 65ch;
 }
@@ -540,25 +442,27 @@ input::placeholder {
 
 /* Lines  */
 
+
+.lines {
+  position: absolute;
+  inset: 0;
+  /* height: 100%; */
+}
+  .firstLine figure.line,
+  .secondLine figure.line {
+    transform: scale(1);
+    transform-origin: right;
+  }
+
 .firstLine figure.line {
   stroke: #e5f2e6;
-  stroke-width: 3;
+  stroke-width: 2;
+  overflow: hidden;
   position: absolute;
-  width: 100%;
-  z-index: -1;
-  top: 56px;
-  right: -10%;
+  inset: 0;
+  z-index: -2;
 }
 
-.secondLine figure.line {
-  stroke: #e5f2e6;
-  stroke-width: 4;
-  position: absolute;
-  width: 100%;
-  z-index: -2;
-  top: 58px;
-  right: -10%;
-}
 
 /* Responsive */
 
@@ -606,13 +510,6 @@ input::placeholder {
     width: 380px;
     position: relative;
   }
-
-  .firstLine figure.line,
-  .secondLine figure.line {
-    transform: scale(2);
-    transform-origin: top;
-  }
-
   .home .firstLine figure.line,
   .home .secondLine figure.line {
     transform: scale(1.3);
@@ -665,8 +562,8 @@ input::placeholder {
 }
 
 :is(.news, .releases) article {
-  max-width: 1800px;
-  margin: 2em auto;
+  /* max-width: 1800px; */
+  /* margin: 2em auto; */
 }
 
 :is(.news, .releases) article h2 {
@@ -873,7 +770,7 @@ and also iPads specifically.
   }
 }
 
-.releases article section {
+.releases article section :is(p, li, blockquote) {
   max-width: 80ch;
 }
 
@@ -931,8 +828,25 @@ pre {
 .gitlab-release-downloadLinks li:hover {
   background: var(--color-primary);
   color: white;
-
 }
 .gitlab-release-project {
   display: none;
 }
+
+.homepage .flexlist {
+  max-width: 1500px;
+  margin-bottom: 4em;
+}
+.homepage .flexlist figure {
+  margin: auto;
+}
+
+
+.gitlab-release-entry {
+  max-width 80ch;
+}
+
+footer p {
+  max-width: unset;
+}
+

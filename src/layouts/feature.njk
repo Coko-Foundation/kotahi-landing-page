@@ -16,7 +16,18 @@
                 </figure>
             </section>
         {% endfor %}
+    {% for itemTables in collections.featuresTable  %}
+
+
+      {{itemTables.templateContent | markdownify | safe}}
+
+
+    {% endfor %}
     </article>
+
+
+    
+
 {% endblock %}
 {# {% block further %}
   {% include "modules/further.njk" %}

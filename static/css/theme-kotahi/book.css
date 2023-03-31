@@ -190,3 +190,7 @@ button:hover span.label {
 .book-single  h1 {
   color: var(--color-primary);
 }
+
+.book-single h2 {
+  font-weight: 300;
+}

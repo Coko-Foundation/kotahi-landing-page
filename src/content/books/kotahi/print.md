@@ -1,7 +1,8 @@
 ---
 title: Kotahi User Guide
 authors: 
-book: kothahi
+permalink: /print/
+book: kotahi
 layout: "print.njk"
 order: print
 ---
