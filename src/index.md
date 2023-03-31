@@ -5,8 +5,17 @@ title: Kotahi, a modern and flexible way to publish content
 subtitle: 
 features:
   - name: Built to the latest publishing standards
-    text: Kotahi- the future of publishing. Built with the latest standards, our single-source publishing model saves you time and maximizes innovation opportunities. All content is fully accessible to data-mining and indexing services, and our workflows and content are optimized for publishing to the web and third-party services like CrossRef and PubMed. Learn more about how Kotahi can revolutionize your publishing game.
+    text: Kotahi - the future of publishing. Built with the latest standards, our single-source publishing model saves you time and maximizes innovation opportunities. All content is fully accessible to data-mining and indexing services, and our workflows and content are optimized for publishing to the web and third-party services like CrossRef and PubMed. Learn more about how Kotahi can revolutionize your publishing game.
     avatar: /static/images/uploads/kotahi-metadata.svg
+    -name: Flexible integrations
+    text: Take your content to the next level with Kotahi. Our use of standards and commonly used technologies means your content is easily accessible to developers, whether you need a third-party service integration like payment processors or a separate mobile application. Plus, our event-driven architecture, plugins, and open software practices make integration with other services, like video and text chat and AI-powered tools, a breeze. Don't settle for less - choose Kotahi for seamless content integration.
+    avatar: /static/images/uploads/kotahi-api-ready.svg
+    -name: Developed and tested to meet the highest software quality standards
+    text: Kotahi prioritizes quality software development from start to finish. We follow industry best practices like test-driven development, automated testing, and continuous integration, ensuring that quality is kept to the highest standards. And with our commitment to being open in everything we do, you can trust that we're always striving to deliver the best. Using open source technologies, we follow the best available development practices for distributed systems. Experience the difference with Kotahi.<br>Visit our GitLab repo -><br>Join our Mattermost channel ->
+    avatar: /static/images/uploads/kotahi-opensource-2.svg
+    -name: Modern online user experience
+    text:Kotahi works with you and your community, everywhere they are. Balancing elegance with accessibility, Our optimised article layouts are designed for readability and accessibility. <br>Try Kotahi now ->
+    avatar:/static/images/uploads/kotahi-edit-browser.svg
 Whitepaper: <p></p>
 ---
 Kotahi aims to provide your teams with scalable and adaptable workflows while delivering beautiful content to your readers. Kotahi continuously adds new features, so be sure to check back regularly for updates. 
