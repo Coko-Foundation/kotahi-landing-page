@@ -1,7 +1,7 @@
 ---
 layout: home.njk
 class: homepage
-title: Kotahi, a modern and flexible way to publish content
+title: Kotahi, a modern and flexible way to publish
 subtitle: 
 features:
   - name: Built to the latest publishing standards
