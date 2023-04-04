@@ -188,6 +188,9 @@ nav a {
   border-bottom: 5px solid var(--color-primary-light);
 }
 
+nav a:hover {
+  border-bottom: 5px solid var(--color-secondary-light);
+}
 aside.topbar ul {
   list-style: none;
 }
