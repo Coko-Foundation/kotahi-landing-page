@@ -44,6 +44,12 @@
 :root {
   --color-primary: rgb(47, 172, 102, 1);
   --color-primary-light: rgb(213, 238, 224);
+  --color-secondary-dark: #704f79;
+  --color-secondary: #79338c;
+  --color-secondary-light: #ac80b8;
+  --color-third: orange ;
+  --color-third-light: #ffc87c ;
+  --color-third-dark: darkorange ;
   --color-body: black;
   --color-grey: #efefef;
   --color-link: var(--color-primary);
@@ -104,8 +110,8 @@ p {
 h1 {
   font-size: 2.6em;
   text-decoration: underline;
-  text-decoration-color: var(--color-primary-light);
-  text-decoration-thickness: 10px;
+  text-decoration-color: var(--color-secondary-light);
+  text-decoration-thickness: 4px;
   /* text-underline-offset: -3px; */
 }
 
@@ -114,18 +120,23 @@ h2 {
 }
 
 h3 {
+  color: var(--color-secondary);
   font-size: 1.4em;
+  text-decoration: underline;
+  text-decoration-color: var(--color-primary-light);
+  text-decoration-thickness: 5px;
 }
 
 a {
+  --color-link: var(--color-secondary-light);
   color: inherit;
   text-decoration: none;
   background-color: transparent;
-  border-bottom: 2px solid var(--color-link);
+  border-bottom: 5px solid var(--color-link);
 }
 
 a:hover {
-  --color-link: black;
+  --color-link: var(--color-third);
 }
 
 /* Topbar */
@@ -165,10 +176,15 @@ aside.topbar figure.logo {
 .topbar nav {
   text-align: right;
   display: flex;
+  color: var(--color-secondary);
   flex-direction: column;
   align-items: end;
   justify-content: end;
   font-size: 1.3em;
+}
+
+nav a {
+  border-bottom: 5px solid var(--color-primary-light);
 }
 
 aside.topbar ul {
@@ -178,6 +194,10 @@ aside.topbar ul {
 aside.topbar ul li {
   display: inline;
   padding-right: 20px;
+}
+
+nav a:hover {
+  color: var(--color-secondary-dark);
 }
 
 /* Green layout */
