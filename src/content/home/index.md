@@ -2,7 +2,8 @@
 layout: home.njk
 class: homepage
 title: Kotahi, a modern and flexible way to publish
-subtitle: 
+permalink: /index.html
+subtitle:
 features:
   - name: Built to the latest publishing standards
     text: Kotahi - the future of publishing. Built with the latest standards, our single-source publishing model saves you time and maximizes innovation opportunities. All content is fully accessible to data-mining and indexing services, and our workflows and content are optimized for publishing to the web and third-party services like CrossRef and PubMed. Learn more about how Kotahi can revolutionize your publishing game.
@@ -21,14 +22,13 @@ features:
     avatar: /static/images/uploads/kotahi-jats.svg
   - name: Who is involved
     text: At Kotahi, we believe in the power of collaboration. We're proud to bring together multiple organizations and stakeholders who share our vision of building an open-source publishing toolset. Our partners include eLife, Amnet, Aperture, BioPhysics CoLab, Sciety, Novo Coronavirus Research Compendium (NCRC), and many others. Together, we're working to create a publishing system that is flexible, scalable, and accessible to all. Join us in our mission and become part of the Kotahi community today.
-    avatar:  /static/images/uploads/kotahi-community.svg
+    avatar: /static/images/uploads/kotahi-community.svg
   - name: A better way to publish is here
     text: Driven by you, built by the community, flexible and modern.
     avatar: /static/images/uploads/kotahi-workflow.svg
 Whitepaper: <p></p>
 ---
-Kotahi aims to provide your teams with scalable and adaptable workflows while delivering beautiful content to your readers. Kotahi continuously adds new features, so be sure to check back regularly for updates. 
+
+Kotahi aims to provide your teams with scalable and adaptable workflows while delivering beautiful content to your readers. Kotahi continuously adds new features, so be sure to check back regularly for updates.
 
 Make the switch to Kotahi today.
-
-

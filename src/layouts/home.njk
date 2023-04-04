@@ -1,5 +1,3 @@
-
-
 {% extends "base.njk" %}
 {% block content %}
     <article class="features">
@@ -14,15 +12,12 @@
                     {{ feature.text | markdownify | safe }}
                 </div>
                 <figure>
-                    <img src="{{ feature.avatar | replace("/static", "")}}"/>
+                    <img src="{{ feature.avatar | replace("/static", "") }}"
+                         alt="abstract illustration for {{ feature.name }}"/>
                 </figure>
             </section>
         {% endfor %}
     </article>
-
-
-    
-
 {% endblock %}
 {# {% block further %}
   {% include "modules/further.njk" %}
