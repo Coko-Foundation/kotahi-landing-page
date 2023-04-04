@@ -590,7 +590,6 @@ input::placeholder {
 }
 
 :is(.news, .releases) header {
-  /* font-size: 1.2em; */
   margin-bottom: 4em;
 }
 
@@ -633,10 +632,7 @@ input::placeholder {
   font-weight: 300;
 }
 
-:is(.news, .releases) footer p{
-  max-width: unset;
-  margin-left: unset;
-}
+
 
 .news article figure {
   /* clip-path: url(#blurb); */
@@ -712,8 +708,8 @@ h2 {
   cursor: zoom-out;
 }
 
-:is(.news, .releases) ol,
-.news ul {
+:is(.news, .releases) article ol,
+.news article ul {
   max-width: 60ch;
 }
 
@@ -879,7 +875,7 @@ footer p {
   max-width: unset;
 }
 
-.news :is(img , figure){
+.news article :is(img , figure){
   max-width: 100%;
 }
 
