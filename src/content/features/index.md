@@ -1,10 +1,10 @@
 ---
 layout: feature.njk
-title: Features
+Whitepaper: <p></p>
 permalink: /features/
-menu: Features
-class: featurepage
 order: 200
+class: featurepage
+title: Features
 features:
   - text: Kotahi means 'unified' in Māori (we are grateful to iwi for allowing us to
       use the term). Be part of the Kotahi movement - join the community
@@ -12,9 +12,9 @@ features:
       ways of publishing.
     name: Community
     avatar: /static/images/uploads/kotahi-community.svg
-  - text: Kotahi supports multiple workflows including Journal workflows, PRC (Publish, Review, Curate)
-      and the submission, peer review and publishing of everything from
-      funding proposals, micropubs, and more!
+  - text: Kotahi supports multiple workflows including Journal workflows, PRC
+      (Publish, Review, Curate) and the submission, peer review and publishing
+      of everything from funding proposals, micropubs, and more!
     name: Multiple Workflows
     avatar: /static/images/uploads/kotahi-workflow.svg
   - name: Design your own review process!
@@ -23,8 +23,8 @@ features:
       review.
     avatar: /static/images/uploads/kotahi-review-process.svg
   - text: Edit or author articles in the browser! Kotahi uses the state of the art
-      Wax web-based word processor. Track Changes, annotations, math, images, captions, grammar
-      checks etc all supported!
+      Wax web-based word processor. Track Changes, annotations, math, images,
+      captions, grammar checks etc all supported!
     name: Edit articles in Kotahi
     avatar: /static/images/uploads/kotahi-edit-browser.svg
   - name: Push Button Creation of JATS
@@ -34,7 +34,8 @@ features:
       advantage of this feature. Cut your production costs down dramatically!
   - name: Push Button PDF and HTML Creation
     avatar: /static/images/uploads/kotahi-typsetting.svg
-    text: "Export beautiful PDF and HTML at the push of a button. We can help you cut your production costs to zero."
+    text: Export beautiful PDF and HTML at the push of a button. We can help you cut
+      your production costs to zero.
   - name: Realtime updates and chat
     text: Kotahi is built to get the best from web collaboration and supports
       realtime notifications, chat, synchronized updates and more!
@@ -56,7 +57,8 @@ features:
       editing etc.) and production (copyediting, semantic tagging etc.). No need
       to upload and download, email and ftp files all over the place and juggle
       disparate versions.
-  - text: Versioning is supported so you can easily check changes to a modified manuscript.
+  - text: Versioning is supported so you can easily check changes to a modified
+      manuscript.
     name: Versioning
     avatar: /static/images/uploads/kotahi-versioning.svg
   - name: Host anywhere
@@ -79,12 +81,8 @@ features:
     avatar: /static/images/uploads/kotahi-communicate-authors.svg
     text: Use the live chat function to communicate with authors or collaborate as
       an editorial team.
-Whitepaper: <p></p>
+menu: Features
 ---
-
 Kotahi is a modern scholarly publishing platform capable of supporting multiple end-to-end publishing workflows. Below are some of the systems highlights. For more detail see the features page.
 
-
-
-<!-- the features comes from the featuresList.md in the same folder -->
-
+<!-- the table features comes from the featuresList.md in the same folder -->

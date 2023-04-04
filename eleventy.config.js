@@ -1,55 +1,59 @@
-const blockEmbedPlugin = require('markdown-it-block-embed')
-const frame = require('markdown-it-iframe')
-const flatten = require('flat')
-const featureTable = require('./plugins/featureTable.js')
-const gitlabreleases = require('./plugins/gitlabreleases.js')
-const addId = require('./plugins/addID.js')
-const html5Embed = require('markdown-it-html5-embed')
-const implicitFigures = require('markdown-it-implicit-figures')
-const markdownIt = require('markdown-it')
-const pluginTOC = require('eleventy-plugin-nesting-toc')
+const blockEmbedPlugin = require("markdown-it-block-embed");
+const frame = require("markdown-it-iframe");
+const flatten = require("flat");
+const featureTable = require("./plugins/featureTable.js");
+const gitlabreleases = require("./plugins/gitlabreleases.js");
+const addId = require("./plugins/addID.js");
+const html5Embed = require("markdown-it-html5-embed");
+const implicitFigures = require("markdown-it-implicit-figures");
+const markdownIt = require("markdown-it");
+const pluginTOC = require("eleventy-plugin-nesting-toc");
 
-module.exports = function (eleventyConfig) {
+module.exports = function(eleventyConfig) {
   // plugins
 
-  eleventyConfig.addPlugin(gitlabreleases)
+  eleventyConfig.addPlugin(gitlabreleases);
 
   eleventyConfig.addPlugin(pluginTOC, {
-    tags: ['h2', 'h3', 'h4'], // which heading tags are selected headings must each have an ID attribute
-    wrapper: 'nav', // element to put around the root `ol`/`ul`
-    wrapperClass: 'toc', // class for the element around the root `ol`/`ul`
+    tags: ["h2", "h3", "h4"], // which heading tags are selected headings must each have an ID attribute
+    wrapper: "nav", // element to put around the root `ol`/`ul`
+    wrapperClass: "toc", // class for the element around the root `ol`/`ul`
     ul: false, // if to use `ul` instead of `ol`
     flat: false,
-  })
+  });
 
-  eleventyConfig.addPlugin(featureTable)
-  eleventyConfig.addPlugin(addId)
+  eleventyConfig.addPlugin(featureTable);
+  eleventyConfig.addPlugin(addId);
 
-  eleventyConfig.addFilter('prependLinks', function (value, prepend) {
-    let regex = /<a href="/g
-    return value.replace(regex, `<a href="${prepend}`)
-  })
+  eleventyConfig.addFilter("prependLinks", function(value, prepend) {
+    let regex = /<a href="/g;
+    return value.replace(regex, `<a href="${prepend}`);
+  });
 
-  eleventyConfig.addCollection('sortedByOrder', function (collectionApi) {
+  eleventyConfig.addCollection("sortedByOrder", function(collectionApi) {
     return collectionApi.getAll().sort((a, b) => {
-      const numA = parseInt(a.data.order)
-      const numB = parseInt(b.data.order)
-      return numA - numB
-    })
-  })
+      const numA = parseInt(a.data.order);
+      const numB = parseInt(b.data.order);
+      return numA - numB;
+    });
+  });
 
-  eleventyConfig.addCollection('featuresTable', function (collectionApi) {
-    return collectionApi.getFilteredByGlob('./src/content/features/featureList.md')
-  })
-
+  eleventyConfig.addCollection("news", function(collectionApi) {
+    return collectionApi.getFilteredByGlob("./src/content/blog/entries/*.md");
+  });
+  eleventyConfig.addCollection("featuresTable", function(collectionApi) {
+    return collectionApi.getFilteredByGlob(
+      "./src/content/features/featureList.md"
+    );
+  });
 
   // files copy
-  eleventyConfig.addPassthroughCopy({ 'static/css': 'css' })
-  eleventyConfig.addPassthroughCopy({ 'static/js': 'js' })
-  eleventyConfig.addPassthroughCopy({ 'static/admin': 'admin' })
-  eleventyConfig.addPassthroughCopy({ 'static/images': 'images' })
-  eleventyConfig.addPassthroughCopy({ 'static/font': 'font' })
-  eleventyConfig.addPassthroughCopy({ 'static/images/favicons': '/' })
+  eleventyConfig.addPassthroughCopy({ "static/css": "css" });
+  eleventyConfig.addPassthroughCopy({ "static/js": "js" });
+  eleventyConfig.addPassthroughCopy({ "static/admin": "admin" });
+  eleventyConfig.addPassthroughCopy({ "static/images": "images" });
+  eleventyConfig.addPassthroughCopy({ "static/font": "font" });
+  eleventyConfig.addPassthroughCopy({ "static/images/favicons": "/" });
 
   // packages for markdown
   let markdownLib = markdownIt({ html: true })
@@ -61,7 +65,7 @@ module.exports = function (eleventyConfig) {
     })
     .use(frame)
     .use(blockEmbedPlugin, {
-      containerClassName: 'video-embed',
+      containerClassName: "video-embed",
       outputPlayerSize: false,
     })
     .use(html5Embed, {
@@ -69,43 +73,47 @@ module.exports = function (eleventyConfig) {
         useImageSyntax: true, // Enables video/audio embed with ![]() syntax (default)
         useLinkSyntax: true, // Enables video/audio embed with []() syntax
       },
-    })
-  eleventyConfig.setLibrary('md', markdownLib)
+    });
+  eleventyConfig.setLibrary("md", markdownLib);
 
-  eleventyConfig.addFilter('markdownify', (value) => markdownLib.render(value))
+  eleventyConfig.addFilter("markdownify", (value) => markdownLib.render(value));
 
-  eleventyConfig.addFilter('showAvailableMeta', function (value) {
-    return propertiesToArray(value)
-  })
+  eleventyConfig.addFilter("showAvailableMeta", function(value) {
+    return propertiesToArray(value);
+  });
 
-  eleventyConfig.addFilter('fulldate', (value) => {
+  eleventyConfig.addFilter("fulldate", (value) => {
     const options = {
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric',
-    }
-    const date = new Date(value)
-    if (isNaN(date)) return value
-    return Intl.DateTimeFormat('en-GB', options).format(date)
-  })
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+    };
+    const date = new Date(value);
+    if (isNaN(date)) return value;
+    return Intl.DateTimeFormat("en-GB", options).format(date);
+  });
 
+  eleventyConfig.addFilter("urldate", (value) => {
+    const date = new Date(value);
+    if (isNaN(date)) return value;
+    return date.toISOString().split("T")[0];
+  });
   return {
     dir: {
-      input: 'src',
-      output: 'public',
-      includes: 'layouts',
-      data: 'data',
+      input: "src",
+      output: "public",
+      includes: "layouts",
+      data: "data",
     },
-  }
-}
+  };
+};
 
 function propertiesToArray(value) {
-  let stuff = flatten(value, { maxDepth: 10 })
-  let content = ''
+  let stuff = flatten(value, { maxDepth: 10 });
+  let content = "";
   for (var key in stuff) {
-    content += `<section><div class="meta">${key}</div><div class="value">${
-      stuff[key] != null ? stuff[key] : ''
-    }</div></section>`
+    content += `<section><div class="meta">${key}</div><div class="value">${stuff[key] != null ? stuff[key] : ""
+      }</div></section>`;
   }
-  return content
+  return content;
 }

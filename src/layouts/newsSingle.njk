@@ -1,19 +1,24 @@
 {% extends "base.njk" %}
-
-{% block class %}newsingle{% endblock %}
-
+{% block bodyclass %}
+    newsingle
+{% endblock bodyclass %}
 {% block content %}
-
     <article>
-
         <section>
-        <div class="date">{{page.date.getUTCDate()}} / {{page.date.getUTCMonth() + 1}} / {{page.date.getUTCFullYear()}} </div>
-            <h1>{{title}}</h1>
-            <div class="content">
-                {{content | safe}}
-            </div>
+            <header>
+                <datetime class="date">{{ page.date.getUTCDate() }}/{{ page.date.getUTCMonth() + 1 }}/{{ page.date.getUTCFullYear() }} </datetime>
+                {% if picture %}{{ createBlorp(picture, 0, 0) }}{% endif %}
+                <h1>{{ title }}</h1>
+                <section class="intro">
+                    {{ intro | markdownify | safe }}
+                </section>
+            </header>
+            <div class="content">{{ content | safe }}</div>
         </section>
-
     </article>
-
 {% endblock %}
+{% macro createBlorp(image, top, left) %}
+    <figure>
+        <img alt="decoration" src="{{ image | replace("/static", "") }}"/>
+    </figure>
+{% endmacro %}
