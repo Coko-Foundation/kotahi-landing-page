@@ -32,9 +32,9 @@ module.exports = function (eleventyConfig) {
 
   eleventyConfig.addCollection('sortedByOrder', function (collectionApi) {
     return collectionApi.getAll().sort((a, b) => {
-      if (a.data.order > b.data.order) return 1
-      else if (a.data.order < b.data.order) return -1
-      else return 0
+      const numA = parseInt(a.data.order)
+      const numB = parseInt(b.data.order)
+      return numA - numB
     })
   })
 

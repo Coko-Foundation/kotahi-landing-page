@@ -2,7 +2,7 @@
 title: Flexibility, reliability and strong support
 menu: Support
 layout: single.njk
-order: 800
+order: 500
 intro: "Kotahi is committed to building shared solutions that evolve in line with the needs of diverse publishers."
 ---
 
