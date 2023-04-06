@@ -13,11 +13,7 @@ features:
       the web and third-party services like CrossRef and PubMed. Learn more
       about how Kotahi can revolutionize your publishing game.
     avatar: /static/images/uploads/kotahi-metadata.svg
-    cta:
-      - text: join kotahi now!
-        url: https://kotahi.community
-      - text: Another call to action
-        url: https://kotahi.actions.coko.foundation/
+    cta: []
   - name: Flexible integrations
     text: Take your content to the next level with Kotahi. Our use of standards and
       commonly used technologies means your content is easily accessible to

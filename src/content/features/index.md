@@ -13,7 +13,7 @@ features:
     name: Community
     avatar: /static/images/uploads/kotahi-community.svg
     cta:
-      - text: Join our mattermost chat !
+      - text: Join our mattermost chat!
         url: https://mattermost.coko.foundation
   - text: Kotahi supports multiple workflows including Journal workflows, PRC
       (Publish, Review, Curate) and the submission, peer review and publishing
