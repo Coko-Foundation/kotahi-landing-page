@@ -8,7 +8,7 @@ backend:
   base_url: https://gitlab.coko.foundation
   auth_endpoint: oauth/authorize
   site_domain: https://kotahi.community/
-local_backend: true # for local update
+# local_backend: true # for local update
 # publish_mode: editorial_workflow #remove editorial workflow as its in beta for gitlab
 media_folder: "static/images/uploads" # Media files will be stored in the repo under images/uploads
 collections:
@@ -44,6 +44,36 @@ collections:
               widget: "markdown",
               required: false,
             }
+  - name: "homepage"
+    label: "Homepage" # Used in the UI
+    files: 
+    - file: "src/content/home/index.md" # The path to the folder where the documents are stored
+      name: homepage 
+      label: homepage content
+      create: false # Allow users to create new documents in this collection
+      fields: # The fields for each document, usually in front matter
+        - {
+            label: "Layout",
+            name: "layout",
+            widget: "hidden",
+            default: "home.njk",
+          }
+        - { label: "Title", name: "title", widget: "string" }
+        - { label: "Body", name: "body", widget: "markdown" }
+        - label: "feature"
+          name: "features"
+          widget: "list"
+          fields:
+            - { label: Name, name: name, widget: string }
+            - { label: Avatar, name: avatar, widget: image }
+            - { label: text, name: text, widget: "markdown" }
+            - label: "Call to actions"
+              name: "cta"
+              widget: "list"
+              fields:
+                - { label: text, name: text, widget: string }
+                - { label: url, name: url, widget: string }
+
   - name: "kotahi_data"
     label: "kotahi things"
     files:
@@ -68,6 +98,12 @@ collections:
               - { label: Name, name: name, widget: string }
               - { label: Avatar, name: avatar, widget: image }
               - { label: text, name: text, widget: "markdown" }
+              - label: "Call to actions"
+                name: "cta"
+                widget: "list"
+                fields:
+                  - { label: text, name: text, widget: string }
+                  - { label: url, name: url, widget: string }
           - { label: "Whitepaper", name: "Whitepaper", widget: "markdown" }
 
       - name: "community" # Used in routes, e.g., /admin/collections/blog

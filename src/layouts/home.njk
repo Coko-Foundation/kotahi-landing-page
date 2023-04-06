@@ -10,6 +10,7 @@
                 <div>
                     <h3>{{ feature.name }}</h3>
                     {{ feature.text | markdownify | safe }}
+                    {% for cta in feature.cta %}<a class="cta" href="{{ cta.url }}">{{ cta.text }}</a>{% endfor %}
                 </div>
                 <figure>
                     <img src="{{ feature.avatar | replace("/static", "") }}"

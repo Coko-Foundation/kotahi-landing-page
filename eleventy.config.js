@@ -61,7 +61,7 @@ module.exports = function(eleventyConfig) {
       dataType: false, // <figure data-type="image">, default: false
       figcaption: false, // <figcaption>alternative text</figcaption>, default: false
       tabindex: true, // <figure tabindex="1+n">..., default: false
-      link: true, // <a href="img.png"><img src="img.png"></a>, default: false
+      // link: true, // <a href="img.png"><img src="img.png"></a>, default: false
     })
     .use(frame)
     .use(blockEmbedPlugin, {
