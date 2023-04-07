@@ -15,7 +15,7 @@ features:
     avatar: /static/images/uploads/kotahi-metadata.svg
     cta:
       - text: Switch to Kotahi now!
-        url: mailto:adam@coko.foundation
+        url: https://coko.foundation
   - name: Flexible integrations
     text: Take your content to the next level with Kotahi. Our use of standards and
       commonly used technologies means your content is easily accessible to
