@@ -1,12 +1,13 @@
 ---
 tags: news
-date: 2022-04-04T15:38:25.688Z
+date: 2023-04-04T15:38:25.688Z
 author: Ryan Dix-Peek
-title: "# What is Kotahi?"
+title: "What is Kotahi?"
 intro: Kotahi means 'unified' in te reo Māori, symbolising the community
   collaboration of improving how research is shared and innovating new ways of
   publishing.
 ---
+
 Kotahi is an innovative and collaborative scholarly publishing platform that allows researchers, reviewers, and editors to work seamlessly together, creating and distributing high-quality research with ease. With its state-of-the-art open source technologies, Kotahi provides a comprehensive suite of powerful tools and features for content creation and ingestion, reviewing, editing, and distribution, making it the go-to solution for publishers seeking to streamline their workflows and reduce costs or to experiment with entirely new ways of working.
 
 Kotahi means 'unified' in te reo Māori, symbolising the community collaboration of improving how research is shared and innovating new ways of publishing.
