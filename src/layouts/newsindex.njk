@@ -14,9 +14,11 @@
                     {% if item.data.picture %}{{ createBlorp(item.data.picture, 0, 0) }}{% endif %}
                     <section>
                         <datetime class="date">{{ item.date | fulldate }}</datetime>
-                        <h2 id="{{ item.data.title | slug }}">{{ item.data.title }}</h2>
+                        <h2 id="{{ item.data.title | slug }}">
+                            <a href="{{ item.url }}">{{ item.data.title }}</a>
+                        </h2>
                         <div class="content">{{ item.data.intro | markdownify | safe }}</div>
-                        <a href="{{ item.url }}">read more</a>
+                        <a class="more" href="{{ item.url }}">Read more</a>
                     </section>
                 </li>
             {% endfor %}

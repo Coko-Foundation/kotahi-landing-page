@@ -15,7 +15,30 @@
             </header>
             <div class="content">{{ content | safe }}</div>
         </section>
-    </article>
+        <section class="nextPrev">
+            <!-- next and previous article -->
+            {% set previousPost = collections.news | getPreviousCollectionItem %}
+            {% set nextPost = collections.news | getNextCollectionItem %}
+            {% if previousPost %}
+                <p class="previousPost">
+                    <span class="meta">Previous post</span>
+                    <a href="{{ previousPost.url }}">
+                        <datetime class="date">{{ previousPost.data.date.getUTCDate() }}/{{ previousPost.data.date.getUTCMonth() + 1 }}/{{ previousPost.data.date.getUTCFullYear() }} </datetime>
+                        <span class="title">{{ previousPost.data.title }}</span></a>
+                </span>
+            </p>
+        {% endif %}
+        {% if nextPost %}
+            <p class="nextPost">
+                    <span class="meta">Next post</span>
+                <a href="{{ nextPost.url }}">
+                    <datetime class="date">{{ nextPost.data.date.getUTCDate() }}/{{ nextPost.data.date.getUTCMonth() + 1 }}/{{ nextPost.data.date.getUTCFullYear() }} </datetime>
+                    <span class="title">{{ nextPost.data.title }}</span></a>
+            </span>
+        </p>
+    {% endif %}
+</section>
+</article>
 {% endblock %}
 {% macro createBlorp(image, top, left) %}
     <figure>
