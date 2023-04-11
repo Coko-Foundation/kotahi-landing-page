@@ -1,19 +1,45 @@
 {% extends "base.njk" %}
-
-{% block class %}newsingle{% endblock %}
-
+{% block bodyclass %}
+    newsingle
+{% endblock bodyclass %}
 {% block content %}
-
     <article>
-
         <section>
-        <div class="date">{{page.date.getUTCDate()}} / {{page.date.getUTCMonth() + 1}} / {{page.date.getUTCFullYear()}} </div>
-            <h1>{{title}}</h1>
-            <div class="content">
-                {{content | safe}}
-            </div>
+            <header>
+                <datetime class="date">{{ date | fulldate }}</datetime>
+                {% if picture %}{{ createBlorp(picture, 0, 0) }}{% endif %}
+                <h1>{{ title }}</h1>
+                <section class="intro">
+                    {{ intro | markdownify | safe }}
+                </section>
+            </header>
+            <div class="content">{{ content | safe }}</div>
         </section>
-
+        <section class="nextPrev">
+            <!-- next and previous article -->
+            {% set previousPost = collections.news | getPreviousCollectionItem %}
+            {% set nextPost = collections.news | getNextCollectionItem %}
+            {% if previousPost %}
+                <p class="previousPost">
+                    <span class="meta">Previous post</span>
+                    <a href="{{ previousPost.url }}">
+                        <datetime class="date">{{ previousPost.data.date | fulldate }}</datetime>
+                        <span class="title">{{ previousPost.data.title }}</span></a>
+                </p>
+            {% endif %}
+            {% if nextPost %}
+                <p class="nextPost">
+                    <span class="meta">Next post</span>
+                    <a href="{{ nextPost.url }}">
+                        <datetime class="date">{{ nextPost.data.date | fulldate }}</datetime>
+                        <span class="title">{{ nextPost.data.title }}</span></a>
+                </p>
+            {% endif %}
+        </section>
     </article>
-
 {% endblock %}
+{% macro createBlorp(image, top, left) %}
+    <figure>
+        <img alt="decoration" src="{{ image | replace("/static", "") }}"/>
+    </figure>
+{% endmacro %}

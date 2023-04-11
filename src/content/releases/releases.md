@@ -4,7 +4,7 @@ permalink: '/releases/'
 layout: single.njk
 class: releases
 menu: Releases
-order: 1000
+order: 900
 intro: Release source code and further formation for each release can be found here.
 ---
 

@@ -10,24 +10,17 @@
                 <div>
                     <h3>{{ feature.name }}</h3>
                     {{ feature.text | markdownify | safe }}
+                    <p class="cta-wrapper">
+                    {% for cta in feature.cta %}<a class="cta" href="{{ cta.url }}">{{ cta.text }}</a>{% endfor %}
+                    </p>
                 </div>
                 <figure>
-                    <img src="{{ feature.avatar | replace("/static", "")}}"/>
+                    <img src="{{ feature.avatar | replace("/static", "") }}"/>
                 </figure>
             </section>
         {% endfor %}
-    {% for itemTables in collections.featuresTable  %}
-
-
-      {{itemTables.templateContent | markdownify | safe}}
-
-
-    {% endfor %}
+        {% for itemTables in collections.featuresTable  %}{{ itemTables.templateContent | markdownify | safe }}{% endfor %}
     </article>
-
-
-    
-
 {% endblock %}
 {# {% block further %}
   {% include "modules/further.njk" %}

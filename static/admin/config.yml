@@ -14,36 +14,97 @@ media_folder: "static/images/uploads" # Media files will be stored in the repo u
 collections:
   - name: "site meta"
     label: "Site config"
-    files: 
+    files:
       - label: "Site data"
         name: "metadata"
         file: "/views/_data/site.json"
         fields:
-          - {label: "Website title", name: "siteName", widget: "string"}    
-          - {label: "Site Description", name: "Description", widget: "markdown", required: false }
-          - {label: "Site Keywords", name: "Keywords", widget: "markdown", required: false }
-          - {label: "Site Authors", name: "Authors", widget: "markdown", required: false }
-          - {label: "Footer", name: "Footer", widget: "markdown", required: false }
-  - name: "kotahi_data" 
+          - { label: "Website title", name: "siteName", widget: "string" }
+          - {
+              label: "Site Description",
+              name: "Description",
+              widget: "markdown",
+              required: false,
+            }
+          - {
+              label: "Site Keywords",
+              name: "Keywords",
+              widget: "markdown",
+              required: false,
+            }
+          - {
+              label: "Site Authors",
+              name: "Authors",
+              widget: "markdown",
+              required: false,
+            }
+          - {
+              label: "Footer",
+              name: "Footer",
+              widget: "markdown",
+              required: false,
+            }
+  - name: "homepage"
+    label: "Homepage" # Used in the UI
+    files: 
+    - file: "src/content/home/index.md" # The path to the folder where the documents are stored
+      name: homepage 
+      label: homepage content
+      create: false # Allow users to create new documents in this collection
+      fields: # The fields for each document, usually in front matter
+        - {
+            label: "Layout",
+            name: "layout",
+            widget: "hidden",
+            default: "home.njk",
+          }
+        - { label: "Title", name: "title", widget: "string" }
+        - { label: "Body", name: "body", widget: "markdown" }
+        - label: "feature"
+          name: "features"
+          widget: "list"
+          fields:
+            - { label: Name, name: name, widget: string }
+            - { label: Avatar, name: avatar, widget: image }
+            - { label: text, name: text, widget: "markdown" }
+            - label: "Call to actions"
+              name: "cta"
+              widget: "list"
+              fields:
+                - { label: text, name: text, widget: string }
+                - { label: url, name: url, widget: string }
+
+  - name: "kotahi_data"
     label: "kotahi things"
     files:
-      - name: "features"   
+      - name: "features"
         label: "Features" # Used in the UI
-        file: "views/features/index.md" # The path to the folder where the documents are stored
+        file: "src/content/features/index.md" # The path to the folder where the documents are stored
         create: false # Allow users to create new documents in this collection
         slug: "features" # Filename template, e.g., YYYY-MM-DD-title.md
         fields: # The fields for each document, usually in front matter
-          - {label: "Layout", name: "layout", widget: "hidden", default: "feature.njk"}
-          - {label: "Title", name: "title", widget: "string"}
-          - {label: "Body", name: "body", widget: "markdown"}
+          - {
+              label: "Layout",
+              name: "layout",
+              widget: "hidden",
+              default: "feature.njk",
+            }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Body", name: "body", widget: "markdown" }
           - label: "feature"
             name: "features"
             widget: "list"
             fields:
-              - {label: Name, name: name, widget: string}
-              - {label: Avatar, name: avatar, widget: image}
-              - {label: text, name: text, widget: "markdown"}
-          - {label: "Whitepaper", name: "Whitepaper", widget: "markdown"}
+              - { label: Name, name: name, widget: string }
+              - { label: Avatar, name: avatar, widget: image }
+              - { label: text, name: text, widget: "markdown" }
+              - label: "Call to actions"
+                name: "cta"
+                widget: "list"
+                fields:
+                  - { label: text, name: text, widget: string }
+                  - { label: url, name: url, widget: string }
+          - { label: "Whitepaper", name: "Whitepaper", widget: "markdown" }
 
       - name: "community" # Used in routes, e.g., /admin/collections/blog
         label: "Community" # Used in the UI
@@ -51,18 +112,23 @@ collections:
         create: false # Allow users to create new documents in this collection
         slug: "person" # Filename template, e.g., YYYY-MM-DD-title.md
         fields: # The fields for each document, usually in front matter
-          - {label: "Layout", name: "layout", widget: "hidden", default: "community.njk"}
-          - {label: "Title", name: "title", widget: "string"}
-          - {label: "Body", name: "body", widget: "markdown"}
+          - {
+              label: "Layout",
+              name: "layout",
+              widget: "hidden",
+              default: "community.njk",
+            }
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Body", name: "body", widget: "markdown" }
           - label: "person"
             name: "person"
             widget: "list"
             fields:
-              - {label: Name, name: name, widget: string}
-              - {label: Avatar, name: avatar, widget: image}
-              - {label: text, name: text, widget: "markdown"}
-              - {label: Image shift top, name: top, widget: "number"}
-              - {label: Image shift from left, name: left, widget: "number"}
+              - { label: Name, name: name, widget: string }
+              - { label: Avatar, name: avatar, widget: image }
+              - { label: text, name: text, widget: "markdown" }
+              - { label: Image shift top, name: top, widget: "number" }
+              - { label: Image shift from left, name: left, widget: "number" }
       - name: "sponsors" # Used in routes, e.g., /admin/collections/blog
         label: "Sponsors" # Used in the UI
         file: "views/_data/sponsors.json" # The path to the folder where the documents are stored
@@ -73,19 +139,24 @@ collections:
             name: "entities"
             widget: "list"
             fields:
-              - {label: Name, name: name, widget: string}
-              - {label: Logo, name: logo, widget: image}
-  - name: "releases"
-    label: "news" # Used in the UI
-    folder: "views/releases/" # The path to the folder where the documents are stored
+              - { label: Name, name: name, widget: string }
+              - { label: Logo, name: logo, widget: image }
+  - name: "blog"
+    label: "blog" # Used in the UI
+    folder: "src/content/blog/entries/" # The path to the folder where the documents are stored
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     create: true
     fields:
-      - {label: "Layout", name: "layout", widget: "hidden", default: "newsSingle.njk"}
-      - {label: "tags", name: "tags", widget: "hidden", default: "news"}
-      - {label: "Date", name: "date", widget: "date"}
-      - {label: Author, name: author, widget: string}
-      - {label: Title, name: title, widget: string}
-      - {label: Big Picture, name: picture, widget: image, required: false}
-      - {label: "The post", name: "body", widget: "markdown"}
-
+      - {
+          label: "Layout",
+          name: "layout",
+          widget: "hidden",
+          default: "newsSingle.njk",
+        }
+      - { label: "tags", name: "tags", widget: "hidden", default: "news" }
+      - { label: "Date", name: "date", widget: "date" }
+      - { label: Author, name: author, widget: string, required: false }
+      - { label: Title, name: title, widget: string }
+      - { label: Intro, name: intro, widtget: "markdown", required: false }
+      - { label: Big Picture, name: picture, widget: image, required: false }
+      - { label: "The post", name: "body", widget: "markdown" }

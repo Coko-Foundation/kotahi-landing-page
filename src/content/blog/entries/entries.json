@@ -1,0 +1,4 @@
+{
+  "permalink": "news/{{ date | urldate }}_{{title | slugify}}",
+  "layout": "newsSingle.njk"
+}

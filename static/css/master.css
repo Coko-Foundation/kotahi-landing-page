@@ -1,56 +1,64 @@
+@import "reset.css";
+
 @font-face {
-  font-family: 'Faune';
-  src: url('../font/Faune-Text_Regular.woff') format('woff');
+  font-family: "Faune";
+  src: url("../font/Faune-Text_Regular.woff") format("woff");
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Faune';
-  src: url('../font/Faune-Text_Italic.woff') format('woff');
+  font-family: "Faune";
+  src: url("../font/Faune-Text_Italic.woff") format("woff");
   font-weight: normal;
   font-style: italic;
 }
 
 @font-face {
-  font-family: 'Faune';
-  src: url('../font/Faune-Text_Bold.woff') format('woff');
+  font-family: "Faune";
+  src: url("../font/Faune-Text_Bold.woff") format("woff");
   font-weight: bold;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Faune';
-  src: url('../font/Faune-Display_Thin.woff') format('woff');
+  font-family: "Faune";
+  src: url("../font/Faune-Display_Thin.woff") format("woff");
   font-weight: 100;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'Faune';
-  src: url('../font/Faune-Display_Bold_Italic.woff') format('woff');
+  font-family: "Faune";
+  src: url("../font/Faune-Display_Bold_Italic.woff") format("woff");
   font-weight: bold;
   font-style: italic;
 }
 
 @font-face {
-  font-family: 'Faune';
-  src: url('../font/Faune-Display_Black.woff') format('woff');
+  font-family: "Faune";
+  src: url("../font/Faune-Display_Black.woff") format("woff");
   font-weight: 900;
   font-style: normal;
 }
-@import 'reset.css';
 
 :root {
   --color-primary: rgb(47, 172, 102, 1);
   --color-primary-light: rgb(213, 238, 224);
+  --color-secondary-dark: #704f79;
+  --color-secondary: #831da0;
+  /* color-secondary-light is not accessbile*/
+  --color-secondary-light: #b283d9;
+  --color-third: orange;
+  --color-third-light: #ffc87c;
+  --color-third-dark: darkorange;
   --color-body: black;
   --color-grey: #efefef;
   --color-link: var(--color-primary);
   --logoColor: var(--color-primary);
-  --font-body: 'Faune';
-  --font-head: 'Faune';
-  --font-link: 'Faune';
+  --font-body: "Faune";
+  --font-head: "Faune";
+  --font-link: "Faune";
   --blurb-width: 256px;
   --color-background: white;
 }
@@ -79,7 +87,6 @@ article {
   margin: auto;
 }
 
-
 aside {
   margin: 5%;
 }
@@ -95,6 +102,7 @@ h3 {
   margin-top: 1.2em;
   margin-bottom: 0.4em;
   color: var(--color-primary);
+  font-weight: 900;
 }
 
 p {
@@ -104,8 +112,8 @@ p {
 h1 {
   font-size: 2.6em;
   text-decoration: underline;
-  text-decoration-color: var(--color-primary-light);
-  text-decoration-thickness: 10px;
+  text-decoration-color: var(--color-secondary-light);
+  text-decoration-thickness: 4px;
   /* text-underline-offset: -3px; */
 }
 
@@ -114,18 +122,23 @@ h2 {
 }
 
 h3 {
+  color: var(--color-secondary);
   font-size: 1.4em;
+  text-decoration: underline;
+  text-decoration-color: var(--color-primary-light);
+  text-decoration-thickness: 5px;
 }
 
 a {
+  --color-link: var(--color-secondary-light);
   color: inherit;
   text-decoration: none;
   background-color: transparent;
-  border-bottom: 2px solid var(--color-link);
+  border-bottom: 5px solid var(--color-link);
 }
 
 a:hover {
-  --color-link: black;
+  --color-link: var(--color-third);
 }
 
 /* Topbar */
@@ -165,12 +178,20 @@ aside.topbar figure.logo {
 .topbar nav {
   text-align: right;
   display: flex;
+  color: var(--color-secondary);
   flex-direction: column;
   align-items: end;
   justify-content: end;
   font-size: 1.3em;
 }
 
+nav a {
+  border-bottom: 5px solid var(--color-primary-light);
+}
+
+nav a:hover {
+  border-bottom: 5px solid var(--color-secondary-light);
+}
 aside.topbar ul {
   list-style: none;
 }
@@ -180,16 +201,35 @@ aside.topbar ul li {
   padding-right: 20px;
 }
 
+nav a:hover {
+  color: var(--color-secondary-dark);
+}
+
 /* Green layout */
 
-.green {
+.further {
   /* cette class est là pour pouvoir facilement répliquer le style aux autres blocs sur fond vert */
-  background-color: var(--color-primary);
-  color: var(--color-body);
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  --colorlogo: var(--color-secondary);
+  --color-body: var(--color-secondary);
+  --color-link: var(--color-secondary);
+  text-align: center;
+  margin-bottom: 10em;
+}
+.sponsors,
+footer {
+  /* cette class est là pour pouvoir facilement répliquer le style aux autres blocs sur fond vert */
+  background-color: var(--color-secondary-dark);
+  color: var(--color-primary);
   --colorlogo: white;
   --color-body: white;
   --color-link: white;
   text-align: center;
+}
+
+footer {
+  color: white;
 }
 
 /* Flexlist layout */
@@ -207,6 +247,7 @@ aside.topbar ul li {
   display: flex;
   justify-content: space-around;
   margin: auto;
+  margin-bottom: 4em;
 }
 
 .features .flexlist,
@@ -334,19 +375,32 @@ footer {
   flex-wrap: wrap;
   justify-content: center;
   padding: 0;
-  gap: 4em;
+  gap: 0 3ch;
   max-width: 80%;
   margin: auto;
 }
 
 .sponsors li {
   margin: auto;
-  min-width: 200px;
+  max-width: 200px;
 }
 
+@media screen and (max-width: 1000px) {
+  .sponsors {
+    gap: 1ch;
+    max-width: 100%;
+  }
+  .sponsors li {
+    min-width: unset;
+    width: 100px;
+  }
+}
+
+.sponsors li {
+  /* width: 200px; */
+}
 .sponsors img {
-  min-width: 180px;
-  max-width: 200px;
+  width: 100%;
   margin: auto;
   padding-bottom: 20px;
 }
@@ -387,15 +441,15 @@ input::placeholder {
   border-bottom: 2px solid var(--color-body);
 }
 
-.modal input[type='text'],
-.modal input[type='email'] {
+.modal input[type="text"],
+.modal input[type="email"] {
   width: 100%;
 }
 
-.modal input[type='text']:hover,
-.modal input[type='email']:hover,
-.modal input[type='submit']:hover,
-.modal input[type='text']:focus {
+.modal input[type="text"]:hover,
+.modal input[type="email"]:hover,
+.modal input[type="submit"]:hover,
+.modal input[type="text"]:focus {
   background-color: rgba(255, 255, 255, 0.1);
 }
 
@@ -412,7 +466,7 @@ input::placeholder {
   margin: 5% auto;
 }
 
-.modal input[type='submit'] {
+.modal input[type="submit"] {
   grid-column: 1 / -1;
   color: var(--color-body);
   border: 2px solid var(--color-body);
@@ -420,7 +474,7 @@ input::placeholder {
   cursor: pointer;
 }
 
-.modal input[type='submit']:hover,
+.modal input[type="submit"]:hover,
 #hidemodal:hover {
   cursor: pointer;
 }
@@ -442,17 +496,15 @@ input::placeholder {
 
 /* Lines  */
 
-
 .lines {
   position: absolute;
   inset: 0;
-  /* height: 100%; */
 }
-  .firstLine figure.line,
-  .secondLine figure.line {
-    transform: scale(1);
-    transform-origin: right;
-  }
+.firstLine figure.line,
+.secondLine figure.line {
+  transform: scale(1);
+  transform-origin: right;
+}
 
 .firstLine figure.line {
   stroke: #e5f2e6;
@@ -462,7 +514,6 @@ input::placeholder {
   inset: 0;
   z-index: -2;
 }
-
 
 /* Responsive */
 
@@ -474,7 +525,7 @@ input::placeholder {
     grid-template-columns: auto;
     grid-gap: 0%;
   }
-  :is(.news, .releases) .imgLink {
+  .releases .imgLink {
     display: none;
   }
   aside.topbar nav {
@@ -557,7 +608,6 @@ input::placeholder {
 }
 
 :is(.news, .releases) header {
-  font-size: 1.2em;
   margin-bottom: 4em;
 }
 
@@ -566,12 +616,12 @@ input::placeholder {
   /* margin: 2em auto; */
 }
 
-:is(.news, .releases) article h2 {
+.releases article h2 {
   color: var(--color-primary);
   margin-top: 0;
 }
 
-:is(.releases, .newsingle, .news) main :is(p, li) {
+:is(.releases, .news) main > :is(p, li) {
   max-width: 60ch;
   font-size: 1.3em;
 }
@@ -582,14 +632,13 @@ input::placeholder {
   min-height: 400px;
 }
 
-:is(.news, .releases) .date,
-.newsingle {
+:is(.releases) .date {
   border-top: 1px solid var(--color-primary);
   display: inline-block;
   margin-bottom: 0;
 }
 
-:is(.news, .releases) .pagetitle {
+:is(.releases) .pagetitle {
   text-transform: uppercase;
   color: var(--color-body, black);
   margin-left: 10vw;
@@ -599,12 +648,6 @@ input::placeholder {
   color: var(--color-primary);
   display: inline-block;
   font-weight: 300;
-}
-
-:is(.news, .releases) footer p,
-.newsingle footer p {
-  max-width: unset;
-  margin-left: unset;
 }
 
 .news article figure {
@@ -681,10 +724,8 @@ h2 {
   cursor: zoom-out;
 }
 
-.newsingle ol,
-:is(.news, .releases) ol,
-.newsingle ul,
-.news ul {
+:is(.news, .releases) article ol,
+.news article ul {
   max-width: 60ch;
 }
 
@@ -758,7 +799,7 @@ This query will take effect for any screen smaller than 760px
 and also iPads specifically.
 */
 @media only screen and (max-width: 760px),
-  (min-device-width: 768px) and (max-device-width: 1024px) {
+  (min-width: 768px) and (max-width: 1024px) {
   table {
     font-size: 0.85em;
   }
@@ -841,12 +882,143 @@ pre {
   margin: auto;
 }
 
-
 .gitlab-release-entry {
-  max-width 80ch;
+  max-width: 80ch;
 }
 
 footer p {
   max-width: unset;
 }
 
+.news article :is(img, figure) {
+  max-width: 100%;
+}
+
+.news .blogindex-list {
+  max-width: unset;
+  padding: 0;
+  list-style-type: none;
+}
+.news .blogindex-list h2 {
+  /* color: var(--color-secondary); */
+  text-decoration: underline;
+  text-decoration-color: var(--color-secondary-light);
+  text-decoration-thickness: 4px;
+  margin-top: 0;
+}
+.news .blogindex-list h2 a {
+  text-decoration: none;
+  border-bottom: none;
+}
+.news .blogindex-list h2 a:hover {
+  color: var(--color-secondary-dark);
+}
+.news .blogindex-list .date {
+  color: var(--color-secondary);
+  text-transform: lowercase;
+}
+
+.newsingle header {
+  font-size: 0.8em;
+}
+
+.newsingle img {
+  max-width: 80%;
+}
+
+.newsingle .date {
+  color: var(--color-primary);
+  text-transform: lowercase;
+}
+
+.newsingle h1 {
+  font-size: 5em;
+  margin-top: 0;
+  /* margin-top: 0; */
+}
+
+@media screen and (max-width: 700px) {
+  .newsingle h1 {
+    font-size: 3em;
+  }
+}
+
+.newsingle header figure img {
+  max-height: 49vh;
+  float: right;
+  margin-left: 10ch;
+  margin-bottom: 3em;
+}
+
+
+.cta-wrapper {
+  margin-top:  1em !important;
+}
+.cta {
+  margin-top: 2em;
+  font-size: 0.8em;
+  background: white;
+  border: 4px solid var(--color-secondary);
+  padding: 0.2em 2ch 0.3em;
+  border-radius: 20px;
+  color: var(--color-secondary);
+  margin-right: 1em;
+}
+
+.cta:hover {
+  background: var(--color-secondary);
+  color: white;
+}
+
+.more {
+  color: var(--color-primary);
+  border-bottom: 2px solid currentColor;
+}
+.more:hover {
+  color: var(--color-secondary-dark);
+}
+
+@media screen and (min-width: 1700px) {
+  .sponsor li {
+    width: 170px;
+  }
+}
+
+.newsingle .content img {
+  max-height: 50vh;
+  margin: 2em auto;
+}
+
+.nextPrev {
+  margin-top: 8em;
+  padding-top: 2em;
+  margin-bottom: 2em;
+  border-top: 1px solid var(--color-primary);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.nextPrev p {
+  text-align: center;
+  margin: auto;
+  margin-bottom: 3em;
+}
+.nextPrev a {
+  text-decoration: none;
+  border-bottom: 0;
+}
+.nextPrev .meta {
+  text-transform: uppercase;
+  font-size: 0.9em;
+  display: block;
+}
+
+.nextPrev a:hover {
+  color: var(--color-secondary-dark);
+  border-bottom: 3px solid var(--color-secondary-light);
+}
+
+.nextPrev .title {
+  font-size: 1.8em;
+}

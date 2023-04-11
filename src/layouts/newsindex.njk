@@ -1,19 +1,28 @@
 {% extends "base.njk" %}
+{% block bodyclass %}
+    news
+{% endblock bodyclass %}
 {% block content %}
     <article>
         <header>
-            <h1 class="">{{ title }}</h1>
+            <h1>{{ title }}</h1>
             {{ content | safe }}
         </header>
-        {% for item in collections.news | reverse %}
-            <section>
-                {# <div class="date">{{item.date.getUTCMonth() + 1}} / {{item.date.getUTCDate()}} / {{item.date.getUTCFullYear()}}</div> #}
-                <div class="date">{{ item.date | fulldate }}</div>
-                {% if item.data.picture %}{{ createBlorp(item.data.picture, 0, 0)}}{% endif %}
-                <h2 id="{{ item.data.title | slug }}">{{ item.data.title }}</h2>
-                <div class="content">{{ item.templateContent | safe }}</div>
-            </section>
-        {% endfor %}
+        <ul class="blogindex-list">
+            {% for item in collections.news | reverse %}
+                <li>
+                    {% if item.data.picture %}{{ createBlorp(item.data.picture, 0, 0) }}{% endif %}
+                    <section>
+                        <datetime class="date">{{ item.date | fulldate }}</datetime>
+                        <h2 id="{{ item.data.title | slug }}">
+                            <a href="{{ item.url }}">{{ item.data.title }}</a>
+                        </h2>
+                        <div class="content">{{ item.data.intro | markdownify | safe }}</div>
+                        <a class="more" href="{{ item.url }}">Read more</a>
+                    </section>
+                </li>
+            {% endfor %}
+        </ul>
     </article>
 {% endblock %}
 {% block further %}
@@ -59,13 +68,13 @@
 
             })
     </script>
-{% endblock %}
+{% endblock scripts %}
 {% macro createBlorp(image, top, left) %}
     <a class="imgLink" href="#{{ image | slug }}">
         <figure>
             <img style="left:{{ left }}px;
                         top:{{ top }}px"
-                 src="{{ image | replace("/static", "")}}"/>
+                 src="{{ image | replace("/static", "") }}"/>
         </figure>
     </a>
     <div class="figuremodal hide" id="{{ image | slug }}">
@@ -73,6 +82,6 @@
         <img id="{{ image | slug }}"
              style="left:{{ left }}px;
                     top:{{ top }}px"
-             src="{{ image | replace("/static", "")}}"/>
+             src="{{ image | replace("/static", "") }}"/>
     </div>
 {% endmacro %}
