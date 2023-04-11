@@ -10,23 +10,33 @@
         </header>
         <ul class="blogindex-list">
             {% for item in collections.news | reverse %}
-                <li>
-                    {% if item.data.picture %}{{ createBlorp(item.data.picture, 0, 0) }}{% endif %}
-                    <section>
-                        <datetime class="date">{{ item.date | fulldate }}</datetime>
-                        <h2 id="{{ item.data.title | slug }}">
-                            <a href="{{ item.url }}">{{ item.data.title }}</a>
-                        </h2>
-                        <div class="content">{{ item.data.intro | markdownify | safe }}</div>
-                        <a class="more" href="{{ item.url }}">Read more</a>
-                    </section>
-                </li>
+                {% if loop.index <= 3 %}
+                    <li>
+                        {% if item.data.picture %}{{ createBlorp(item.data.picture, 0, 0) }}{% endif %}
+                        <section>
+                            <datetime class="date">{{ item.date | fulldate }}</datetime>
+                            <h2 id="{{ item.data.title | slug }}">{{ item.data.title }}</h2>
+                            <div class="content">{{ item.templateContent | markdownify | safe }}</div>
+                        </section>
+                    </li>
+                {% else %}
+                    <li>
+                        {% if item.data.picture %}{{ createBlorp(item.data.picture, 0, 0) }}{% endif %}
+                        <section>
+                            <datetime class="date">{{ item.date | fulldate }}</datetime>
+                            <h2 id="{{ item.data.title | slug }}">
+                                <a href="{{ item.url }}">{{ item.data.title }}</a>
+                            </h2>
+                            <div class="content">{{ item.data.intro | markdownify | safe }}</div>
+                            <a class="more" href="{{ item.url }}">Read more</a>
+                        </section>
+                    </li>
+                {% endif %}
             {% endfor %}
         </ul>
     </article>
 {% endblock %}
 {% block further %}
-    {% include "modules/further.njk" %}
     {% include "modules/sponsors.njk" %}
 {% endblock %}
 {% block scripts %}
@@ -53,19 +63,6 @@
                                 .toggle('hide');
                         })
                     })
-
-                //    document
-                //      .querySelectorAll('.close')
-                //    .forEach(btn => {
-                //       btn.addEventListener('click', function (event) {
-                //         event.preventDefault;
-                //       btn
-                //         .closest('.figuremodal')
-                //       .classList
-                //     .toggle('hide');
-                //  })
-                // })
-
             })
     </script>
 {% endblock scripts %}

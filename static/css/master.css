@@ -950,9 +950,8 @@ footer p {
   margin-bottom: 3em;
 }
 
-
 .cta-wrapper {
-  margin-top:  1em !important;
+  margin-top: 1em !important;
 }
 .cta {
   margin-top: 2em;
@@ -1021,4 +1020,8 @@ footer p {
 
 .nextPrev .title {
   font-size: 1.8em;
+}
+
+strong {
+  font-weight: 600;
 }
