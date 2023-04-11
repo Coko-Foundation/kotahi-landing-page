@@ -22,9 +22,7 @@
         {% for itemTables in collections.featuresTable  %}{{ itemTables.templateContent | markdownify | safe }}{% endfor %}
     </article>
 {% endblock %}
-{# {% block further %}
-  {% include "modules/further.njk" %}
-{% endblock %} #}
 {% block further %}
     {% include "modules/sponsors.njk" %}
+
 {% endblock %}
