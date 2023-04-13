@@ -4,6 +4,8 @@ tags: news
 date: 2023-04-13T08:46:35.731Z
 author: Adam Hyde
 title: "Amnet Launch Kotahi-based Nvcleus at the London Book Fair! "
+intro: Coko has been working closely with Amnet for the past two years, and we
+  are delighted to see the fruits of our collaboration. A
 picture: /static/images/uploads/cropped-nvcleus_oval-162x54.png
 ---
 Coko has been working closely with Amnet for the past two years, and we are delighted to see the fruits of our collaboration. Amnet is now ready to launch their new journal solution, Nucleus, which is based on our Kotahi platform. This marks a significant milestone for Coko, and we are excited to see the positive impact it will have on the journal publishing industry.
