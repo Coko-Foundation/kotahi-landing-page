@@ -61,10 +61,10 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% featureTitle "System" %}
 {% feature "End to End Solution" %}
 {% feature "Single Source Publishing" %}
-{% feature "Multitenancy (seperate groups)" , "23q1" %}
+{% feature "Multitenancy (seperate groups)" %}
 {% feature "Multitenancy (move data between groups)", "23q4" %}
 {% feature "Configureable workflows" %}
-{% feature "Plugin architecture" , "23q1" %}
+{% feature "Plugin architecture" , "23q3" %}
 
 {% featureTitle "Workflows" %}
 {% feature "Journal workflows" %}
@@ -84,7 +84,7 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Customisable decision forms" %}
 {% feature "Editorial team management" %}
 {% feature "Customisable workflows" %}
-{% feature "Frontend configuration manager", "23q1" %}
+{% feature "Frontend configuration manager" %}
 {% feature "Customisable manuscripts table display" %}
 {% feature "Payment Processor" , "23q3" %}
 
@@ -93,7 +93,7 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Live chat (with author)" %}
 {% feature "Video calls (editorial team)" %}
 {% feature "Email notifications" %}
-{% feature "Event notifications", "23q1" %}
+{% feature "Event notifications" %}
 {% feature "Task notifications" %}
 {% feature "Presence indicators" %}
 {% feature "Create / customise email notification templates (backend)" %}
@@ -134,7 +134,7 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Tokenised author Invitations" %}
 {% feature "Manuscript sorting" %}
 {% feature "Customisable taxonomy" %}
-{% feature "Peer review cycle overview dashboard", "23q1" %}
+{% feature "Peer review cycle overview dashboard" %}
 {% feature "Versioned manuscript and metadata" %}
 {% feature "Archiving submissions" %}
 {% feature "State indicators" %}
@@ -172,7 +172,8 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Easily 'select and publish' form field data" %}
 {% feature "Publish anywhere" %}
 {% feature "Staged publishing" %}
-{% feature "FLAX management UI", "23q3" %}
+{% feature "Integrated CMS (FLAX)" %}
+{% feature "CMS (FLAX) management UI" %}
 
 {% featureTitle "Reports" %}
 {% feature "Realtime reports" %}
