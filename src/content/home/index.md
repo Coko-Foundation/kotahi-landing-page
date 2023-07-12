@@ -10,13 +10,7 @@ features:
       **Kotahi meets the latest publishing standards.**
 
 
-      The platform is continuously evolving to keep pace with the evolving publishing landscape and new\
-
-      features added regularly. Our development teams are experts in publishing systems and\
-
-      technology and will work with you every step of the way to make sure that the platform is\
-
-      customized to meet your needs and migration is smooth.
+      The platform is continuously evolving to keep pace with the evolving publishing landscape and new features added regularly. Our development teams are experts in publishing systems and technology and will work with you every step of the way to make sure that the platform is customized to meet your needs and migration is smooth.
     avatar: /static/images/uploads/kotahi-metadata.svg
     cta:
       - text: Switch to Kotahi now!
