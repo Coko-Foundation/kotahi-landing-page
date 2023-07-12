@@ -8,7 +8,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 
 {% featureTable %}
 {% featureTitle "Stack" %}
-{% feature "Stack" %}
 {% feature "Node" %}
 {% feature "React" %}
 {% feature "Expressjs" %}
@@ -18,23 +17,19 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "CokoServer" %}
 
 {% featureTitle "Tests" %}
-{% feature "Tests" %}
 {% feature "Continuous Integration" %}
 {% feature "Cypress" %}
 
 {% featureTitle "Deployment" %}
-{% feature "Deployment" %}
 {% feature "Docker" %}
 
 {% featureTitle "Microservices" %}
-{% feature "Microservices" %}
 {% feature "XSweet (MS Word conversion)" %}
 {% feature "Pagedjs (PDF rendering)" %}
 {% feature "Anystyle (Citation parser)" %}
 {% feature "FLAX (Publishing frontend)" %}
 
 {% featureTitle "Integrations" %}
-{% feature "Integrations" %}
 {% feature "Import API" %}
 {% feature "Export API" %}
 {% feature "Sciety" %}
@@ -52,11 +47,7 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "FLAX" %}
 {% feature "ROR" , "23q3" %}
 
-{% featureTitle "Features" %}
-{% feature "Features" %}
-
 {% featureTitle "General" %}
-{% feature "General" %}
 {% feature "Modern interface" %}
 {% feature "Role based" %}
 {% feature "Single Login for all roles" %}
@@ -68,7 +59,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "S3 compatible storage" %}
 
 {% featureTitle "System" %}
-{% feature "System" %}
 {% feature "End to End Solution" %}
 {% feature "Single Source Publishing" %}
 {% feature "Multitenancy (seperate groups)" , "23q1" %}
@@ -77,7 +67,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Plugin architecture" , "23q1" %}
 
 {% featureTitle "Workflows" %}
-{% feature "Workflows" %}
 {% feature "Journal workflows" %}
 {% feature "Preprint reviews" %}
 {% feature "PRC workflows" %}
@@ -89,7 +78,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Arbitary workflows (book reviews, funding proposals etc)" %}
 
 {% featureTitle "Admin" %}
-{% feature "Admin" %}
 {% feature "User management" %}
 {% feature "Customisable submission forms" %}
 {% feature "Customisable review forms" %}
@@ -101,7 +89,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Payment Processor" , "23q3" %}
 
 {% featureTitle "Notifications and communications" %}
-{% feature "Notifications and communications" %}
 {% feature "Live chat (editorial team)" %}
 {% feature "Live chat (with author)" %}
 {% feature "Video calls (editorial team)" %}
@@ -114,7 +101,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Threaded discussions" %}
 
 {% featureTitle "Submission" %}
-{% feature "Submission" %}
 {% feature "Author dashboard" %}
 {% feature "User profile pages" %}
 {% feature "Automatic ingestion" %}
@@ -132,7 +118,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Validate DOIs on submission/import" %}
 
 {% featureTitle "Article Editing" %}
-{% feature "Article Editing" %}
 {% feature "Math support" %}
 {% feature "Semantic markup" %}
 {% feature "Citation parsing" %}
@@ -144,7 +129,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Asset manager" %}
 
 {% featureTitle "Editorial" %}
-{% feature "Editorial" %}
 {% feature "Editorial dashboard" %}
 {% feature "Tokenised reviewer invitations" %}
 {% feature "Tokenised author Invitations" %}
@@ -159,13 +143,11 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Advanced expression search" %}
 
 {% featureTitle "Task Management" %}
-{% feature "Task Management" %}
 {% feature "Task manager" %}
 {% feature "Customisable Task Templates" %}
 {% feature "Duration and Date Tracking" %}
 
 {% featureTitle "Review" %}
-{% feature "Review" %}
 {% feature "Reviewer Dashboard" %}
 {% feature "Customisable review process" %}
 {% feature "Double blind" %}
@@ -175,7 +157,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Independent review writing" %}
 
 {% featureTitle "Production" %}
-{% feature "Production" %}
 {% feature "Push button JATS export" %}
 {% feature "Push button PDF export" %}
 {% feature "Push Button HTML Export" %}
@@ -187,7 +168,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "Math" %}
 
 {% featureTitle "Publishing" %}
-{% feature "Publishing" %}
 {% feature "Customisable publishing" %}
 {% feature "Easily 'select and publish' form field data" %}
 {% feature "Publish anywhere" %}
@@ -195,7 +175,6 @@ You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To s
 {% feature "FLAX management UI", "23q3" %}
 
 {% featureTitle "Reports" %}
-{% feature "Reports" %}
 {% feature "Realtime reports" %}
 {% feature "Summary" %}
 {% feature "By role" %}
