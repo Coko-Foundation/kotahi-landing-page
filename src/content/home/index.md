@@ -25,9 +25,7 @@ features:
   - name: Open
     text: >-
       **Kotahi uses open-source technologies and follows best development
-      practices for distributed**\
-
-      **systems.**
+      practices for distributed systems.**
 
 
       We are committed to being open in everything that we do. Our system can work with all content types including pre-prints, journal articles, datasets, and more. All content is fully accessible to data mining and indexing services, and our workflows and content are optimized for publishing to the web and third-party services like Crossref, PubMed, BioRvix, and Sciety.
