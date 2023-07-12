@@ -1,7 +1,7 @@
 ---
 layout: home.njk
 class: homepage
-title: Kotahi, a modern and flexible way to publish
+title: Kotahi, a better way to publish
 permalink: /index.html
 subtitle: null
 features:
@@ -64,7 +64,14 @@ features:
     avatar: /static/images/uploads/kotahi-workflow.svg
 Whitepaper: <p></p>
 ---
+# Introducing Kotahi by Coko
 
-Kotahi aims to provide your teams with scalable and adaptable workflows while delivering beautiful content to your readers. Kotahi continuously adds new features, so be sure to check back regularly for updates.
+### Why build a new publishing platform in-house when there’s a solution ready to meet your needs?
 
-Make the switch to Kotahi today.
+### Can’t find an out-of-the-box solution that works for you?
+
+Kotahi is a state-of-the-art scholarly publishing platform developed by Coko. Our open-source\
+software supports multiple end-to-end workflows making it the perfect solution for publishers\
+large and small. We offer smooth data migrations, swift handling of feature requests, and hands-\
+on support to ensure that the platform is configured to meet your needs.\
+Kotahi will transform your publishing workflows. Here’s how...
