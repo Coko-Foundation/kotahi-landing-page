@@ -64,11 +64,10 @@ features:
     avatar: /static/images/uploads/kotahi-workflow.svg
 Whitepaper: <p></p>
 ---
-# Introducing Kotahi by Coko
+## Introducing Kotahi by Coko
 
-### Why build a new publishing platform in-house when there’s a solution ready to meet your needs?
-
-### Can’t find an out-of-the-box solution that works for you?
+Why build a new publishing platform in-house when there’s a solution ready to meet your needs?\
+Can’t find an out-of-the-box solution that works for you?
 
 Kotahi is a state-of-the-art scholarly publishing platform developed by Coko. Our open-source\
 software supports multiple end-to-end workflows making it the perfect solution for publishers\
