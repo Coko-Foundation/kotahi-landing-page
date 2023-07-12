@@ -15,15 +15,12 @@ features:
     cta:
       - text: Switch to Kotahi now!
         url: https://coko.foundation
-  - name: Flexible integrations
-    text: Take your content to the next level with Kotahi. Our use of standards and
-      commonly used technologies means your content is easily accessible to
-      developers, whether you need a third-party service integration like
-      payment processors or a separate mobile application. Plus, our
-      event-driven architecture, plugins, and open software practices make
-      integration with other services, like video and text chat and AI-powered
-      tools, a breeze. Don't settle for less - choose Kotahi for seamless
-      content integration.
+  - name: Interoperable
+    text: >-
+      **Kotahi can grow with you.**
+
+
+      Our workflows are adaptable, and our platform integrates seamlessly with existing infrastructure at every stage of the process–from submission and review to production and writing and publishing. Our use of standards and commonly used technologies means your content is easily accessible to developers and third-party service integrations like payment processors or a separate mobile application. Event-driven architecture, plugins, and open software practices make integration with other services like video, text chat, and AI-powered tools a breeze.
     avatar: /static/images/uploads/kotahi-api-ready.svg
   - name: Developed and tested to meet the highest software quality standards
     text: Kotahi prioritizes quality software development from start to finish. We
