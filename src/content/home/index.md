@@ -12,9 +12,7 @@ features:
 
       The platform is continuously evolving to keep pace with the evolving publishing landscape and new features added regularly. Our development teams are experts in publishing systems and technology and will work with you every step of the way to make sure that the platform is customized to meet your needs and migration is smooth.
     avatar: /static/images/uploads/kotahi-metadata.svg
-    cta:
-      - text: Switch to Kotahi now!
-        url: https://coko.foundation
+    cta: []
   - name: Interoperable
     text: >-
       **Kotahi can grow with you.**
@@ -43,15 +41,13 @@ features:
 
 
       We know building robust, functional software starts before you write the first line of code and continues until it reaches the user. Our information architects understand publishing workflows and the behaviour of authors and publishers alike. At the same time, they understand the importance of meeting quality standards and paying attention to the details so that every feature and function makes publishing better.
-    avatar: /static/images/uploads/kotahi-jats.svg
-  - name: Who is involved
-    text: At Kotahi, we believe in the power of collaboration. We're proud to bring
-      together multiple organizations and stakeholders who share our vision of
-      building an open-source publishing toolset. Our partners include eLife,
-      Amnet, Aperture, BioPhysics CoLab, Sciety, Novo Coronavirus Research
-      Compendium (NCRC), and many others. Together, we're working to create a
-      publishing system that is flexible, scalable, and accessible to all. Join
-      us in our mission and become part of the Kotahi community today.
+    avatar: /static/images/uploads/kotahi-innovation.svg
+  - name: Built by the Coko Community
+    text: >-
+      **We believe in the power of collaboration.**
+
+
+      We're proud to bring together multiple organizations and stakeholders who share our vision of building an open-source publishing toolset. Our partners include eLife, Amnet, Aperture, BioPhysics CoLab, Sciety, Novo Coronavirus Research Compendium (NCRC), and many others. Together, we're working to create a publishing system that is flexible, scalable, and accessible to all. Join us in our mission and become part of Coko Community today.
     avatar: /static/images/uploads/kotahi-community.svg
   - name: A better way to publish is here
     text: Driven by you, built by the community, flexible and modern.
