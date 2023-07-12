@@ -1,9 +1,6 @@
 ---
 permlaink: false
 ---
-
-## Existing and upcoming features
-
 {% featureTable %}
 {% featureTitle "Stack" %}
 {% feature "Node" %}
