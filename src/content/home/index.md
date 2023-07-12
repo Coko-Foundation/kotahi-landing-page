@@ -5,13 +5,18 @@ title: Kotahi, a better way to publish
 permalink: /index.html
 subtitle: null
 features:
-  - name: Built to the latest publishing standards
-    text: Kotahi - the future of publishing. Built with the latest standards, our
-      single-source publishing model saves you time and maximizes innovation
-      opportunities. All content is fully accessible to data-mining and indexing
-      services, and our workflows and content are optimized for publishing to
-      the web and third-party services like CrossRef and PubMed. Learn more
-      about how Kotahi can revolutionize your publishing game.
+  - name: Compliant
+    text: >-
+      **Kotahi meets the latest publishing standards.**
+
+
+      The platform is continuously evolving to keep pace with the evolving publishing landscape and new\
+
+      features added regularly. Our development teams are experts in publishing systems and\
+
+      technology and will work with you every step of the way to make sure that the platform is\
+
+      customized to meet your needs and migration is smooth.
     avatar: /static/images/uploads/kotahi-metadata.svg
     cta:
       - text: Switch to Kotahi now!
