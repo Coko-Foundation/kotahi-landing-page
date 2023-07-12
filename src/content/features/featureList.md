@@ -4,8 +4,6 @@ permlaink: false
 
 ## Existing and upcoming features
 
-You can find the code [here](https://gitlab.coko.foundation/kotahi/kotahi). To see your feature ideas added to Kotahi [join the Kotahi community](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community)!
-
 {% featureTable %}
 {% featureTitle "Stack" %}
 {% feature "Node" %}
