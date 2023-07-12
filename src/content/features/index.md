@@ -8,7 +8,7 @@ title: Features
 features: []
 menu: Features
 ---
-Kotahi is a modern scholarly publishing platform capable of supporting :<br>
+Kotahi is a modern scholarly publishing platform capable of supporting :<br><br>
 
 \- customisable workflows
 
@@ -32,6 +32,8 @@ Kotahi is a modern scholarly publishing platform capable of supporting :<br>
 
 \- customisable review process
 
-<br>Below is a comprfoehensive list of features.
+...and more!
+
+<br><br>Below is a comprehensive list of features.
 
 <!-- the table features comes from the featuresList.md in the same folder -->
