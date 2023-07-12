@@ -22,29 +22,29 @@ features:
 
       Our workflows are adaptable, and our platform integrates seamlessly with existing infrastructure at every stage of the process–from submission and review to production and writing and publishing. Our use of standards and commonly used technologies means your content is easily accessible to developers and third-party service integrations like payment processors or a separate mobile application. Event-driven architecture, plugins, and open software practices make integration with other services like video, text chat, and AI-powered tools a breeze.
     avatar: /static/images/uploads/kotahi-api-ready.svg
-  - name: Developed and tested to meet the highest software quality standards
-    text: Kotahi prioritizes quality software development from start to finish. We
-      follow industry best practices like test-driven development, automated
-      testing, and continuous integration, ensuring that quality is kept to the
-      highest standards. And with our commitment to being open in everything we
-      do, you can trust that we're always striving to deliver the best. Using
-      open source technologies, we follow the best available development
-      practices for distributed systems. Experience the difference with Kotahi.
+  - name: Open
+    text: >-
+      **Kotahi uses open-source technologies and follows best development
+      practices for distributed**\
+
+      **systems.**
+
+
+      We are committed to being open in everything that we do. Our system can work with all content types including pre-prints, journal articles, datasets, and more. All content is fully accessible to data mining and indexing services, and our workflows and content are optimized for publishing to the web and third-party services like Crossref, PubMed, BioRvix, and Sciety.
     avatar: /static/images/uploads/kotahi-opensource-2.svg
-  - name: Modern online user experience
-    text: Kotahi works with you and your community, everywhere they are. Balancing
-      elegance with accessibility, Our optimised article layouts are designed
-      for readability and accessibility.
+  - name: Intuitive
+    text: >-
+      **Kotahi works with you and your community, everywhere they are.**
+
+
+      Our system is designed to enhance the author and publisher experience. We offer a seamless user experience with an easy-to-use interface and optimized layouts that are designed for readability and accessibility.
     avatar: /static/images/uploads/kotahi-edit-browser.svg
-  - name: Standards compliant systems built for anyone
-    text: Ready to streamline your publishing workflow? Kotahi is the open-source
-      system you've been looking for. Our platform seamlessly integrates with
-      existing publishing infrastructure at every stage of the process - from
-      writing and editing to proofing metadata and articles. Plus, with a
-      configurable and user-friendly system that uses interfaces similar to
-      standard word processors, collaborating with authors and publishers has
-      never been easier. Try Kotahi today and experience the power of seamless
-      publishing.
+  - name: Innovative
+    text: >-
+      **Kotahi solves problems other publishing systems can’t solve.**
+
+
+      We know building robust, functional software starts before you write the first line of code and continues until it reaches the user. Our information architects understand publishing workflows and the behaviour of authors and publishers alike. At the same time, they understand the importance of meeting quality standards and paying attention to the details so that every feature and function makes publishing better.
     avatar: /static/images/uploads/kotahi-jats.svg
   - name: Who is involved
     text: At Kotahi, we believe in the power of collaboration. We're proud to bring
