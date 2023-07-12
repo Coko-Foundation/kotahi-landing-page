@@ -10,19 +10,15 @@ menu: Features
 ---
 Kotahi is a modern scholarly publishing platform capable of supporting :<br><br>
 
-\- customisable workflows
-
-\- multiple end-to-end publishing workflows
+\- customizable workflows for journals and preprints
 
 \- push button generation of HTML, PDF, JATS
 
-\- a large variety of workflows for journals and preprints
-
-\- customisable task management
+\- customizable task management
 
 \- hosting multiple journals or preprint groups within one installation
 
-\- customisable submission forms
+\- customizable submission forms
 
 \- API ingestion
 
