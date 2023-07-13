@@ -1,7 +1,7 @@
 ---
 layout: home.njk
 class: homepage
-title: Kotahi, a better way to publish
+title: A better way to publish
 permalink: /index.html
 subtitle: null
 features:
@@ -50,12 +50,13 @@ features:
       We're proud to bring together multiple organizations and stakeholders who share our vision of building an open-source publishing toolset. Our partners include eLife, Amnet, Aperture, BioPhysics CoLab, Sciety, Novo Coronavirus Research Compendium (NCRC), and many others. Together, we're working to create a publishing system that is flexible, scalable, and accessible to all. Join us in our mission and become part of Coko Community today.
     avatar: /static/images/uploads/kotahi-community.svg
   - name: Kotahi by Coko
-    text: "**A better way to publish**"
+    text: Transform your publishing workflows.  Switch to Kotahi by Coko
     avatar: /static/images/uploads/kotahi-workflow.svg
+    cta:
+      - url: mailto:adam@coko.foundation
+        text: Email Coko!
 Whitepaper: <p></p>
 ---
-## Introducing Kotahi by Coko
-
 **Why build a new publishing platform in-house when there’s a solution ready to meet your needs? Can’t find an out-of-the-box solution that works for you?**
 
 <br>Kotahi is a state-of-the-art scholarly publishing platform developed by Coko. Our open-source software supports multiple end-to-end workflows making it the perfect solution for publishers large and small. We offer smooth data migrations, swift handling of feature requests, and hands-on support to ensure that the platform is configured to meet your needs.\
