@@ -143,30 +143,34 @@ a:hover {
 
 /* Topbar */
 
-.topbar .logo #flower {
-  fill: var(--logoColor, black);
+svg #flower {
+  fill: var(--color-primary, black);
 }
 
-.topbar .logo .pistil {
-  fill: var(--logoColor, black);
+ svg :is(#dots, #pistils)  {
+  fill: var(--color-primary, black);
 }
 
-.topbar .logo .mot {
-  fill: var(--logoColor, black);
+ svg #word {
+  fill: var(--color-primary, black);
 }
 
+ svg #baseline{
+  fill: var(--color-primary, black);
+}
 .topbar .logo {
   /* position: relative; */
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr auto;
   /* justify-content: space-between; */
-  /* align-items: center; */
+  align-items: end;
   color: var(--color-primary);
 }
 
 .topbar .logo p {
+  display: inline;
   font-size: 1.2em;
-  margin-top: -0.5em;
+  margin-top: -1em;
   text-align: right;
   display: block;
   /* margin: auto; */
@@ -183,7 +187,7 @@ a:hover {
 aside.topbar {
   display: grid;
   grid-template-columns: 35% auto;
-  /* grid-gap: 5%; */
+  grid-gap: 5%;
 }
 
 aside.topbar a.logo {
@@ -1058,13 +1062,15 @@ strong {
   font-weight: 600;
 }
 
-@media screen and (max-width: 800px) {
+@media screen and (max-width: 700px) {
   .topbar .logo {
     padding: 2em;
   }
   .topbar .logo p {
     margin-bottom: 2em;
     font-size: 1.3em;
+    /* text-align: center; */
+    /* margin-top: -2em; */
   }
   .topbar {
     flex: direction: column;
