@@ -62,12 +62,7 @@
             {% include "modules/sponsors.njk" %}
         {% endblock %}
         {% block footer %}
-            <footer class="green">
-                {{ site.Footer | markdownify | safe }}
-                <p>
-                    For more information contact <a href="mailto:adam@coko.foundation">adam@coko.foundation</a>
-                </p>
-            </footer>
+        {% include "modules/footer.njk" %}
         {% endblock %}
         <script>
       {% include "js/form.js" %}
