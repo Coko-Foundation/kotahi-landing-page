@@ -371,7 +371,7 @@ footer {
 
 .further .logo,
 .sponsors .logo {
-  width: 200px;
+  width: 100px;
   margin: auto;
   fill: white;
 }
@@ -380,7 +380,7 @@ footer {
 
 .sponsors {
   margin: 0;
-  padding: 2em 0;
+  padding: 1.5em 0;
 }
 
 .sponsors a {
@@ -407,7 +407,7 @@ footer {
 
 .sponsors li {
   margin: auto;
-  max-width: 200px;
+  max-width: 120px;
 }
 
 @media screen and (max-width: 1000px) {

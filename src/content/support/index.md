@@ -31,6 +31,6 @@ With Kotahi, publishers can stay ahead of the curve and deliver the best possibl
 
 Kotahi's team is committed to helping publishers with any questions or issues they may encounter while using the platform. Our team is distributed across multiple time zones, so we can provide support to publishers no matter where they are located. We are available through various channels, including email, text, and video conferencing. Additionally, we are constantly monitoring and improving the system to ensure that it is running smoothly and efficiently.
 
-### Join the dicusssion
+### Join the dicussion
 
 Visit the Kotahi website to find information or contact our team for support. If you would like to join the Kotahi discussion list, click [here](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community).

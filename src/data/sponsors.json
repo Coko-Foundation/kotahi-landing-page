@@ -6,11 +6,6 @@
       "url": "https://coko.foundation"
     },
     {
-      "name": "Amnet Systems",
-      "logo": "/static/images/uploads/amnet.png",
-      "url": "https://amnet-systems.com/"
-    },
-    {
       "name": "eLife",
       "logo": "/static/images/uploads/elife-white.svg",
       "url": "https://elifesciences.org/"
@@ -19,11 +14,6 @@
       "name": "Aperture",
       "logo": "/static/images/uploads/aperture.png",
       "url": "https://www.humanbrainmapping.org/i4a/pages/index.cfm?pageid=4022"
-    },
-    {
-      "name": "Cloud68",
-      "logo": "/static/images/uploads/Cloud68_Logo_L.svg",
-      "url": "https://cloud68.co/instances/kotahi"
     },
     {
       "name": "Sciety",
