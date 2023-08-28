@@ -1,0 +1,140 @@
+/* Page Home */
+
+.home {
+  background-color: var(--color-primary);
+  margin: auto;
+  display: flex;
+  margin: auto;
+}
+
+.home .container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin: auto;
+  min-height: 100vh;
+}
+
+.home h2 {
+  margin-bottom: 0.3em;
+}
+
+.home p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+.home nav a {
+  color: white;
+  text-decoration: none;
+  border-color: white;
+}
+.home nav {
+  margin-top: 0.4em;
+}
+.home nav a:hover {
+  color: var(--color-secondary);
+  border-color: var(--color-secondary);
+}
+
+.home svg#kotahilogo {
+  margin: auto;
+  display: block;
+  position: relative;
+  left: -9%;
+}
+
+.home svg#kotahilogo * {
+  fill: white;
+}
+
+.home .firstLine figure.line {
+  stroke: white;
+  stroke-width: 3;
+  position: fixed;
+  width: 1470px;
+  z-index: -1;
+  top: -510px;
+  left: 60%;
+}
+
+.home .secondLine figure.line {
+  stroke: white;
+  stroke-width: 4;
+  position: fixed;
+  width: 1470px;
+  z-index: -2;
+  top: -508px;
+  left: 60.1%;
+}
+
+.home p,
+.home nav ul li {
+  /* font-size: 1.3em; */
+  line-height: normal;
+}
+
+.home nav a {
+  text-decoration: underline;
+}
+
+.home h2.subtitle,
+.home p,
+.home nav {
+  color: white;
+  max-width: 700px;
+  margin-bottom: 0;
+}
+
+.home ul {
+  padding: 0;
+}
+
+.home nav ul li {
+  --color-link: white;
+  display: inline;
+  padding-right: 20px;
+}
+
+@media screen and (max-width: 700px) {
+  .home .firstLine figure.line,
+  .home .secondLine figure.line {
+    transform: scale(1.3);
+    transform-origin: top;
+    /* top: 0px!important; */
+    top: 172px !important;
+  }
+
+  /* Cover */
+  .home h2.subtitle,
+  .home p,
+  .home nav {
+    margin-left: 0;
+  }
+}
+
+.homepage .topbar {
+  height: 50px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.homepage .topbar .menu {
+  height: auto;
+}
+
+@media screen and (max-width: 850px) {
+  .container {
+    max-width: 80vw;
+  }
+  .home nav.menu ul {
+    display: block;
+    padding: 0;
+    margin: 0;
+  }
+  .home nav.menu li {
+    display: block;
+    margin: 0;
+    margin-bottom: 1em;
+  }
+}

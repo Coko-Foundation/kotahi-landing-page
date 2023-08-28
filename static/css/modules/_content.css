@@ -1,0 +1,387 @@
+h1,
+h2,
+h3 {
+  margin-top: 1.2em;
+  margin-bottom: 0.4em;
+  color: var(--color-primary);
+  font-weight: 900;
+}
+
+p {
+  max-width: 70ch;
+}
+
+strong {
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5em;
+  /* text-decoration: underline; */
+  text-decoration-color: var(--color-secondary-light);
+  text-decoration-thickness: 3px;
+  /* text-underline-offset: -3px; */
+}
+
+h2 {
+  font-size: 1.7em;
+  scroll-margin: 2em;
+}
+
+h3 {
+  color: var(--color-secondary-dark);
+  font-size: 1.3em;
+  text-decoration-color: var(--color-primary-light);
+  text-decoration-thickness: 5px;
+}
+
+a {
+  /* --color-link: var(--color-secondary-light); */
+  /* color: inherit; */
+  text-decoration: none;
+  background-color: transparent;
+  /* border-bottom: 5px solid var(--color-link); */
+}
+
+a:hover {
+  --color-link: var(--color-third);
+}
+
+.intro {
+  margin-bottom: 3em;
+}
+
+.intro li::marker {
+  content: "— "
+  color: var(--color-primary);
+  
+}
+
+.button {
+  background-color: white;
+  border: none;
+  color: var(--color-primary);
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 1.3em;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.button:hover {
+  background-color: black;
+}
+
+.button a {
+  border-bottom: none;
+}
+
+/* Responsive */
+
+.figuremodal img,
+.figuremodal {
+  cursor: zoom-out;
+}
+
+:is(.news, .releases) article ol,
+.news article ul {
+  max-width: 60ch;
+}
+
+table {
+  width: 100%;
+  max-width: 1000px;
+
+  margin: 3em auto;
+  position: relative;
+  /* border-collapse: collapse; */
+}
+
+table thead tr {
+  position: sticky;
+  background: var(--color-primary);
+  color: white;
+  top: 0;
+  font-size: 1.2em;
+}
+
+table thead th {
+  /* border-left: 1px solid white;  */
+  /* border-right: 2px solid white;  */
+}
+
+table :is(td, th) {
+  padding: 0.4em 1ch 0.2em;
+}
+
+tbody :not(.lvl2) th {
+  background: var(--color-primary);
+  border-bottom: 2px solid var(--color-primary);
+  text-align: left;
+  font-size: 1.3em;
+  background: white;
+  padding-top: 3em;
+  color: var(--color-primary);
+}
+
+table tbody tr.lvl2 th {
+  text-align: left;
+  /* text-transform: uppercase; */
+  /* border-bottom: 2px solid var(--color-primary); */
+  /* font-size: 1em; */
+  padding-top: 2em;
+  background: white;
+  border-bottom: 4px solid #efefef;
+  color: var(--color-primary);
+}
+table tbody tr:nth-of-type(even) {
+  background: white;
+}
+table tbody tr:nth-of-type(odd) {
+  background: #efefef;
+}
+
+tr :is(td, th) {
+  text-align: center;
+}
+tr :is(td, th):first-of-type {
+  text-align: left;
+}
+
+tbody tr:hover {
+  background: var(--color-primary-light) !important;
+}
+
+/* 
+Max width before this PARTICULAR table gets nasty
+This query will take effect for any screen smaller than 760px
+and also iPads specifically.
+*/
+@media only screen and (max-width: 760px),
+  (min-width: 768px) and (max-width: 1024px) {
+  table {
+    font-size: 0.85em;
+  }
+  table th {
+    font-size: 0.8em;
+  }
+  td {
+    padding: 0;
+  }
+}
+
+.releases article section :is(p, li, blockquote) {
+  max-width: 80ch;
+}
+
+pre {
+  background: #efefef;
+  padding: 1em 2ch;
+  overflow-x: auto;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.8em;
+  margin-bottom: 4em;
+}
+.releases .gitlab-release-entry {
+  margin: 3em auto;
+}
+
+.releases .gitlab-release-entry img {
+  border: 1px solid var(--color-grey);
+  display: block;
+  width: 100%;
+  margin-top: 1em;
+  margin-bottom: 4em;
+  max-width: unset;
+}
+
+.gitlab-release-downloadLinks {
+  margin-bottom: 3em;
+}
+
+.gitlab-release-downloadLinks3 {
+  /* display: none; */
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 0.9em;
+}
+
+.gitlab-release-downloadLinks {
+  width: auto;
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+.gitlab-release-downloadLinks li {
+  display: inline-block;
+  margin-right: 4ch;
+  background: var(--color-primary-light);
+  padding: 0.4em 2ch;
+  text-align: center;
+}
+
+.gitlab-release-downloadLinks li a {
+  border: none;
+}
+.gitlab-release-downloadLinks li:hover {
+  background: var(--color-primary);
+  color: white;
+}
+.gitlab-release-project {
+  display: none;
+}
+
+.homepage .flexlist {
+  max-width: 1500px;
+  margin-bottom: 4em;
+}
+.homepage .flexlist figure {
+  margin: auto;
+}
+
+.gitlab-release-entry {
+  max-width: 80ch;
+}
+
+footer p {
+  max-width: unset;
+}
+.news h1 {
+  border-bottom: 4px dashed var(--color-primary-light);
+}
+.news article :is(img, figure) {
+  max-width: 100%;
+}
+.news .content {
+  margin-bottom: 2em;
+}
+.news .blogindex-list {
+  max-width: unset;
+  padding: 0;
+  list-style-type: none;
+}
+.news .blogindex-list h2 {
+  /* color: var(--color-secondary); */
+  /* text-decoration: underline; */
+  text-decoration-color: var(--color-secondary-light);
+  text-decoration-thickness: 4px;
+  margin-top: 0.5em;
+  margin-bottom: 0px;
+}
+.news .blogindex-list h2 a {
+  text-decoration: none;
+  border-bottom: none;
+}
+.news .blogindex-list h2 a:hover {
+  color: var(--color-secondary-dark);
+}
+.news .blogindex-list .date {
+  color: var(--color-secondary);
+  text-transform: lowercase;
+}
+
+.newsingle header {
+  font-size: 0.8em;
+}
+
+.newsingle img {
+  max-width: 80%;
+}
+
+.newsingle .date {
+  color: var(--color-primary);
+  text-transform: lowercase;
+}
+
+.newsingle h1 {
+  font-size: 5em;
+  margin-top: 0;
+  /* margin-top: 0; */
+}
+
+@media screen and (max-width: 700px) {
+  .newsingle h1 {
+    font-size: 3em;
+  }
+}
+
+.newsingle header figure img {
+  max-height: 49vh;
+  float: right;
+  margin-left: 10ch;
+  margin-bottom: 3em;
+}
+
+.cta-wrapper {
+  margin-top: 1em !important;
+}
+.cta {
+  margin-top: 2em;
+  font-size: 0.8em;
+  background: white;
+  border: 4px solid var(--color-secondary);
+  padding: 0.2em 2ch 0.3em;
+  border-radius: 20px;
+  color: var(--color-secondary);
+  margin-right: 1em;
+}
+
+.cta:hover {
+  background: var(--color-third);
+  color: white;
+  border: 4px solid var(--color-third);
+}
+
+.more {
+  color: var(--color-primary);
+  border-bottom: 2px solid currentColor;
+}
+.more:hover {
+  color: var(--color-secondary-dark);
+}
+
+.newsingle .content img {
+  max-height: 50vh;
+  margin: 2em auto;
+}
+
+.nextPrev {
+  margin-top: 8em;
+  padding-top: 2em;
+  margin-bottom: 2em;
+  border-top: 1px solid var(--color-primary);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.nextPrev p {
+  text-align: center;
+  margin: auto;
+  margin-bottom: 3em;
+}
+.nextPrev a {
+  text-decoration: none;
+  border-bottom: 0;
+}
+.nextPrev .meta {
+  text-transform: uppercase;
+  font-size: 0.9em;
+  display: block;
+}
+
+.nextPrev a:hover {
+  color: var(--color-secondary-dark);
+  border-bottom: 3px solid var(--color-secondary-light);
+}
+
+.nextPrev .title {
+  font-size: 1.8em;
+}
+

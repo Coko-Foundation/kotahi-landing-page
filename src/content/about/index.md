@@ -6,7 +6,6 @@ permalink: /about/
 menu: About
 order: 001
 # permalink: /index.html
-<!-- subtitle: null -->
 features:
   - name: Compliant
     text: >-

@@ -1,0 +1,18 @@
+.lines {
+  position: absolute;
+  inset: 0;
+}
+.firstLine figure.line,
+.secondLine figure.line {
+  transform: scale(1);
+  transform-origin: right;
+}
+
+.firstLine figure.line {
+  stroke: #e5f2e6;
+  stroke-width: 2;
+  overflow: hidden;
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}

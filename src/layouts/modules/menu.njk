@@ -1,11 +1,27 @@
-<nav>
-    <ul>
-        {% for page in collections.sortedByOrder  %}
-            {% if page.data.menu %}
-                <li>
-                    <a href="{{ page.url }}">{{ page.data.menu }}</a>
-                </li>
-            {% endif %}
-        {% endfor %}
-    </ul>
-</nav>
+<aside class="topbar" style="--logoColor: {{ colorlogo }}">
+    {% if class != "home" %}
+        <a class="logo back-home" href="{{"/" | url }}">{% include "modules/logo.njk" %}</a>
+        <button class="menu-call">MENU</button>
+    {% endif %}
+    <nav class="menu hide" role="main">
+        <ul>
+            {% for item in collections.sortedByOrder %}
+                {% if item.data.menu.length %}
+                    <li class="{% if item.url == page.url %}active{% endif %}">
+                        <a href="{{ item.url }}">{{ item.data.menu }}</a>
+                    </li>
+                {% endif %}
+            {% endfor %}
+        </ul>
+    </nav>
+</aside>
+<script>
+        document
+            .querySelector(".menu-call")
+            .addEventListener("click", function () {
+                document
+                    .querySelector('.topbar nav')
+                    .classList
+                    .toggle('hide');
+            })
+</script>

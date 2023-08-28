@@ -1,0 +1,95 @@
+/*footer*/
+.further {
+  /* cette class est là pour pouvoir facilement répliquer le style aux autres blocs sur fond vert */
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  --colorlogo: var(--color-secondary);
+  --color-body: var(--color-secondary);
+  --color-link: var(--color-secondary);
+  text-align: center;
+  padding: 5% 25%;
+  position: relative;
+  /* margin-bottom: 10em; */
+}
+
+.sponsors,
+footer {
+  /* cette class est là pour pouvoir facilement répliquer le style aux autres blocs sur fond vert */
+  background-color: var(--color-secondary-dark);
+  color: var(--color-primary);
+  --colorlogo: white;
+  --color-body: white;
+  --color-link: white;
+  text-align: center;
+}
+
+footer {
+  color: white;
+  padding: 1em 5%;
+}
+
+.further .logo {
+  padding-bottom: 1em;
+}
+
+.further .logo,
+.sponsors .logo {
+  width: 100px;
+  margin: auto;
+  fill: white;
+}
+
+/* Sponsors */
+
+.sponsors {
+  margin: 0;
+  padding: 1.5em 0;
+}
+
+.sponsors a {
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+.sponsors a:hover {
+  /* box-shadow: 0 0 0 2px white;  */
+  border-bottom: 2px solid white;
+}
+
+.sponsors ul {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0;
+  gap: 0 3ch;
+  max-width: 80%;
+  margin: auto;
+}
+
+.sponsors li {
+  margin: auto;
+  max-width: 120px;
+}
+
+
+@media screen and (max-width: 1000px) {
+  .sponsors {
+    gap: 1ch;
+    max-width: 100%;
+  }
+  .sponsors li {
+    min-width: unset;
+    width: 100px;
+  }
+}
+
+.sponsors li {
+  /* width: 200px; */
+}
+.sponsors img {
+  width: 100%;
+  margin: auto;
+  padding-bottom: 20px;
+}

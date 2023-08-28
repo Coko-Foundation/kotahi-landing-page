@@ -4,7 +4,17 @@
         {% include "modules/logo.njk" %}
         <h2 class="subtitle">{{ subtitle }}</h2>
         {{ content | safe }}
-        {% include "modules/menu.njk" %}
+        <nav class="menu hide" role="main">
+            <ul>
+                {% for item in collections.sortedByOrder %}
+                    {% if item.data.menu.length %}
+                        <li class="{% if item.url == page.url %}active{% endif %}">
+                            <a href="{{ item.url }}">{{ item.data.menu }}</a>
+                        </li>
+                    {% endif %}
+                {% endfor %}
+            </ul>
+        </nav>
     </div>
 {% endblock content %}
 {% block topbar %}

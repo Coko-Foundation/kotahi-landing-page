@@ -1,0 +1,89 @@
+body {
+  font-family: var(--font-body);
+  line-height: 1.4;
+  margin: 0 auto;
+  position: relative;
+  overflow-x: hidden;
+}
+
+article {
+  max-width: 2000px;
+  margin: auto;
+}
+
+aside {
+  margin: 0 5ch;
+}
+
+article {
+  padding: 5%;
+  /* overflow: hidden; */
+  position: relative;
+}
+
+/* Flexlist layout */
+.flexlist {
+  display: flex;
+  justify-content: space-around;
+  margin: auto;
+  margin-bottom: 4em;
+}
+
+.features .flexlist,
+.intro {
+  /* max-width: calc(95ch + 500px); */
+}
+
+.community .flexlist {
+}
+
+.flexlist:nth-child(odd) {
+  flex-direction: row-reverse;
+}
+
+.flexlist div {
+  align-self: center;
+  align-items: baseline;
+  /* font-size: 1.2em; */
+  max-width: 65ch;
+}
+
+.flexlist div h3 {
+  margin-right: 1ch;
+  margin-bottom: 0.4em;
+}
+
+.flexlist div p {
+  margin-top: 0;
+}
+
+.features .flexlist figure {
+  max-width: 500px;
+  min-width: 350px;
+}
+
+.features .flexlist figure img {
+  width: 100%;
+}
+
+.svg-blurb {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.community .flexlist figure {
+  clip-path: url(#blurb);
+  background-color: black;
+  margin: 0px 33px 0;
+  height: 350px;
+}
+
+.community .flexlist img {
+  width: 380px;
+  position: relative;
+}
+
+
+
+

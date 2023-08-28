@@ -1,0 +1,21 @@
+:root {
+  --color-primary: rgb(47, 172, 102, 1);
+  --color-primary-light: rgb(213, 238, 224);
+  --color-secondary-dark: #704f79;
+  --color-secondary: #831da0;
+  /* color-secondary-light is not accessbile*/
+  --color-secondary-light: #b283d9;
+  --color-third: rgb(255, 115, 0);
+  --color-third-light: #ffc87c;
+  --color-third-dark: darkorange;
+  --color-body: black;
+  --color-grey: #efefef;
+  --color-link: var(--color-primary);
+  --logoColor: var(--color-primary);
+  --font-body: "Faune";
+  --font-head: "Faune";
+  --font-link: "Faune";
+  --blurb-width: 256px;
+  --color-background: white;
+}
+

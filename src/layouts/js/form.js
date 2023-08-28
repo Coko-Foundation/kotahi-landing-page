@@ -1,11 +1,14 @@
-var form = document.getElementById("requestDemo");
-form.addEventListener("submit", sendMail, true);
+// var form = document.getElementById("requestDemo");
+// form.addEventListener("submit", sendMail, true);
 
 function sendMail(event) {
   event.preventDefault();
 
   const mail = document.querySelector("#mail").value;
   const name = document.querySelector("#name").value;
+
+
+
 
   if (document.querySelector("#gotcha").value == "") {
     var data = {

@@ -1,0 +1,115 @@
+/* Topbar */
+svg #flower {
+  fill: var(--color-primary, black);
+}
+
+svg :is(#dots, #pistils) {
+  fill: var(--color-primary, black);
+}
+
+svg #word {
+  fill: var(--color-primary, black);
+}
+
+svg #baseline {
+  fill: var(--color-primary, black);
+}
+
+
+/* menu */
+.topbar {
+  grid-column: left/end;
+  display: flex;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background: white;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+  z-index: 9999999;
+  align-items: flex-end;
+}
+
+.topbar .back-home {
+  width: 30ch;
+  background: 0 0;
+  padding: 0;
+  position: relative;
+  top: 0;
+  margin-left: 0;
+  min-width: 10ch;
+  box-shadow: none;
+  border: none;
+}
+
+.topbar #paged-logo {
+  background: 0 0;
+}
+
+.menu {
+  grid-column: left/end;
+  margin: 0;
+  font-family: var(--font-sans);
+}
+
+.menu.hide {
+  display: flex;
+}
+
+.menu ul {
+  width: 100%;
+  list-style-type: none;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  flex-wrap: wrap;
+  gap: 3ch;
+}
+
+.menu ul li {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.menu ul li.active a {
+  text-decoration: underline;
+  text-decoration-thickness: 5px;
+  text-decoration-color: var(--color-secondary);
+}
+
+.menu ul li.active a:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+}
+.menu ul li::before {
+  content: none;
+  margin: 0;
+}
+
+.menu ul .gitlab-link svg {
+  display: none;
+}
+
+.homepage #paged-logo {
+  display: none;
+}
+
+.menu-call {
+  font-family: var(--font-sans);
+  background: var(--color-secondary);
+  z-index: 4000;
+  padding: 1em;
+  background: 0 0;
+  border: none;
+  position: absolute;
+  right: 0;
+  top: 14px;
+  display: none;
+}
+
+.menu-call:hover {
+  background: var(--color-secondary);
+}
+
+
+
