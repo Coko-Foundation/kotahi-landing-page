@@ -17,7 +17,7 @@ Kotahi is the next generation of scholarly publishing platform supporting :<br><
 - Real-time communication tools 
 - AI-powered preprint recommendations 
 - Microservices architecture for scalability 
-- 100% open source software
+- 100% open source software<br>
 ...and more!
 
 Below is a comprehensive list of features.
