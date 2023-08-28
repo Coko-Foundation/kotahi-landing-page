@@ -2,8 +2,8 @@
 layout: home.njk
 class: home
 title: Kotahi
-subtitle: The Modern Open Access Publishing Platform
+subtitle: The Next Generation of Scholarly Publishing Platform
 permalink: /index.html
 ---
 
-A platform for Journals, Micropubs, Preprints, PRC, Weblabs and more. 100% open source. Community driven. Innovative.
+One Flexible, Customisable Platform for Journals, Preprint Servers, Review Communities, Micropublications. 
