@@ -1,28 +1,13 @@
 {% extends "base.njk" %}
 {% block content %}
-    <article class="features">
-        <header class="intro">
-            <h1>{{ title }}</h1>
-            {{ content | safe }}
-        </header>
-        {% for feature in features %}
-            <section class="flexlist">
-                <div>
-                    <h3>{{ feature.name }}</h3>
-                    {{ feature.text | markdownify | safe }}
-                    <p class="cta-wrapper">
-                        {% for cta in feature.cta %}<a class="cta" href="{{ cta.url }}">{{ cta.text }}</a>{% endfor %}
-                    </p>
-                </div>
-                <figure>
-                    <img src="{{ feature.avatar | replace("/static", "") }}"
-                         alt="abstract illustration for {{ feature.name }}"/>
-                </figure>
-            </section>
-        {% endfor %}
-    </article>
-{% endblock %}
-
-{% block further %}
-    {% include "modules/sponsors.njk" %}
-{% endblock %}
+    <div class="container">
+        {% include "modules/logo.njk" %}
+        <h2 class="subtitle">{{ subtitle }}</h2>
+        {{ content | safe }}
+        {% include "modules/menu.njk" %}
+    </div>
+{% endblock content %}
+{% block topbar %}
+{% endblock topbar %}
+{% block footer %}{% endblock %}
+{% block further %}{% endblock %}

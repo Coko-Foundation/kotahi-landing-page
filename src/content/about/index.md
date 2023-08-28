@@ -1,9 +1,10 @@
 ---
-layout: home.njk
-class: homepage
+layout: about.njk
+class: about
 title: A better way to publish
-permalink: /index.html
-subtitle: null
+permalink: /about/
+# permalink: /index.html
+<!-- subtitle: null -->
 features:
   - name: Compliant
     text: >-

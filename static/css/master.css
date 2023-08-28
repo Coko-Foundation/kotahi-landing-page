@@ -180,8 +180,102 @@ svg #flower {
   /* width: max-content; */
 }
 
+
 /* Page Home */
-/* removed home page*/
+
+body.home {
+  background-color: var(--color-primary);
+  margin: auto;
+  display: flex;
+  margin: auto;
+}
+
+.home .container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin: auto;
+  min-height: 100vh;
+}
+
+.home h2 {
+  margin-bottom: .3em;
+}
+
+.home p {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+.home nav a {
+  color: white;
+  text-decoration: none;
+  border-color: white;
+}
+.home nav {
+  margin-top:.4em;
+}
+.home nav a:hover {
+  color:var(--color-secondary);
+  border-color: var(--color-secondary);
+}
+
+.home svg#kotahilogo  {
+  margin: auto;
+  display: block;
+  position: relative;
+  left:  -9%;
+}
+
+.home svg#kotahilogo * {
+  fill: white;
+
+}
+
+.home .firstLine figure.line {
+  stroke: white;
+  stroke-width: 3;
+  position: fixed;
+  width: 1470px;
+  z-index: -1;
+  top: -510px;
+  left: 60%;
+}
+
+.home .secondLine figure.line {
+  stroke: white;
+  stroke-width: 4;
+  position: fixed;
+  width: 1470px;
+  z-index: -2;
+  top: -508px;
+  left: 60.1%;
+}
+
+
+.home p,
+.home nav ul li {
+  font-size: 1.3em;
+  line-height: normal;
+}
+
+.home h2.subtitle,
+.home p,
+.home nav {
+  color: white;
+  max-width: 700px;
+  margin-bottom: 0;
+}
+
+.home ul {
+  padding: 0;
+}
+
+.home nav ul li {
+  --color-link: white;
+  display: inline;
+  padding-right: 20px;
+}
 
 /* Top bar  */
 aside.topbar {
@@ -1082,3 +1176,7 @@ strong {
   }
 
 }
+
+
+
+
