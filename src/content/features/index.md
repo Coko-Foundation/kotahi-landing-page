@@ -8,17 +8,16 @@ title: Features
 features: []
 menu: Features
 ---
-Kotahi is a modern scholarly publishing platform capable of supporting :<br><br>
+Kotahi is the next generation of scholarly publishing platform supporting :<br><br>
 
-- customizable workflows for journals and preprints
-- push button generation of HTML, PDF, JATS
-- customizable task management
-- hosting multiple journals or preprint groups within one installation
-- customizable submission forms
-- API ingestion
-- multiple publishing endpoints
-- powerful internal CMS
-- customisable review process
+- Multitenancy support for journals, preprint servers, review communities, and micropublications
+- Automated JATS and PDF production 
+- Intuitive drag and drop submission form builder 
+- Flexible peer review customisation 
+- Real-time communication tools 
+- AI-powered preprint recommendations 
+- Microservices architecture for scalability 
+- 100% open source software
 ...and more!
 
 Below is a comprehensive list of features.
