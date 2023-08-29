@@ -103,25 +103,7 @@ person:
 
       Dan has worked in scholarly publishing and open science for 18+ years and is currently Director of Communications & Community Relations at PLOS. He is dedicated to simple and effective communication (see bio <https://www.djjmorgan.com/blog/workbio>).
     top: 0
-    left: 0
-  - name: Ivo Verbeek (Netherlands)
-    text: >-
-      ### Kotahi Solution Provider
-
-
-      Ivo is a Solution Provider in Publishing, focusing on Open Access publishing activities and the transition to Open Access. Solutions include System Integration, Services as well as free, open source Tools. Ivo is Director for [Appetence](https://www.appetence.nl/) and co-founder at [Peerwith](https://www.peerwith.com/).
-    top: 0
-    left: 0
-    avatar: /static/images/uploads/ivo_profile_picture.jpeg
-  - name: Yuri Vorontsov (Netherlands)
-    text: >-
-      ### Kotahi Technical Advisor
-
-
-      Yuri is responsible for integration of a Kotahi backbone system, with [Peerwith.Systems](https://peerwith.systems/) tools and [Peerwith.com](https://www.peerwith.com/) services, resulting in a full-featured publishing platform for Diamond OA journals.
-    avatar: /static/images/uploads/yuri_profile_picture.jpeg
-    top: 0
-    left: 0
+    left: 0  
   - name: Agathe Baëz (France)
     avatar: /static/images/uploads/agathe.jpg
     text: >-
