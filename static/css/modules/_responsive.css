@@ -1,8 +1,6 @@
 @media screen and (max-width: 900px) {
-
-
   .logo {
-    width: 200px !important; 
+    width: 200px !important;
   }
 
   .releases .imgLink {
@@ -73,7 +71,6 @@
     padding-top: 1em;
   }
 
-
   article {
     grid-template-columns: [left] 10% [main] 80% 10% [end];
   }
@@ -95,10 +92,6 @@
 @media screen and (max-width: 767px) {
   :root {
     /* --font-size: 1.1em; */
-  }
-
-  .home {
-    margin: 20vw;
   }
 
   .home .topbar {
@@ -172,7 +165,6 @@
   .topbar .menu ul li:last-of-type {
     border-bottom: none;
   }
-
 }
 
 @media screen and (min-width: 1700px) {
@@ -182,7 +174,6 @@
 }
 
 @media screen and (max-width: 800px) {
-
   .topbar {
     display: flex;
   }
