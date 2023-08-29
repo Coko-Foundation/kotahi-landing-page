@@ -41,15 +41,6 @@ person:
     avatar: /static/images/uploads/201104_la_portrait.jpg
     top: 0
     left: 0
-  - name: Hannah Drury (UK)
-    avatar: /static/images/uploads/hd.jpeg
-    text: >-
-      ### Kotahi Technical Advisor 
-
-
-      Hannah is a Product Manager with eLife Sciences. She is currently building Sciety, a tool for navigating the preprint landscape.
-    top: 0
-    left: 0
   - name: Venu Prasad Menon (India)
     text: >-
       ### Kotahi Publishing Services Advisor
@@ -58,15 +49,6 @@ person:
       Head of Publishing Services & Solutions of Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
     avatar: /static/images/uploads/index2.jpeg
     top: -20
-    left: 0
-  - name: Gayathri Doraiswami (India)
-    avatar: /static/images/uploads/img_20210131_153313_5.jpg
-    text: >-
-      ### Kotahi Technical Advisor 
-
-
-      Gayathri is the Senior Vice President - Technology & Digital Transformation for publishing services provider Amnet Systems with 23 years of strategic leadership and over a decade experience building and delivering disruptive solutions for global publishing clients across US, Europe, and the UK.
-    top: 0
     left: 0
   - name: Omo Oaiya (Nigeria)
     text: >-
@@ -86,15 +68,6 @@ person:
       Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
     top: 0
     left: -1
-  - text: >-
-      ### Kotahi User
-
-
-      Associate Professor, Department of Neurology and Neurosurgery, McGill University. Dr. Poline is a leading researcher in the fields of fMRI, imaging genetics research, and the neuroinformatics technologies that make a big-data approach to neuroscience possible.
-    name: Dr Jean-Baptiste (JB) Poline
-    top: 0
-    left: 0
-    avatar: /static/images/uploads/jb_poline.png
   - name: Silva Arapi (Albania)
     text: >-
       ### Kotahi Hosting and Deployment Advisor
@@ -129,15 +102,6 @@ person:
 
 
       Dan has worked in scholarly publishing and open science for 18+ years and is currently Director of Communications & Community Relations at PLOS. He is dedicated to simple and effective communication (see bio <https://www.djjmorgan.com/blog/workbio>).
-    top: 0
-    left: 0
-  - name: Andrew Smeall (UK/USA)
-    text: >-
-      ### Kotahi Technical Advisor 
-
-
-      Andrew Smeall is the Chief Strategy Officer at Hindawi Limited, an open access journal publisher. He has led a variety of growth and technology projects for Hindawi, including the development of Phenom, a free and open source journal publishing platform.
-    avatar: /static/images/uploads/andrew.jpeg
     top: 0
     left: 0
   - name: Ivo Verbeek (Netherlands)
