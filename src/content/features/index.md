@@ -8,7 +8,8 @@ title: Features
 features: []
 menu: Features
 ---
-Kotahi is the next generation of scholarly publishing platform supporting :<br><br>
+
+## Kotahi is the next generation of scholarly publishing platform supporting :
 
 - Multitenancy support for journals, preprint servers, review communities, and micropublications
 - Automated JATS and PDF production 
@@ -17,8 +18,8 @@ Kotahi is the next generation of scholarly publishing platform supporting :<br><
 - Real-time communication tools 
 - AI-powered preprint recommendations 
 - Microservices architecture for scalability 
-- 100% open source software<br>
-...and more!
+- 100% open source software
+- …and more!
 
 Below is a comprehensive list of features.
 

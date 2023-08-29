@@ -1,0 +1,67 @@
+.releases article section :is(p, li, blockquote) {
+  /* max-width: 80ch; */
+}
+
+pre {
+  background: #efefef;
+  padding: 1em 2ch;
+  overflow-x: auto;
+  border: 2px solid #eee;
+  border-radius: 8px;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.8em;
+  margin-bottom: 4em;
+}
+.releases .gitlab-release-entry {
+  margin: 3em auto;
+}
+
+.releases .gitlab-release-entry img {
+  border: 1px solid var(--color-grey);
+  display: block;
+  width: 100%;
+  margin-top: 1em;
+  margin-bottom: 4em;
+  max-width: unset;
+}
+
+.gitlab-release-downloadLinks {
+  margin-bottom: 3em;
+}
+
+.gitlab-release-downloadLinks3 {
+  /* display: none; */
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 0.9em;
+}
+
+.gitlab-release-downloadLinks {
+  width: auto;
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+.gitlab-release-downloadLinks li {
+  display: inline-block;
+  margin-right: 4ch;
+  background: var(--color-primary-light);
+  padding: 0.4em 2ch;
+  text-align: center;
+}
+
+.gitlab-release-downloadLinks li a {
+  border: none;
+}
+.gitlab-release-downloadLinks li:hover {
+  background: var(--color-primary);
+  color: white;
+}
+.gitlab-release-project {
+  display: none;
+}
+
+.gitlab-release-entry {
+  max-width: 80ch;
+}

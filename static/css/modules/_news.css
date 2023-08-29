@@ -1,0 +1,66 @@
+
+.news h1 {
+  border-bottom: 4px dashed var(--color-primary-light);
+}
+.news article :is(img, figure) {
+  max-width: 100%;
+}
+.news .content {
+  margin-bottom: 2em;
+}
+.news .blogindex-list {
+  max-width: unset;
+  padding: 0;
+  list-style-type: none;
+}
+.news .blogindex-list h2 {
+  /* color: var(--color-secondary); */
+  /* text-decoration: underline; */
+  text-decoration-color: var(--color-secondary-light);
+  text-decoration-thickness: 4px;
+  margin-top: 0.5em;
+  margin-bottom: 0px;
+}
+.news .blogindex-list h2 a {
+  text-decoration: none;
+  border-bottom: none;
+}
+.news .blogindex-list h2 a:hover {
+  color: var(--color-secondary-dark);
+}
+.news .blogindex-list .date {
+  color: var(--color-secondary);
+  text-transform: lowercase;
+}
+
+.newsingle header {
+  font-size: 0.8em;
+}
+
+.newsingle img {
+  max-width: 80%;
+}
+
+.newsingle .date {
+  color: var(--color-primary);
+  text-transform: lowercase;
+}
+
+.newsingle h1 {
+  font-size: 5em;
+  margin-top: 0;
+  /* margin-top: 0; */
+}
+
+@media screen and (max-width: 700px) {
+  .newsingle h1 {
+    font-size: 3em;
+  }
+}
+
+.newsingle header figure img {
+  max-height: 49vh;
+  float: right;
+  margin-left: 10ch;
+  margin-bottom: 3em;
+}

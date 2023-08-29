@@ -12,9 +12,9 @@
   --color-grey: #efefef;
   --color-link: var(--color-primary);
   --logoColor: var(--color-primary);
-  --font-body: "Faune";
-  --font-head: "Faune";
-  --font-link: "Faune";
+  --font-body: "Inria Sans";
+  --font-head: "Inria Serif";
+  --font-link: "Inria Serif";
   --blurb-width: 256px;
   --color-background: white;
 }

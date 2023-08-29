@@ -4,26 +4,28 @@ body {
   margin: 0 auto;
   position: relative;
   overflow-x: hidden;
+  /* font-size: 1.1em; */
 }
 
 article {
-  max-width: 2000px;
+  max-width: 1000px;
   margin: auto;
 }
 
 aside {
-  margin: 0 5ch;
+  padding: 2em 5ch;
 }
 
 article {
-  padding: 5%;
-  /* overflow: hidden; */
+  padding: 5ch;
+  margin: auto;
   position: relative;
 }
 
 /* Flexlist layout */
 .flexlist {
   display: flex;
+  gap: 3em;
   justify-content: space-around;
   margin: auto;
   margin-bottom: 4em;
@@ -87,3 +89,9 @@ article {
 
 
 
+
+
+
+/* the setup  */
+
+/* main > article > section */

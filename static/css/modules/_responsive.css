@@ -1,45 +1,19 @@
 @media screen and (max-width: 900px) {
-  aside.topbar {
-    grid-template-columns: auto;
-    grid-gap: 0%;
-    margin: 0;
+
+
+  .logo {
+    width: 200px !important; 
   }
+
   .releases .imgLink {
     display: none;
   }
-  aside.topbar nav {
-    text-align: center;
-    margin-right: 0px;
-  }
 
-  /* Flexlist */
-
-  .flexlist,
-  .flexlist:nth-child(odd) {
-    flex-direction: column-reverse;
-    margin-bottom: 5em;
-  }
-
-  .flexlist figure {
-    width: 50%;
+  .features .flexlist figure img {
     margin: auto;
+    width: 50vw;
   }
 
-  .flexlist div {
-    align-items: center;
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .community .flexlist figure {
-    margin: auto;
-    height: 275px;
-  }
-
-  .community .flexlist img {
-    width: 380px;
-    position: relative;
-  }
   .home .firstLine figure.line,
   .home .secondLine figure.line {
     transform: scale(1.3);
@@ -96,8 +70,9 @@
     align-items: center;
     justify-content: center;
     height: auto;
-    padding-top: 0;
+    padding-top: 1em;
   }
+
 
   article {
     grid-template-columns: [left] 10% [main] 80% 10% [end];
@@ -147,13 +122,12 @@
 
   body {
     padding: 0;
-    margin: 1em;
     width: auto;
     grid-template-columns: 5% [left] 5% [main] 80% [right] 5% [end] 5%;
   }
 
   .topbar {
-    flex-direction: column;
+    /* flex-direction: column; */
     align-items: center;
     justify-content: center;
     height: auto;
@@ -163,15 +137,11 @@
   .topbar .back-home {
     position: unset;
     background: 0 0;
-    padding-top: 1em;
-    width: 300px;
-    margin-right: auto;
   }
 
   .topbar .menu-call {
     display: block;
     z-index: 3000;
-    
   }
 
   .topbar .menu {
@@ -202,6 +172,7 @@
   .topbar .menu ul li:last-of-type {
     border-bottom: none;
   }
+
 }
 
 @media screen and (min-width: 1700px) {
@@ -211,9 +182,17 @@
 }
 
 @media screen and (max-width: 800px) {
+
+  .topbar {
+    display: flex;
+  }
+
+  .hometopbar {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
   article.features .flexlist {
     display: block;
   }
 }
-
-

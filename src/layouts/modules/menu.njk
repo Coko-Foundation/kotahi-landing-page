@@ -1,7 +1,9 @@
 <aside class="topbar" style="--logoColor: {{ colorlogo }}">
     {% if class != "home" %}
-        <a class="logo back-home" href="{{"/" | url }}">{% include "modules/logo.njk" %}</a>
-        <button class="menu-call">MENU</button>
+        <div class="hometopbar">
+            <a class="logo back-home" href="{{"/" | url }}">{% include "modules/logo.njk" %}</a>
+            <button class="menu-call">MENU</button>
+        </div>
     {% endif %}
     <nav class="menu hide" role="main">
         <ul>

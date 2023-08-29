@@ -8,21 +8,16 @@
 }
 
 .home .container {
+  margin: 20vh auto;
   display: flex;
   justify-content: center;
   flex-direction: column;
-  margin: auto;
-  min-height: 100vh;
 }
 
 .home h2 {
   margin-bottom: 0.3em;
 }
 
-.home p {
-  margin-top: 1em;
-  margin-bottom: 1em;
-}
 
 .home nav a {
   color: white;

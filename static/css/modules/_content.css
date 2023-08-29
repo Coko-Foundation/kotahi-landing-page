@@ -1,14 +1,13 @@
 h1,
 h2,
-h3 {
-  margin-top: 1.2em;
-  margin-bottom: 0.4em;
-  color: var(--color-primary);
+h3,
+h4 {
+  margin-top: 1.4em;
+  margin-bottom: 0.3em;
   font-weight: 900;
-}
-
-p {
-  max-width: 70ch;
+  max-width: 60ch;
+  font-family: var(--font-head);
+  text-wrap: balance;
 }
 
 strong {
@@ -16,31 +15,50 @@ strong {
 }
 
 h1 {
-  font-size: 2.5em;
-  /* text-decoration: underline; */
-  text-decoration-color: var(--color-secondary-light);
+  color: var(--color-primary);
+  font-size: 2.7em;
+  margin-bottom: 1em;
+  text-decoration-color: var(--color-secondary);
   text-decoration-thickness: 3px;
-  /* text-underline-offset: -3px; */
+}
+
+h1 + h2 {
+  margin-top: 0;
 }
 
 h2 {
-  font-size: 1.7em;
+  font-size: 1.8em;
   scroll-margin: 2em;
+  max-width: 50ch;
+  margin-bottom: 1em;
 }
 
 h3 {
-  color: var(--color-secondary-dark);
-  font-size: 1.3em;
+  color: var(--color-secondary);
+  font-size: 1.1em;
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: var(--color-primary);
   text-decoration-color: var(--color-primary-light);
   text-decoration-thickness: 5px;
+  margin-bottom: 0;
+}
+
+h4 {
+  color: var(--color-secondary-dark);
+  font-size: 1.2em;
+}
+
+h3 + h4 {
+  margin-top: 0;
 }
 
 a {
-  /* --color-link: var(--color-secondary-light); */
-  /* color: inherit; */
+  --color-link: var(--color-secondary-light);
+  color: inherit;
   text-decoration: none;
   background-color: transparent;
-  /* border-bottom: 5px solid var(--color-link); */
+  border-bottom: 2px solid var(--color-link);
 }
 
 a:hover {
@@ -52,9 +70,8 @@ a:hover {
 }
 
 .intro li::marker {
-  content: "— "
+  content: "— ";
   color: var(--color-primary);
-  
 }
 
 .button {
@@ -129,9 +146,6 @@ tbody :not(.lvl2) th {
 
 table tbody tr.lvl2 th {
   text-align: left;
-  /* text-transform: uppercase; */
-  /* border-bottom: 2px solid var(--color-primary); */
-  /* font-size: 1em; */
   padding-top: 2em;
   background: white;
   border-bottom: 4px solid #efefef;
@@ -155,11 +169,6 @@ tbody tr:hover {
   background: var(--color-primary-light) !important;
 }
 
-/* 
-Max width before this PARTICULAR table gets nasty
-This query will take effect for any screen smaller than 760px
-and also iPads specifically.
-*/
 @media only screen and (max-width: 760px),
   (min-width: 768px) and (max-width: 1024px) {
   table {
@@ -173,149 +182,8 @@ and also iPads specifically.
   }
 }
 
-.releases article section :is(p, li, blockquote) {
-  max-width: 80ch;
-}
-
-pre {
-  background: #efefef;
-  padding: 1em 2ch;
-  overflow-x: auto;
-  border: 2px solid #eee;
-  border-radius: 8px;
-  font-family: var(--font-mono, monospace);
-  font-size: 0.8em;
-  margin-bottom: 4em;
-}
-.releases .gitlab-release-entry {
-  margin: 3em auto;
-}
-
-.releases .gitlab-release-entry img {
-  border: 1px solid var(--color-grey);
-  display: block;
-  width: 100%;
-  margin-top: 1em;
-  margin-bottom: 4em;
-  max-width: unset;
-}
-
-.gitlab-release-downloadLinks {
-  margin-bottom: 3em;
-}
-
-.gitlab-release-downloadLinks3 {
-  /* display: none; */
-  text-transform: uppercase;
-  font-weight: 400;
-  font-size: 0.9em;
-}
-
-.gitlab-release-downloadLinks {
-  width: auto;
-  list-style-type: none;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-}
-.gitlab-release-downloadLinks li {
-  display: inline-block;
-  margin-right: 4ch;
-  background: var(--color-primary-light);
-  padding: 0.4em 2ch;
-  text-align: center;
-}
-
-.gitlab-release-downloadLinks li a {
-  border: none;
-}
-.gitlab-release-downloadLinks li:hover {
-  background: var(--color-primary);
-  color: white;
-}
-.gitlab-release-project {
-  display: none;
-}
-
-.homepage .flexlist {
-  max-width: 1500px;
-  margin-bottom: 4em;
-}
-.homepage .flexlist figure {
-  margin: auto;
-}
-
-.gitlab-release-entry {
-  max-width: 80ch;
-}
-
 footer p {
   max-width: unset;
-}
-.news h1 {
-  border-bottom: 4px dashed var(--color-primary-light);
-}
-.news article :is(img, figure) {
-  max-width: 100%;
-}
-.news .content {
-  margin-bottom: 2em;
-}
-.news .blogindex-list {
-  max-width: unset;
-  padding: 0;
-  list-style-type: none;
-}
-.news .blogindex-list h2 {
-  /* color: var(--color-secondary); */
-  /* text-decoration: underline; */
-  text-decoration-color: var(--color-secondary-light);
-  text-decoration-thickness: 4px;
-  margin-top: 0.5em;
-  margin-bottom: 0px;
-}
-.news .blogindex-list h2 a {
-  text-decoration: none;
-  border-bottom: none;
-}
-.news .blogindex-list h2 a:hover {
-  color: var(--color-secondary-dark);
-}
-.news .blogindex-list .date {
-  color: var(--color-secondary);
-  text-transform: lowercase;
-}
-
-.newsingle header {
-  font-size: 0.8em;
-}
-
-.newsingle img {
-  max-width: 80%;
-}
-
-.newsingle .date {
-  color: var(--color-primary);
-  text-transform: lowercase;
-}
-
-.newsingle h1 {
-  font-size: 5em;
-  margin-top: 0;
-  /* margin-top: 0; */
-}
-
-@media screen and (max-width: 700px) {
-  .newsingle h1 {
-    font-size: 3em;
-  }
-}
-
-.newsingle header figure img {
-  max-height: 49vh;
-  float: right;
-  margin-left: 10ch;
-  margin-bottom: 3em;
 }
 
 .cta-wrapper {
@@ -384,4 +252,16 @@ footer p {
 .nextPrev .title {
   font-size: 1.8em;
 }
+
+article p,
+li {
+  max-width: 50ch;
+  margin-bottom: 1em;
+}
+
+article {
+  color: var(--color-secondary-dark);
+}
+
+
 

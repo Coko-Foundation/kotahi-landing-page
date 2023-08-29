@@ -1,4 +1,6 @@
 /* Topbar */
+
+
 svg #flower {
   fill: var(--color-primary, black);
 }
@@ -15,6 +17,10 @@ svg #baseline {
   fill: var(--color-primary, black);
 }
 
+.menu a {
+  text-decoration: none;
+  border-bottom: 0;
+}
 
 /* menu */
 .topbar {
@@ -73,7 +79,8 @@ svg #baseline {
 
 .menu ul li.active a {
   text-decoration: underline;
-  text-decoration-thickness: 5px;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
   text-decoration-color: var(--color-secondary);
 }
 
@@ -96,20 +103,30 @@ svg #baseline {
 
 .menu-call {
   font-family: var(--font-sans);
-  background: var(--color-secondary);
-  z-index: 4000;
-  padding: 1em;
+  /* background: var(--color-secondary); */
+  /* z-index: 4000; */
+  /* padding: 1em; */
   background: 0 0;
   border: none;
-  position: absolute;
-  right: 0;
-  top: 14px;
   display: none;
 }
 
 .menu-call:hover {
-  background: var(--color-secondary);
+  color: var(--color-secondary);
+}
+
+.menu ul li {
+  max-width: unset;
 }
 
 
+.hometopbar {
+  /* width:100%; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 
+.hometopbar .logoin {
+  width: 200px;
+}
