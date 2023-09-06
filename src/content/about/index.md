@@ -13,7 +13,7 @@ features:
 
 
       The platform is continuously evolving to keep pace with the evolving publishing landscape and new features added regularly. Our development teams are experts in publishing systems and technology and will work with you every step of the way to make sure that the platform is customized to meet your needs and migration is smooth.
-    avatar: /static/images/uploads/kotahi-metadata.svg
+    avatar: /static/images/uploads/kotahi-upToDate.svg
     cta: []
   - name: Interoperable
     text: >-
@@ -21,7 +21,7 @@ features:
 
 
       Our workflows are adaptable, and our platform integrates seamlessly with existing infrastructure at every stage of the process–from submission and review to production and writing and publishing. Our use of standards and commonly used technologies means your content is easily accessible to developers and third-party service integrations like payment processors or a separate mobile application. Event-driven architecture, plugins, and open software practices make integration with other services like video, text chat, and AI-powered tools a breeze.
-    avatar: /static/images/uploads/kotahi-api-ready.svg
+    avatar: /static/images/uploads/kotahi-api.svg
   - name: Open
     text: >-
       #### Kotahi uses open-source technologies and follows best development
@@ -29,14 +29,14 @@ features:
 
 
       We are committed to being open in everything that we do. Our system can work with all content types including pre-prints, journal articles, datasets, and more. All content is fully accessible to data mining and indexing services, and our workflows and content are optimized for publishing to the web and third-party services like Crossref, PubMed, BioRvix, and Sciety.
-    avatar: /static/images/uploads/kotahi-opensource-2.svg
+    avatar: /static/images/uploads/kotahi-openSource.svg
   - name: Intuitive
     text: >-
       #### Kotahi works with you and your community, everywhere they are.
 
 
       Our system is designed to enhance the author and publisher experience. We offer a seamless user experience with an easy-to-use interface and optimized layouts that are designed for readability and accessibility.
-    avatar: /static/images/uploads/kotahi-edit-browser.svg
+    avatar: /static/images/uploads/kotahi-browser.svg
   - name: Innovative
     text: >-
       #### Kotahi solves problems other publishing systems can’t solve.
