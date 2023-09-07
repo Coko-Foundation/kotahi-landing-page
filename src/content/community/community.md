@@ -5,7 +5,7 @@ layout: community.njk
 title: Community
 permalink: /community/
 person:
-  - name: Adam Hyde (New Zealand)
+  - name: Adam Hyde (New Zealand)
     avatar: /static/images/uploads/adam2.png
     text: >-
       ### Kotahi Community Facilitator
@@ -14,7 +14,7 @@ person:
       Coko Founder and Manager, Adam has worked in publishing for the past 14 years. Adam has also founded Pagedjs, Book Sprints, Booktype, FLOSS Manuals and other projects.
     top: 0
     left: 0
-  - name: Dione Mentis (South Africa)
+  - name: Dione Mentis (South Africa)
     avatar: /static/images/uploads/dione-mentis.jpg
     text: >-
       ### Kotahi Technical Advisor 

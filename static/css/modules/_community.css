@@ -9,9 +9,12 @@
   margin-bottom: 5em;
   display: grid;
   max-width: unset;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 320px 1fr;
 }
 
+.community-list li:nth-child(even) {
+  grid-template-columns: 1fr 320px;
+}
 .community-list li:nth-child(odd) .text {
   grid-column: 2;
   grid-row: 1;
@@ -22,46 +25,48 @@
   grid-row: 1;
 }
 
+.community-list li:nth-child(even) .text {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.community-list li:nth-child(even) figure {
+  grid-column: 2;
+  grid-row: 1;
+}
+.community-list figure {
+  border-radius: 50%;
+  overflow: hidden;
+  width: 300px;
+  height: 300px;
+}
+
+.community-list img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
 @media screen and (max-width: 700px) {
   .community-list li {
     display: block;
     margin-bottom: 5em;
   }
-  .community-list li:nth-child(odd) figure {
-    /* margin-left: -3em; */
-    margin-left: auto;
+  .community-list figure {
+    background: orange;
+    width: 130px;
+    height: 130px;
+    margin-bottom: 0.5em;
   }
-  .community-list img {
-
+  .community-list li .text {
+    margin-left: clamp(50px, 10vw, 200px);
   }
-}
-
-.community-list figure {
-  overflow: hidden;
-  height: 300px;
-  max-width: 450px;
-  min-width: 200px;
-}
-
-.community-list figure img {
-  width: 100%;
-  object-fit: cover;
-}
-
-.svg-blurb {
-  position: absolute;
-  width: 0;
-  height: 0;
-}
-
-.community-list figure {
-  clip-path: url(#blurb);
-  background-color: black;
-  /* margin: 0px 33px 0; */
-  /* height: 350px; */
-}
-
-.community-list img {
-  width: 380px;
-  position: relative;
+  .community-list h2 {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+  .community-list h3 {
+    margin-top: 0.5em;
+    margin-bottom: 0.3em;
+  }
 }
