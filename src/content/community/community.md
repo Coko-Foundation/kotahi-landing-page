@@ -26,18 +26,18 @@ person:
      Head of Technology and Innovation, eLife.
     top: 0
     left: 0
-  - name: John Chodacki (USA)
-    text: >-
-      Director, University of California Curation Center (UC3) at California Digital Library.
-    avatar: /static/images/uploads/index3.jpeg
-    top: 0
-    left: 0
   - name: Venu Prasad Menon (India)
     quote: Kotahi provided the ideal foundation for constructing Nvcleus after extensive evaluation.
     text: >-
       Managing Director, Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
     avatar: /static/images/uploads/index2.jpeg
     top: -20
+    left: 0
+  - name: John Chodacki (USA)
+    text: >-
+      Director, University of California Curation Center (UC3) at California Digital Library.
+    avatar: /static/images/uploads/index3.jpeg
+    top: 0
     left: 0
   - name: Lesley Anson (UK)
     text: >-
