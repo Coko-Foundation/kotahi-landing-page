@@ -6,7 +6,6 @@ title: Community
 permalink: /community/
 person:
   - name: Lesley Anson (UK)
-    quote: i love coko stuff, and kotahi is amazing.
     text: >-
       ### Kotahi User 
 
@@ -16,6 +15,7 @@ person:
     top: 0
     left: 0
   - name: Emily Gurley (US)
+    quote: Using Kotahi saved our team hours of tedious and unnecessary work required to triage articles for review. Time was of the essence and no other solution catered to our needs.
     text: >-
       ### Kotahi User 
 
