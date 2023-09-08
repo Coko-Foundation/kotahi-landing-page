@@ -47,13 +47,50 @@
   height: 100%;
 }
 
+.community-list .quote {
+  font-size: 1.5em;
+  font-family: var(--font-head);
+  font-style: italic;
+  line-height: 1.2;
+  position: relative;
+}
+
+.quote p:first-of-type::before {
+  content: "“";
+  position: absolute;
+  color: var(--color-primary-light);
+  font-size: 8em;
+  line-height: 0;
+  top: 0.2em;
+  z-index: -1;
+  left: -0.3ch;
+}
+
+.community-list p {
+  margin-bottom: 0;
+}
+
+.community-list .bio {
+  margin-left: 3ch;
+  margin-top: 0.5ch;
+}
+.community-list h2 {
+  font-size: 1.4em;
+
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.community-list h3 {
+  font-size: 1em;
+}
+
 @media screen and (max-width: 700px) {
   .community-list li {
     display: block;
     margin-bottom: 5em;
   }
   .community-list figure {
-    background: orange;
     width: 130px;
     height: 130px;
     margin-bottom: 0.5em;
@@ -67,6 +104,6 @@
   }
   .community-list h3 {
     margin-top: 0.5em;
-    margin-bottom: 0.3em;
+    margin-bottom: 0.5em;
   }
 }

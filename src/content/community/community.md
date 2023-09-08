@@ -6,6 +6,7 @@ title: Community
 permalink: /community/
 person:
   - name: Lesley Anson (UK)
+    quote: i love coko stuff, and kotahi is amazing.
     text: >-
       ### Kotahi User 
 

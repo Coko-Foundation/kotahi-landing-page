@@ -52,7 +52,7 @@
 }
 @font-face {
   font-family: "Inria Serif";
-  src: url("/font/InriaSerif-RegularItalic.ttf") format("truetype");
+  src: url("/font/InriaSerif-Italic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
 }
