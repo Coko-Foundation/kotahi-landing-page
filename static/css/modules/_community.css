@@ -1,4 +1,5 @@
 .community-list {
+  --col-width: 200px;
   list-style-type: none;
   padding: 0;
   margin: 0;
@@ -9,11 +10,13 @@
   margin-bottom: 5em;
   display: grid;
   max-width: unset;
-  grid-template-columns: 320px 1fr;
+  grid-template-columns: var(--col-width) 1fr;
+  align-items: center;
+  justify-content: space-around;
 }
 
 .community-list li:nth-child(even) {
-  grid-template-columns: 1fr 320px;
+  grid-template-columns: 1fr var(--col-width);
 }
 .community-list li:nth-child(odd) .text {
   grid-column: 2;
@@ -23,6 +26,9 @@
 .community-list li:nth-child(odd) figure {
   grid-column: 1;
   grid-row: 1;
+}
+.community-list li:nth-child(odd) * {
+  text-align: left;
 }
 
 .community-list li:nth-child(even) .text {
@@ -34,11 +40,16 @@
   grid-column: 2;
   grid-row: 1;
 }
+
+.community-list li:nth-child(even) * {
+  text-align: right;
+}
+
 .community-list figure {
   border-radius: 50%;
   overflow: hidden;
-  width: 300px;
-  height: 300px;
+  width: var(--col-width);
+  height: var(--col-width);
 }
 
 .community-list img {
@@ -53,6 +64,15 @@
   font-style: italic;
   line-height: 1.2;
   position: relative;
+}
+
+.community .community-list :is(p,li) {
+  max-width: unset;
+}
+
+.quote p {
+  max-width: 30ch;
+  text-wrap: balance;
 }
 
 .quote p:first-of-type::before {
@@ -70,13 +90,19 @@
   margin-bottom: 0;
 }
 
+.article .community-list .bio p {
+  /* margin-left: 3ch; */
+  text-align: right;
+  max-width: unset;
+}
+
 .community-list .bio {
-  margin-left: 3ch;
-  margin-top: 0.5ch;
+  /* margin-left: 3ch; */
+  /* text-align: right; */
+  margin-top: 1em;
 }
 .community-list h2 {
   font-size: 1.4em;
-
   margin-top: 0;
   margin-bottom: 0;
 }
@@ -86,24 +112,38 @@
 }
 
 @media screen and (max-width: 700px) {
-  .community-list li {
-    display: block;
-    margin-bottom: 5em;
+  .community-list {
+    --col-width: 100px;
   }
+  .community-list li {
+    /* display: block; */
+    margin-bottom: 5em;
+    gap: 2ch;
+  }
+
   .community-list figure {
-    width: 130px;
-    height: 130px;
+    width: var(--col-width);
+    height: var(--col-width);
     margin-bottom: 0.5em;
   }
+
   .community-list li .text {
     margin-left: clamp(50px, 10vw, 200px);
+    margin-left: 0;
+    font-size: 0.8em;
   }
+
   .community-list h2 {
     margin-top: 0;
     margin-bottom: 0;
   }
+
   .community-list h3 {
     margin-top: 0.5em;
     margin-bottom: 0.5em;
+  }
+
+  .community-list .person:nth-of-type(odd) * {
+    text-align: left;
   }
 }

@@ -253,8 +253,7 @@ footer p {
   font-size: 1.8em;
 }
 
-article p,
-li {
+article :is(p, li) {
   max-width: 50ch;
   margin-bottom: 1em;
 }
@@ -262,6 +261,3 @@ li {
 article {
   color: var(--color-secondary-dark);
 }
-
-
-
