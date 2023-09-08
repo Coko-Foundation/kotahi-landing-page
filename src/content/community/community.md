@@ -14,6 +14,69 @@ person:
     avatar: /static/images/uploads/201104_la_portrait.jpg
     top: 0
     left: 0
+  - name: Omo Oaiya (Nigeria)
+    text: >-
+      ### Kotahi Publishing Advisor 
+
+
+      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
+    avatar: /static/images/uploads/index4.jpeg
+    top: 0
+    left: 0
+  - name: Paul Shannon (UK)
+    avatar: /static/images/uploads/paul-shannon.jpeg
+    text: >-
+      ### Kotahi Technical Advisor  
+
+
+      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
+    top: 0
+    left: 0
+  - name: John Chodacki (USA)
+    text: >-
+      ### Kotahi Publishing Advisor
+
+
+      Director, University of California Curation Center (UC3) at California Digital Library.
+    avatar: /static/images/uploads/index3.jpeg
+    top: 0
+    left: 0
+  - name: Venu Prasad Menon (India)
+    text: >-
+      ### Kotahi Publishing Services Advisor
+
+
+      Head of Publishing Services & Solutions of Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
+    avatar: /static/images/uploads/index2.jpeg
+    top: -20
+    left: 0
+  - name: Silva Arapi (Albania)
+    text: >-
+      ### Kotahi Hosting and Deployment Advisor
+
+
+      Silva has been active in the Free Software movement since 2015. Silva is one of the co-founders of [Cloud68.co](http://cloud68.co/), working to build a sustainable company which makes the use of open source digital infrastructure easy and convenient.
+    avatar: /static/images/uploads/silva.jpeg
+    top: 0
+    left: 0
+  - name: Ryan Dix-Peek (South Africa)
+    avatar: /static/images/uploads/ryandix-peek_profile.png
+    text: >-
+      ### Kotahi Project Manager
+
+
+      Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems. Ryan leads the project management of Kotahi.
+    top: 0
+    left: 0
+  - name: Ben Whitmore (New Zealand)
+    avatar: /static/images/uploads/ben-suit-20201006-retouched.jpg
+    text: >-
+      ### Kotahi Lead Developer 
+
+
+      Ben has a background in document automation using machine categorization, natural language processing and similarity detection. Ben is Cokos lead developer for Kotahi.
+    top: 0
+    left: 0
   - name: Adam Hyde (New Zealand)
     avatar: /static/images/uploads/adam2.png
     text: >-
@@ -32,33 +95,6 @@ person:
       Dione is the Coko Technical Manager with a keen interest in optimising open-access production workflows and content development.
     top: 0
     left: 0
-  - name: Paul Shannon (UK)
-    avatar: /static/images/uploads/paul-shannon.jpeg
-    text: >-
-      ### Kotahi Technical Advisor  
-
-
-      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
-    top: 0
-    left: 0
-  - name: Venu Prasad Menon (India)
-    text: >-
-      ### Kotahi Publishing Services Advisor
-
-
-      Head of Publishing Services & Solutions of Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
-    avatar: /static/images/uploads/index2.jpeg
-    top: -20
-    left: 0
-  - name: Omo Oaiya (Nigeria)
-    text: >-
-      ### Kotahi Publishing Advisor 
-
-
-      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
-    avatar: /static/images/uploads/index4.jpeg
-    top: 0
-    left: 0
   - name: "Owen Iyoha (Nigeria) "
     avatar: /static/images/uploads/index5.jpeg
     text: >-
@@ -68,15 +104,6 @@ person:
       Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
     top: 0
     left: -1
-  - name: Silva Arapi (Albania)
-    text: >-
-      ### Kotahi Hosting and Deployment Advisor
-
-
-      Silva has been active in the Free Software movement since 2015. Silva is one of the co-founders of [Cloud68.co](http://cloud68.co/), working to build a sustainable company which makes the use of open source digital infrastructure easy and convenient.
-    avatar: /static/images/uploads/silva.jpeg
-    top: 0
-    left: 0
   - name: Redon Skikuli (Albania)
     text: >-
       ### Kotahi Hosting and Deployment Advisor
@@ -122,39 +149,12 @@ person:
     top: 0
     left: 0
     avatar: /static/images/uploads/square.jpg
-  - name: John Chodacki (USA)
-    text: >-
-      ### Kotahi Publishing Advisor
-
-
-      Director, University of California Curation Center (UC3) at California Digital Library.
-    avatar: /static/images/uploads/index3.jpeg
-    top: 0
-    left: 0
   - name: Sidorela Uku (Albania)
     avatar: /static/images/uploads/sidorelauku-500x500.jpg
     text: |-
       ### Kotahi QA Engineer 
 
       Coko's talented QA Engineer.
-    top: 0
-    left: 0
-  - name: Ryan Dix-Peek (South Africa)
-    avatar: /static/images/uploads/ryandix-peek_profile.png
-    text: >-
-      ### Kotahi Project Manager
-
-
-      Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems. Ryan leads the project management of Kotahi.
-    top: 0
-    left: 0
-  - name: Ben Whitmore (New Zealand)
-    avatar: /static/images/uploads/ben-suit-20201006-retouched.jpg
-    text: >-
-      ### Kotahi Lead Developer 
-
-
-      Ben has a background in document automation using machine categorization, natural language processing and similarity detection. Ben is Cokos lead developer for Kotahi.
     top: 0
     left: 0
   - name: Yannis Barlas (Greece)
