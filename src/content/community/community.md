@@ -14,7 +14,7 @@ person:
     avatar: /static/images/uploads/201104_la_portrait.jpg
     top: 0
     left: 0
-    - name: Emily Gurley (US)
+  - name: Emily Gurley (US)
     text: >-
       ### Kotahi User 
 
