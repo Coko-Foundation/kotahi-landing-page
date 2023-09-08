@@ -14,6 +14,15 @@ person:
     avatar: /static/images/uploads/201104_la_portrait.jpg
     top: 0
     left: 0
+    - name: Emily Gurley (US)
+    text: >-
+      ### Kotahi User 
+
+
+      Emily is Professor of the Practice in the department of epidemiology at the Johns Hopkins Bloomberg School of Public Health. 
+    avatar: /static/images/uploads/emily.jpg
+    top: 0
+    left: 0
   - name: Omo Oaiya (Nigeria)
     text: >-
       ### Kotahi Publishing Advisor 
