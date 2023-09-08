@@ -1,6 +1,6 @@
 ---
 menu: Community
-order: 200
+order: 300
 layout: community.njk
 title: Community
 permalink: /community/
