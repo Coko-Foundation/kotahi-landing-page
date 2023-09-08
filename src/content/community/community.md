@@ -17,9 +17,6 @@ person:
   - name: Emily Gurley (US)
     quote: Using Kotahi saved our team hours of tedious and unnecessary work required to triage articles for review. Time was of the essence and no other solution catered to our needs.
     text: >-
-      ### Kotahi User 
-
-
       Emily is Professor of the Practice in the department of epidemiology at the Johns Hopkins Bloomberg School of Public Health. 
     avatar: /static/images/uploads/emily.jpg
     top: 0
