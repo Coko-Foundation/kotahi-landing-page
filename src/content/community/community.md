@@ -5,167 +5,104 @@ layout: community.njk
 title: Community
 permalink: /community/
 person:
-  - name: Lesley Anson (UK)
-    text: >-
-      Executive Director of Science Colab
-    avatar: /static/images/uploads/201104_la_portrait.jpg
-    top: 0
-    left: 0
   - name: Emily Gurley (US)
     quote: Using Kotahi saved our team hours of tedious and unnecessary work required to triage articles for review. Time was of the essence and no other solution catered to our needs.
     text: >-
-      Professor of the Practice in the department of epidemiology at the Johns Hopkins Bloomberg School of Public Health. 
+      Professor of the Practice, Department of Epidemiology, Johns Hopkins Bloomberg School of Public Health. 
     avatar: /static/images/uploads/emily.jpg
     top: 0
     left: 0
   - name: Omo Oaiya (Nigeria)
     quote: Kotahi enables journals and preprint teams of any size to easily configure the workflow to suit their unique requirements and publish to multiple endpoints at the click of a button.
     text: >-
-      Chief Strategy Officer of the West and Central Research and Education Network (WACREN). 
+      Chief Strategy Officer, West and Central Research and Education Network (WACREN). 
     avatar: /static/images/uploads/index4.jpeg
     top: 0
     left: 0
   - name: Paul Shannon (UK)
+    quote: eLife selected Kotahi for its flexible, innovative design, empowering publishers like eLife to thrive under the PRC model.
     avatar: /static/images/uploads/paul-shannon.jpeg
     text: >-
-      ### Kotahi Technical Advisor  
-
-
-      Paul is Head of Technology at eLife and leads the team building sciety.org. He has been involved in open source software for some years and started collaborating with open scholarly infrastructure communities in 2016, bringing his experience in lean and XP software development to the conversation.
+     Head of Technology and Innovation, eLife.
     top: 0
     left: 0
   - name: John Chodacki (USA)
     text: >-
-      ### Kotahi Publishing Advisor
-
-
       Director, University of California Curation Center (UC3) at California Digital Library.
     avatar: /static/images/uploads/index3.jpeg
     top: 0
     left: 0
   - name: Venu Prasad Menon (India)
+    quote: Kotahi provided the ideal foundation for constructing Nvcleus after extensive evaluation.
     text: >-
-      ### Kotahi Publishing Services Advisor
-
-
-      Head of Publishing Services & Solutions of Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
+      Managing Director, Amnet Systems. Seasoned techno commercial professional with more than 2 decades of experience. He is on a mission to simplify content creation, curation and production using effective and disruptive technology and frameworks.
     avatar: /static/images/uploads/index2.jpeg
     top: -20
     left: 0
+  - name: Lesley Anson (UK)
+    text: >-
+      Executive Director, Science Colab
+    avatar: /static/images/uploads/201104_la_portrait.jpg
+    top: 0
+    left: 0
   - name: Silva Arapi (Albania)
     text: >-
-      ### Kotahi Hosting and Deployment Advisor
-
-
-      Silva has been active in the Free Software movement since 2015. Silva is one of the co-founders of [Cloud68.co](http://cloud68.co/), working to build a sustainable company which makes the use of open source digital infrastructure easy and convenient.
+      Co-founder, [Cloud68.co](http://cloud68.co/).
     avatar: /static/images/uploads/silva.jpeg
     top: 0
     left: 0
   - name: Ryan Dix-Peek (South Africa)
     avatar: /static/images/uploads/ryandix-peek_profile.png
     text: >-
-      ### Kotahi Project Manager
-
-
-      Ryan joined Coko with 10 years experience in edtech, creating content and working with leaner management systems. Ryan leads the project management of Kotahi.
+      Project Manager, Kotahi
     top: 0
     left: 0
   - name: Ben Whitmore (New Zealand)
     avatar: /static/images/uploads/ben-suit-20201006-retouched.jpg
     text: >-
-      ### Kotahi Lead Developer 
-
-
-      Ben has a background in document automation using machine categorization, natural language processing and similarity detection. Ben is Cokos lead developer for Kotahi.
+      Lead Developer, Kotahi.
     top: 0
     left: 0
   - name: Adam Hyde (New Zealand)
     avatar: /static/images/uploads/adam2.png
     text: >-
-      ### Kotahi Community Facilitator
-
-
-      Coko Founder and Manager, Adam has worked in publishing for the past 14 years. Adam has also founded Pagedjs, Book Sprints, Booktype, FLOSS Manuals and other projects.
-    top: 0
-    left: 0
-  - name: Dione Mentis (South Africa)
-    avatar: /static/images/uploads/dione-mentis.jpg
-    text: >-
-      ### Kotahi Technical Advisor 
-
-
-      Dione is the Coko Technical Manager with a keen interest in optimising open-access production workflows and content development.
+      Coko Founder and Manager
     top: 0
     left: 0
   - name: "Owen Iyoha (Nigeria) "
     avatar: /static/images/uploads/index5.jpeg
     text: >-
-      ### Kotahi Technical Advisor
-
-
-      Owen is the CEO of the Eko-Konnect Research and Education Initiative. He oversees the infrastructure development and capacity building for the growth of the national research and education network (NREN). He is a strong advocate of open paradigms to drive research and scholarly output in Nigeria.
+      CEO, Eko-Konnect Research and Education Initiative. 
     top: 0
     left: -1
   - name: Redon Skikuli (Albania)
     text: >-
-      ### Kotahi Hosting and Deployment Advisor
-
-
-      Redon does business development at [Cloud68.co](http://cloud68.co/). With almost a decade of experience in open source communities, Redon is now focused on helping small and medium teams to host and manage Kotahi as easy as possible.
+      Co-founder, [Cloud68.co](http://cloud68.co/).
     avatar: /static/images/uploads/48024345951_67855a2235_c.jpg
     top: 0
     left: 0
-  - name: Alison McGonagle-O'Connell (USA)
-    avatar: /static/images/uploads/a2.png
-    text: >-
-      ### Kotahi Publishing Advisor  
-
-
-      Alison has worked in Scholarly Publishing for 18+ years. Alison specializes in publishing technology, and is passionate about integrating transparency and sustainability using modern infrastructure to support knowledge production and sharing.
-    top: 0
-    left: 0
-  - name: Dan Morgan (USA)
-    avatar: /static/images/uploads/l1030225.jpg
-    text: >-
-      ### Kotahi Publishing Advisor 
-
-
-      Dan has worked in scholarly publishing and open science for 18+ years and is currently Director of Communications & Community Relations at PLOS. He is dedicated to simple and effective communication (see bio <https://www.djjmorgan.com/blog/workbio>).
-    top: 0
-    left: 0  
   - name: Agathe Baëz (France)
     avatar: /static/images/uploads/agathe.jpg
     text: >-
-      ### Kotahi Designer 
-
-
-      Agathe is a graphic designer passionate about books, paper and printing. She also likes to play with web languages to design digital and printed publications. Agathe designed the wonderful Kotahi logo.
+      Designer, Kotahi.
     top: 0
     left: 0
   - name: Jure Triglav (Slovenia)
     text: >-
-      ### Kotahi Technical Advisor
-
-
-      Jure wrote Cokos PubSweet framework and devoted many months to Kotahi development.
+      Former Lead Developer, Coko
     top: 0
     left: 0
     avatar: /static/images/uploads/square.jpg
   - name: Sidorela Uku (Albania)
     avatar: /static/images/uploads/sidorelauku-500x500.jpg
     text: |-
-      ### Kotahi QA Engineer 
-
-      Coko's talented QA Engineer.
+      QA, Kotahi.
     top: 0
     left: 0
   - name: Yannis Barlas (Greece)
     avatar: /static/images/uploads/yannis-r.jpg
     text: >-
-      ### Kotahi Developer
-
-
-      Cokos Lead Developer. Yannis has worked on various parts of Kotahi including upgrading the deployment options.
+      Cokos Lead Developer.
     top: 0
     left: 0
 ---
