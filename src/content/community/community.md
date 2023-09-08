@@ -7,26 +7,21 @@ permalink: /community/
 person:
   - name: Lesley Anson (UK)
     text: >-
-      ### Kotahi User 
-
-
-      Lesley is the Executive Director of Science Colab; a nascent open knowledge ecosystem driven by the scholarly community. She originally trained as a neuroscientist and biophysicist before spending over 16 years as an editor at *Nature* journals and then founding an editorial and publishing consultancy.
+      Executive Director of Science Colab
     avatar: /static/images/uploads/201104_la_portrait.jpg
     top: 0
     left: 0
   - name: Emily Gurley (US)
     quote: Using Kotahi saved our team hours of tedious and unnecessary work required to triage articles for review. Time was of the essence and no other solution catered to our needs.
     text: >-
-      Emily is Professor of the Practice in the department of epidemiology at the Johns Hopkins Bloomberg School of Public Health. 
+      Professor of the Practice in the department of epidemiology at the Johns Hopkins Bloomberg School of Public Health. 
     avatar: /static/images/uploads/emily.jpg
     top: 0
     left: 0
   - name: Omo Oaiya (Nigeria)
+    quote: Kotahi enables journals and preprint teams of any size to easily configure the workflow to suit their unique requirements and publish to multiple endpoints at the click of a button.
     text: >-
-      ### Kotahi Publishing Advisor 
-
-
-      Omo Oaiya is the Chief Strategy Officer of the West and Central Research and Education Network (WACREN).  He leads LIBSENSE which brings together African research and education networks and academic library communities to advance Open Science in Africa and foster the continent’s participation in Open Access globally.
+      Chief Strategy Officer of the West and Central Research and Education Network (WACREN). 
     avatar: /static/images/uploads/index4.jpeg
     top: 0
     left: 0
