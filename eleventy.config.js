@@ -47,6 +47,38 @@ module.exports = function(eleventyConfig) {
     );
   });
 
+  eleventyConfig.addCollection("menuitems", function(collectionApi) {
+    // create a collection for everything that need to be in the menu, using the menutitle metadata
+
+    let collection = collectionApi
+
+      .getFilteredByGlob("./src/content/**/*.md")
+      .filter(function(item) {
+        if (item.data.menu) {
+          return item;
+        }
+      })
+      .sort(function(a, b) {
+        return a.data.order - b.data.order;
+      });
+    return collection;
+  });
+
+  // create a collection for all the page that have menufooter in there frontmatter
+  eleventyConfig.addCollection("menufooteritems", function(collectionApi) {
+    let collection = collectionApi
+      .getFilteredByGlob("./src/content/**/*.md", "./src/content/**/*.html")
+      .filter(function(item) {
+        if (item.data.menufooter) {
+          return item;
+        }
+      })
+      .sort(function(a, b) {
+        return b.order - a.order;
+      });
+    return collection;
+  });
+
   // files copy
   eleventyConfig.addPassthroughCopy({ "static/css": "css" });
   eleventyConfig.addPassthroughCopy({ "static/js": "js" });
