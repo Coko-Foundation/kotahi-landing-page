@@ -12,13 +12,6 @@ person:
     avatar: /static/images/uploads/emily.jpg
     top: 0
     left: 0
-  - name: Omo Oaiya (Nigeria)
-    quote: Kotahi enables journals and preprint teams of any size to easily configure the workflow to suit their unique requirements and publish to multiple endpoints at the click of a button.
-    text: >-
-      Chief Strategy Officer, West and Central Research and Education Network (WACREN). 
-    avatar: /static/images/uploads/index4.jpeg
-    top: 0
-    left: 0
   - name: Paul Shannon (UK)
     quote: eLife selected Kotahi for its flexible, innovative design, empowering publishers like eLife to thrive under the PRC model.
     avatar: /static/images/uploads/paul-shannon.jpeg
@@ -32,6 +25,13 @@ person:
       Managing Director, Amnet Systems. 
     avatar: /static/images/uploads/index2.jpeg
     top: -20
+    left: 0
+  - name: Omo Oaiya (Nigeria)
+    quote: Kotahi enables journals and preprint teams of any size to easily configure the workflow to suit their unique requirements and publish to multiple endpoints at the click of a button.
+    text: >-
+      Chief Strategy Officer, West and Central Research and Education Network (WACREN). 
+    avatar: /static/images/uploads/index4.jpeg
+    top: 0
     left: 0
   - name: John Chodacki (USA)
     text: >-
