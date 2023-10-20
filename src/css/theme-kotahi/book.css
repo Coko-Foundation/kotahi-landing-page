@@ -322,3 +322,14 @@ button:hover span.label {
   }
   .subtoc .toc-content {
     display: none;
+
+  }
+}
+@media screen and (min-width:801px) {
+
+  a[href="#toc"], a[href="#"] {
+    display: none;
+  }
+
+}
+  
