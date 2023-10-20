@@ -1,0 +1,19 @@
+<section class="next-previous">
+    {# previous and next stuff #}
+    {% for item in collections.sortedByOrder %}
+        {% if (book == item.data.book) and (item.data.order == order - 1) %}
+            <span class="previous">
+                <span>←</span>
+                <a href="{{ item.url }}">{{ item.data.title }}</a>
+            </span>
+        {% endif %}
+    {% endfor %}
+    {% for item in collections.sortedByOrder %}
+        {% if (book == item.data.book) and (item.data.order == order + 1) %}
+            <span class="next">
+                <a href="{{ item.url }}">{{ item.data.title }}</a>
+                <span>→</span>
+            </span>
+        {% endif %}
+    {% endfor %}
+</section>

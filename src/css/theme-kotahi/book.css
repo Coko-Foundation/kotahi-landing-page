@@ -1,5 +1,6 @@
 .book-single main {
-  max-width: 80ch;
+  display: grid;
+  /* max-width: 0ch; */
   padding: 2em 4ch;
   margin: auto;
 }
@@ -64,7 +65,9 @@
   z-index: -1;
   /* float: left; */
   /* position: absolute; */
+  position: relative;
   line-height: 1;
+  top: 0.3em;
   color: var(--color-primary-light);
   margin: 0;
   padding: 0;
@@ -74,19 +77,17 @@
 }
 :is(.book-index, .book-single) .next-previous {
   font-weight: 700;
-  position: sticky;
+  /* positio: fixed; */
   flex-direction: row;
-  top: 0;
-  bottom: 1.5em;
+  bottom: 0;
   background: var(--color-background);
   width: 100%;
   margin-left: -100px;
   margin: 0;
   display: flex;
-  justify-content: space-between;
-  margin-bottom: 4em;
+  justify-content: end;
   color: var(--color-primary);
-  padding: .5em 4ch 3em;
+  padding: 0.5em 4ch 3em;
 }
 .next-previous a:hover {
   color: var(--color-secondary);
@@ -119,7 +120,8 @@
   padding: 1em 3ch 1em 3ch;
   bottom: 10vh;
   max-height: 80vh;
-  box-shadow: 0 0 0 3px var(--color-background),
+  box-shadow:
+    0 0 0 3px var(--color-background),
     0 0 0 3px inset var(--color-background);
   /* resize: both; */
   left: 5vw;
@@ -187,10 +189,136 @@ button:hover span.label {
   z-index: 200001;
 }
 
-.book-single  h1 {
+.book-single h1 {
   color: var(--color-primary);
+  margin-bottom: 2em;
+  margin-top: 1em;
 }
 
 .book-single h2 {
   font-weight: 300;
 }
+
+/* /the subtoc/ */
+
+.book-single {
+  grid-column: content;
+  /* padding: 2em; */
+}
+
+.book-single {
+  & .previous {
+    display: none;
+  }
+}
+.book-single main {
+  display: grid;
+  grid-template-columns: [subtoc-start] 300px [subtoc-end content-start] 1fr [content-end];
+  align-items: start;
+  max-width: 1200px;
+  gap: 3ch;
+  height: 90vh;
+  padding: 0;
+  & article {
+    margin: unset;
+    padding: unset;
+    padding-left: 4ch;
+  }
+}
+.book-single main .content {
+  overflow-y: scroll;
+  height: 100%;
+  & img {
+    display: block;
+    margin: 0 auto;
+    width: 80%;
+  }
+}
+.book-single .subtoc {
+  overflow-y: scroll;
+  height: 100%;
+  position: static;
+  padding: 0;
+  padding-left: 2ch;
+  padding-right: 2ch;
+  margin: 0;
+  grid-column: subtoc;
+  font-weight: 300;
+  & a {
+    text-decoration: none;
+    border-bottom: none;
+  }
+  & .toc ol {
+    border-left: 5px solid var(--color-main);
+  }
+  & h3 {
+    margin-top: 2em;
+    color: var(--color-primary);
+    margin-bottom: 0.4em;
+    font-size: 1.1em;
+
+    & .number {
+      display: inline;
+    }
+  }
+  & ol,
+  ul {
+    padding: 0;
+    padding-left: 3ch;
+  }
+}
+
+.activepage {
+  color: purple;
+}
+
+@media screen and (max-width: 800px) {
+  .book-single main {
+    display: block;
+    height: unset;
+& .content {
+  padding: 2em 3em;
+}
+    & .content,
+    .subtoc {
+      height: auto;
+      overflow: auto;
+    }
+  }
+  a {
+    text-align: center;
+  }
+  #toc {
+    display: none;
+  }
+  #toc:target {
+    display: block;
+    position: fixed;
+    z-index: 300000;
+    inset: 9em 0;
+
+    padding: 3em 5ch;
+    height: 100vh;
+    overflow-y: scroll;
+    background: white;
+  }
+
+  .next-previous {
+    display:none !important;
+  }
+
+  a[href="#toc"], a[href="#"] {
+    display: block;
+    margin: 0 auto 2em;
+    width: max-content;
+    padding:.5em  .7ch;
+    background: var(--color-primary);
+    color: var(--color-primary-light);
+    border-bottom: none;
+  }
+
+  .subtoc .showcontent {
+    display: block;
+  }
+  .subtoc .toc-content {
+    display: none;

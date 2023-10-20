@@ -2,12 +2,12 @@
     {% if book == item.data.book %}
         {% if 'print.njk' == item.data.layout or 'bookindex.njk' == item.data.layout or item.data.order < 0 or not item.data.class %}
             {# do nothing #}
-        {% else  %}
-            <h2 class="{% if "part" in item.data.class %} lvl-1 {% elif "chapter" in item.data.class %} lvl-2 {% endif %}">
+        {% else %}
+            <h3 class="{% if "part" in item.data.class %} lvl-1 {% elif "chapter" in item.data.class %} lvl-2 {% endif %} {% if page.url == item.url %}activepage{% endif %}">
                 <a href="{{ item.url }}">
                     <span class="number">{{ item.data.order }}.</span>
-                    <span class='subtoc-item-title'>{{ item.data.title | markdownify | safe }}</span></a>
-            </h2>
+                    <span class='subtoc-item-title'>{{ item.data.title | markdownifyInline | safe }}</span></a>
+            </h3>
             {{ item.templateContent | addID(page.url) | toc(tags=['h2, h3']) | prependLinks(item.url) | safe }}
         {% endif %}
     {% endif %}

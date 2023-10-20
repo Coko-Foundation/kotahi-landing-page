@@ -8,6 +8,7 @@ const html5Embed = require("markdown-it-html5-embed");
 const implicitFigures = require("markdown-it-implicit-figures");
 const markdownIt = require("markdown-it");
 const pluginTOC = require("eleventy-plugin-nesting-toc");
+const lightningCSS = require("@11tyrocks/eleventy-plugin-lightningcss");
 
 module.exports = function(eleventyConfig) {
   // plugins
@@ -24,6 +25,10 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addPlugin(featureTable);
   eleventyConfig.addPlugin(addId);
+
+  //lightningcss
+  eleventyConfig.addPlugin(lightningCSS);
+
 
   eleventyConfig.addFilter("prependLinks", function(value, prepend) {
     let regex = /<a href="/g;
@@ -109,6 +114,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.setLibrary("md", markdownLib);
 
   eleventyConfig.addFilter("markdownify", (value) => markdownLib.render(value));
+  eleventyConfig.addFilter("markdownifyInline", (value) => markdownLib.renderInline(value));
 
   eleventyConfig.addFilter("showAvailableMeta", function(value) {
     return propertiesToArray(value);

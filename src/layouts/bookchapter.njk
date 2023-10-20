@@ -1,37 +1,30 @@
 {% extends "base.njk" %}
 {% block bodyclass %}book-single{% endblock %}
 {% block content %}
-    <section class="next-previous">
-        {# previous and next stuff #}
-        {% for item in collections.sortedByOrder %}
-            {% if (book == item.data.book) and (item.data.order == order - 1) %}
-                <span class="previous">
-                    <span>←</span>
-                    <a href="{{ item.url }}">{{ item.data.title }}</a>
-                </span>
-            {% endif %}
-        {% endfor %}
-        {% for item in collections.sortedByOrder %}
-            {% if (book == item.data.book) and (item.data.order == order + 1) %}
-                <span class="next">
-                    <a href="{{ item.url }}">{{ item.data.title }}</a>
-                    <span>→</span>
-                </span>
-            {% endif %}
-        {% endfor %}
-    </section>
     <main>
-        <header>
-            <p class="chap-number">{{ order }}</p>
-            <h1>{{ title }}</h1>
-        </header>
-        <section class="chap-content">
-            {{ content | addID(page.url) | safe }}
-        </section>
+        <a href="#toc">Table of contents</a>
+        <aside class="subtoc">
+            {# table of content #}
+            <div id="toc" class="toc-content">
+                <a href="#">Close table of contents</a>
+                {% include "modules/booktoc.njk" %}
+            </div>
+        </aside>
+        <article class="content">
+            {% include "./modules/nextprev.njk" %}
+            <header>
+                <p class="chap-number">{{ order }}</p>
+                <h1>{{ title }}</h1>
+            </header>
+            <section class="chap-content">
+                {{ content | addID(page.url) | safe }}
+            </section>
+            {% include "./modules/nextprev.njk" %}
+        </article>
     </main>
 {% endblock %}
 {% block side %}{% endblock %}
-{% block further %}{% endblock  %}
+{% block further %}{% endblock %}
 {% block footer %}
     {# no footer #}
 {% endblock footer %}
