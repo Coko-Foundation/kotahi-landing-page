@@ -276,9 +276,9 @@ button:hover span.label {
   .book-single main {
     display: block;
     height: unset;
-& .content {
-  padding: 2em 3em;
-}
+    & .content {
+      padding: 2em 3em;
+    }
     & .content,
     .subtoc {
       height: auto;
@@ -304,14 +304,15 @@ button:hover span.label {
   }
 
   .next-previous {
-    display:none !important;
+    display: none !important;
   }
 
-  a[href="#toc"], a[href="#"] {
+  a[href="#toc"],
+  a[href="#"] {
     display: block;
     margin: 0 auto 2em;
     width: max-content;
-    padding:.5em  .7ch;
+    padding: 0.5em 0.7ch;
     background: var(--color-primary);
     color: var(--color-primary-light);
     border-bottom: none;
@@ -322,14 +323,11 @@ button:hover span.label {
   }
   .subtoc .toc-content {
     display: none;
-
   }
 }
-@media screen and (min-width:801px) {
-
-  a[href="#toc"], a[href="#"] {
+@media screen and (min-width: 801px) {
+  a[href="#toc"],
+  a[href="#"] {
     display: none;
   }
-
 }
-  
