@@ -12,5 +12,5 @@
                     {% endif %}
                     <span class='subtoc-item-title'>{{ item.data.title | markdownifyInline | safe }}</span></a>
             </h3>
-            {{ item.templateContent | addID() | toc(tags=['h2, h3']) | prependLinks(item.url) | safe }}
+            {# {{ item.templateContent | addID() | toc(tags=['h2, h3']) | prependLinks(item.url) | safe }} #}
 {% endfor %}
