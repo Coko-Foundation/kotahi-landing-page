@@ -1,9 +1,12 @@
 .book-index main {
+  background: var(--color-background, white);
   padding: 3em;
   max-width: 1200px;
   margin: auto;
   & article {
     padding: 0;
+
+  background: var(--color-background, white);
   }
 }
 
@@ -73,6 +76,7 @@
   /* max-width: 0ch; */
   padding: 2em 4ch;
   margin: auto;
+  background: var(--color-background, white);
 }
 :is(.book-index, .book-single) main {
   font-size: calc(1em + var(--text-zoom));
@@ -332,10 +336,9 @@ button:hover span.label {
     display: block;
     position: fixed;
     z-index: 300000;
-    inset: 9em 0;
-
+    inset: 4em 0 0;
     padding: 3em 5ch;
-    height: calc(100vh - 9em);
+    z-index: 30000;
     overflow-y: scroll;
     background: white;
   }
@@ -353,7 +356,22 @@ button:hover span.label {
     background: var(--color-primary);
     color: var(--color-primary-light);
     border-bottom: none;
+    top: 0;
+    width: 100%;
+    z-index:30000;
+
   }
+
+  a[href="#"] {
+        position: sticky;
+        top: .9em;
+ }
+
+  a[href="#toc"] {
+        position: sticky;
+        top: 4vh;
+        box-shadow: 0 -1em 0 0 var(--color-primary);
+ }
 
   .subtoc .showcontent {
     display: block;
