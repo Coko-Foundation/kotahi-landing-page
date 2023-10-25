@@ -1,12 +1,16 @@
+{% if page.data.title != "Kotahi user guide" %}
+            <h3 class="coverbook">
+                <a href="{{ "/docs/" }}"><span class='subtoc-item-title'>Kotahi User Guide</span></a>
+            </h3>
+{% endif %}
+<h3><a href="Kotahi User Guide"></a></h3>
 {% for item in collections.book %}
-        {% if 'print.njk' == item.data.layout or 'bookindex.njk' == item.data.layout or item.data.order < 0 or not item.data.class %}
-            {# do nothing #}
-        {% else %}
             <h3 class="{% if "part" in item.data.class %} lvl-1 {% elif "chapter" in item.data.class %} lvl-2 {% endif %} {% if page.url == item.url %}activepage{% endif %}">
                 <a href="{{ item.url }}">
+                    {% if item.data.order != 0 %}
                     <span class="number">{{ item.data.order }}.</span>
+                    {% endif %}
                     <span class='subtoc-item-title'>{{ item.data.title | markdownifyInline | safe }}</span></a>
             </h3>
-            {{ item.templateContent | addID(page.url) | toc(tags=['h2, h3']) | prependLinks(item.url) | safe }}
-    {% endif %}
+            {{ item.templateContent | addID() | toc(tags=['h2, h3']) | prependLinks(item.url) | safe }}
 {% endfor %}

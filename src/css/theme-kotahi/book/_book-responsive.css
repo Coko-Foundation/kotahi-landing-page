@@ -1,0 +1,64 @@
+/*responsive and behavior*/
+
+.book-index,
+.book-single {
+
+  @media screen and (max-width: 800px) {
+    .book-single main {
+      display: block;
+      height: unset;
+      & .content {
+        padding: 2em 3em;
+      }
+      & .content,
+      .subtoc {
+        height: auto;
+        overflow: auto;
+        padding-bottom: 8em;
+      }
+      .subtoc {
+        padding-bottom: 8em;
+      }
+    }
+    a {
+      text-align: center;
+    }
+    #toc {
+      display: none;
+
+      &:target {
+        display: block;
+        position: fixed;
+        z-index: 300000;
+        inset: 9em 0;
+
+        padding: 3em 5ch;
+        height: calc(100vh - 9em);
+        overflow-y: scroll;
+        background: white;
+      }
+    }
+
+    .next-previous {
+      display: none !important;
+    }
+
+    a[href="#toc"],
+    a[href="#"] {
+      display: block;
+      margin: 0 auto 2em;
+      width: max-content;
+      padding: 0.5em 0.7ch;
+      background: var(--color-primary);
+      color: var(--color-primary-light);
+      border-bottom: none;
+    }
+  }
+
+  @media screen and (min-width: 801px) {
+    a[href="#toc"],
+    a[href="#"] {
+      display: none;
+    }
+  }
+}

@@ -41,9 +41,6 @@
   margin-bottom: 0.5em;
 }
 
-.book-single .subtoc {
-}
-
 .book-index article a {
   text-decoration: none;
 }
@@ -96,18 +93,10 @@
   color: var(--color-secondary);
 }
 .book-single .chap-number {
-  font-size: 18em;
-  z-index: -1;
-  /* float: left; */
-  /* position: absolute; */
-  position: relative;
-  line-height: 1;
-  top: 0.3em;
-  color: var(--color-primary-light);
-  margin: 0;
-  padding: 0;
-  line-height: 0;
+  font-size: 3em;
+  margin-bottom:0;
   font-weight: 800;
+  color:var(--color-primary);
   /* position:absolute; */
 }
 :is(.book-index, .book-single) .next-previous {
@@ -228,6 +217,7 @@ button:hover span.label {
   color: var(--color-primary);
   margin-bottom: 2em;
   margin-top: 1em;
+  font-size: 4em;
 }
 
 .book-single h2 {
@@ -248,9 +238,9 @@ button:hover span.label {
 }
 .book-single main {
   display: grid;
-  grid-template-columns: [subtoc-start] 300px [subtoc-end content-start] 1fr [content-end];
+  grid-template-columns: [subtoc-start] 400px [subtoc-end content-start] 2fr [content-end];
   align-items: start;
-  max-width: 1200px;
+  max-width: 1800px;
   gap: 3ch;
   height: 90vh;
   padding: 0;
@@ -268,13 +258,16 @@ button:hover span.label {
     margin: 2em auto;
     width: 80%;
   }
+  & figure {
+    margin: 2em 4em 2em 0;
+  }
 }
 .book-single .subtoc {
   overflow-y: scroll;
   height: 100%;
   position: static;
   padding: 0;
-  padding-left: 2ch;
+  padding-right: 10ch;
   padding-right: 2ch;
   margin: 0;
   grid-column: subtoc;
@@ -374,4 +367,51 @@ button:hover span.label {
   a[href="#"] {
     display: none;
   }
+}
+
+
+
+.book-single .subtoc .coverbook {
+  font-size:2em;
+}
+
+.book-index .subtoc .coverbook {
+  display: none;
+}
+
+
+.book-single, .book-index {
+  & main {
+    & h2 {
+      margin-top: 3em;
+      margin-bottom: 1em;
+    }
+    & h3 {
+      margin-top: 3em;
+      margin-bottom: 1em;
+    }
+  }
+}
+
+
+.subtoc ol, ul {
+  list-style-type: none;
+  
+  & li {
+    margin-bottom: .5em;
+
+  }
+}
+
+
+.book-single  article :is(p, li) {
+  max-width: 79ch;
+}
+
+.book-single article {
+  max-width: unset;
+}
+
+.book-index .coverbook {
+  display: none;
 }

@@ -6,12 +6,14 @@
         <aside class="subtoc">
             {# table of content #}
             <div id="toc" class="toc-content">
+
                 <a href="#">Close table of contents</a>
+                
                 {% include "modules/booktoc.njk" %}
             </div>
         </aside>
         <article class="content">
-            {% include "./modules/nextprev.njk" %}
+            {# {% include "./modules/nextprev.njk" %} #}
             <header>
                 <p class="chap-number">{{ order }}</p>
                 <h1>{{ title }}</h1>
@@ -26,5 +28,7 @@
 {% block side %}{% endblock %}
 {% block further %}{% endblock %}
 {% block footer %}
-    {# no footer #}
+    <footer>
+        {{book.licence | safe}}
+    </footer>
 {% endblock footer %}
