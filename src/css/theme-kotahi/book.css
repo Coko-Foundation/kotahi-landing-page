@@ -1,31 +1,47 @@
-.book-single main {
-  display: grid;
-  /* max-width: 0ch; */
-  padding: 2em 4ch;
+.book-index main {
+  padding: 3em;
+  max-width: 1200px;
   margin: auto;
-}
-:is(.book-index, .book-single) main {
-  font-size: calc(1em + var(--text-zoom));
-  grid-column: 2 / -1;
-  display: block;
-  margin-top: 2em;
-  font-size: var(--font-size);
+  & article {
+    padding: 0;
+  }
 }
 
-:is(.book-index, .book-single) section {
-  display: block;
+.book-index main header {
+  text-align: center;
 }
 
-.book-index .toc {
+:is(.book-index, .book-single) .toc {
   border-left: 2px solid var(--color-primary);
   padding-left: 1em 2ch 1em 0;
+  margin: auto;
   margin-left: 3ch;
+
+  & a {
+    border-bottom: none;
+    color: var(--color-secondary);
+    &:hover {
+      border-bottom: 2px solid var(--color-secondary);
+    }
+  }
 }
-.book-index .toc ol {
+
+:is(.book-index, .book-single) .toc ol {
   list-style-type: none;
+  padding-top: 3em;
 }
-.book-index .toc ol ol {
+:is(.book-index, .book-single) .toc ol ol {
   display: none;
+  margin-top: 1em;
+  padding-top: 1em;
+}
+
+:is(.book-index, .book-single) li {
+  margin-top: 0.3em;
+  margin-bottom: 0.5em;
+}
+
+.book-single .subtoc {
 }
 
 .book-index article a {
@@ -46,12 +62,31 @@
 .book-index .lvl-2 {
   font-weight: 400;
   font-size: 1.2em;
+  margin-top: 3em;
 }
 .book-index .toc .toc {
   line-height: 1.4;
 }
 .book-index ul .number {
   display: none;
+}
+
+.book-single main {
+  display: grid;
+  /* max-width: 0ch; */
+  padding: 2em 4ch;
+  margin: auto;
+}
+:is(.book-index, .book-single) main {
+  font-size: calc(1em + var(--text-zoom));
+  grid-column: 2 / -1;
+  display: block;
+  margin-top: 2em;
+  font-size: var(--font-size);
+}
+
+:is(.book-index, .book-single) section {
+  display: block;
 }
 
 /* .book-single  / */
@@ -230,7 +265,7 @@ button:hover span.label {
   height: 100%;
   & img {
     display: block;
-    margin: 0 auto;
+    margin: 2em auto;
     width: 80%;
   }
 }
@@ -244,6 +279,9 @@ button:hover span.label {
   margin: 0;
   grid-column: subtoc;
   font-weight: 300;
+
+  padding-bottom: 5em;
+  font-size: 0.9em;
   & a {
     text-decoration: none;
     border-bottom: none;
@@ -283,7 +321,13 @@ button:hover span.label {
     .subtoc {
       height: auto;
       overflow: auto;
+      padding-bottom: 8em;
     }
+    .subtoc {
+            padding-bottom: 8em;
+
+    }
+
   }
   a {
     text-align: center;
@@ -298,7 +342,7 @@ button:hover span.label {
     inset: 9em 0;
 
     padding: 3em 5ch;
-    height: 100vh;
+    height: calc(100vh - 9em);
     overflow-y: scroll;
     background: white;
   }

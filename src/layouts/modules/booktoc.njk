@@ -1,5 +1,4 @@
-{% for item in collections.sortedByOrder %}
-    {% if book == item.data.book %}
+{% for item in collections.book %}
         {% if 'print.njk' == item.data.layout or 'bookindex.njk' == item.data.layout or item.data.order < 0 or not item.data.class %}
             {# do nothing #}
         {% else %}
@@ -9,6 +8,5 @@
                     <span class='subtoc-item-title'>{{ item.data.title | markdownifyInline | safe }}</span></a>
             </h3>
             {{ item.templateContent | addID(page.url) | toc(tags=['h2, h3']) | prependLinks(item.url) | safe }}
-        {% endif %}
     {% endif %}
 {% endfor %}

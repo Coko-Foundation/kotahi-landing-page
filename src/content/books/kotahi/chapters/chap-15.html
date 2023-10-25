@@ -1,34 +1,401 @@
 ---
-title: "Automated typesetting"
-class: "component-body  chapter "
+title: "Build a Submission Form"
+class: "component-body chapter"
 order: 15
 ---
 
       
-        <p class="">Kotahi
- has in-built production tools for producing HTML, PDF and XML (using 
-JATS). These tools take advantage of the single source publishing 
-approach, meaning the same source content can be used to produce each 
-output. Additionally, these outputs can be generated with the press of a
- button with no prior understanding of design tools or XML necessary.</p><figure><img src="/images/a637a290ffe5_medium.jpeg" alt="" data-fileid="635e20e4-1163-419e-bf8a-899465103d99"><figcaption id="15be91ab-49a7-4422-b8a3-cad4affc65fd" class="decoration">The automated workflow conversion showing how a single source can be converted into multiple outputs</figcaption></figure><h2>Benefits</h2><ol><li><p class=""><strong>Time and cost savings</strong>:
- By eliminating the need for manual formatting and layout adjustments, 
-documents can be prepared far faster for publication, saving costs and 
-allowing authors to focus on content rather than formatting. Authors see
- their work published quickly, and publishers maintain a more efficient 
-production schedule.</p></li><li><p class=""><strong>Consistency and quality</strong>:
- Predefined styles and templates ensure a consistent and polished look 
-across all publications. Human errors and inconsistencies are reduced.</p></li><li><p class=""><strong>Easy updates and revisions</strong>:
- Documents can be revised without having to manually redo production 
-steps, making it easier to keep publications up-to-date and accurate.</p></li><li><p class=""><strong>Scalability</strong>:
- Kotahi is an ideal solution for publishers looking to scale their 
-operations as large volumes of content can be handled without the costs 
-of manual typesetting and XML production while maintaining the same high
- levels of quality.</p></li><li><p class=""><strong>Customisation and adaptability</strong>:
- A great deal of flexibility in templates and styling enables the final 
-output to consistently adhere to the publisher’s branding, house style 
-and aesthetic.</p></li><li><p class=""><strong>Accessibility:</strong>
- Automated typesetting facilitates easy compliance with accessibility 
-standards, such as proper use of headings, alternative text for images, 
-and appropriate font sizes. This makes content accessible to a broader 
-audience, including people who require assistive technologies such as 
-screen readers.</p></li></ol><h2>Examples</h2><p class="">Automated parsing of citations:</p><p class="">[gif of anystyle in action]</p><p class="">Automated output of PDF</p><p class="">[gif of PDF being rendered]</p><p class="">Automated output to JATS:</p><p class="">[autmated rendering of JATS]</p>
+      
+      
+      
+      <p class="" data-ref="99b4813b-d694-4a0d-b698-d3ced19e8429" data-after-page="chapitre-ouverture" data-previous-break-after="page">
+        The submission form builder allows you to customize submission forms to
+        fit your workflow needs, whether ingesting metadata (from, for example,
+        preprint servers) or accepting direct submissions. While it may not seem
+        powerful at first glance, the form builder is actually a versatile tool
+        for configuring workflows.
+      </p>
+      <p class="" data-ref="7b8ed385-fd1a-4b8f-af59-ff96d50b1fa0">
+        The power of the form builder lies in its ability to streamline
+        gathering the metadata you need from authors. Forms can be carefully
+        designed to optimize completeness, accuracy and user experience during
+        submissions. For instance, you can craft forms that ensure authors
+        provide all required information in a clear and easy-to-follow format.
+      </p>
+      <p class="" data-ref="2a71e413-dae6-4765-be98-5262d23c9607">
+        In addition, the form builder lets you create different forms to support
+        various submission types and sources. A preprint ingestion form pulling
+        metadata may need only a few key fields, while a direct author
+        submission form for a micropublication format would require more
+        granular data, and a full journal submission form would possibly require
+        even more comprehensive details. The form logic allows you to customize
+        for each workflow.
+      </p>
+      <h2 id="comp-number-3ac08ac3-8f8f-41fd-a509-c8941871ad79_de333320-6df9-4543-9234-5816c7936cba" data-ref="836d0b17-5a23-4b2f-b37a-6a083ccacafe" data-id="comp-number-3ac08ac3-8f8f-41fd-a509-c8941871ad79_de333320-6df9-4543-9234-5816c7936cba" data-next-break-before="avoid">
+        The Form Builder and the Data Lifecycle
+      </h2>
+      <p class="" data-ref="37a3866a-f005-42fc-a731-e399abf790b9" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        The Kotahi form builder enables innovative and powerful configuration
+        options that can optimize the entire submission data lifecycle. The most
+        powerful of these features include:
+      </p>
+      <p class="" data-ref="6626bfcf-c7c3-455a-9920-894a3c71d5ff">
+        <strong data-ref="8ee2baa7-d8ff-48b4-b51a-92a6cad5d51e">Hide from reviewers</strong>
+        - Fields can be hidden from reviewers to control what metadata they see
+        during the review process. This allows optimizing the data profile for
+        review.
+      </p>
+      <p class="" data-ref="ef75310f-6963-4840-a179-a4a5961b0b7e">
+        <strong data-ref="58792fab-9d95-469f-ba0d-d8a8fdb76a87">Hide from authors</strong>
+        - Form fields can also be hidden from submitting authors, for example to
+        capture data like submission IDs without the author seeing it.
+      </p>
+      <p class="" data-ref="ff490df7-801a-4e17-be82-c205633fc2dd">
+        <strong data-ref="9d3a145a-994b-4216-9e57-612475768fbe">Include at publication</strong>
+        - You can configure which fields are shared or published, and which
+        remain internal only.
+      </p>
+      <p class="" data-ref="2e8fa4bf-69ec-48cc-9ed7-bd85c5b3149a">
+        These form builder concepts allow granular control over the submission
+        data workflow:
+      </p>
+      <ul data-ref="9bba5886-2699-4396-b0bc-66f04e457465">
+        <li data-ref="461def52-8862-49f3-a800-d43035b4f537">
+          <p class="" data-ref="c31d3bb9-8373-4a58-80eb-a666b7362a94">
+            What authors provide
+          </p>
+        </li>
+        <li data-ref="41e750c4-5fb4-4f9a-a880-f69baa681d4e">
+          <p class="" data-ref="38f08e85-09e0-4b32-b590-939820376aa5">
+            What reviewers see
+          </p>
+        </li>
+        <li data-ref="9995b6c1-1839-45de-b192-e673681d8ac4">
+          <p class="" data-ref="d13b5589-0c25-4360-a922-99414a1dee85">
+            What is made public
+          </p>
+        </li>
+      </ul>
+      <p class="" data-ref="406ff022-9980-49a7-ad0b-c9bfe0e05d88">
+        With strategic use of these capabilities, you can streamline submissions
+        for authors, tailor review data, and determine publishable metadata -
+        all from one form.
+      </p>
+      <p class="" data-ref="de15db5f-c700-453e-b305-92448d66f70e">
+        This flexibility and customizability within a single form builder
+        interface demonstrates why it is such a versatile submissions tool. You
+        can optimize the entire submission data lifecycle.
+      </p>
+      <h2 id="comp-number-3ac08ac3-8f8f-41fd-a509-c8941871ad79_9101b019-fce2-49ca-8e7c-51d1f033b3a7" data-ref="867bd551-ac84-4bdc-8dcb-ab944e884f8b" data-id="comp-number-3ac08ac3-8f8f-41fd-a509-c8941871ad79_9101b019-fce2-49ca-8e7c-51d1f033b3a7" data-next-break-before="avoid">
+        Getting Started
+      </h2>
+      <p class="" data-ref="50247fec-af3b-49a4-9ec4-e25a70f76da0" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        To access the submission form builder, use the left menu → Settings →
+        Forms. With some planning around your goals, the form builder allows you
+        to build submission forms that truly enhance your workflows. It may not
+        seem like a powerful tool initially, but the form builder offers
+        extensive ability to optimize and streamline submissions.
+      </p>
+      <figure data-ref="5c838540-1e2c-496b-8334-4140c9e73385">
+        <img src="/images/44123c648fa7_medium.png" alt="" data-fileid="520f6a27-5d0f-4c0c-9069-21326570fc09" data-ref="3f975daf-e325-45d2-aab0-dffd3d403b74">
+      </figure>
+      <p class="" data-ref="0f7d86e1-f245-4c66-9a82-96e1000ff1ce">
+        The submission form builder provides all the necessary tools to create
+        one or more submission forms. As mentioned above, Kotahi supports both
+        automated creation of submissions (e.g. by ingesting preprint data using
+        AI) and manual submission creation. Regardless of method, a submission
+        form is required to hold metadata for research objects. For automated
+        ingestion, fields can be auto-completed. For manual submission,
+        authors/researchers must fill in the form data themselves.
+      </p>
+      <p class="" data-ref="658380ed-176e-42ab-832b-083bb118c293">
+        In the image above you see a already-completed Submission Form Builder.
+        On the left you see a list of form elements, on the right is the
+        information about each element.
+      </p>
+      <h2 id="comp-number-3ac08ac3-8f8f-41fd-a509-c8941871ad79_ca4da314-ae1c-4c75-93bb-8cfc515b757b" data-ref="3c56af0c-ebcc-4796-b9da-97d6aad4ca02" data-id="comp-number-3ac08ac3-8f8f-41fd-a509-c8941871ad79_ca4da314-ae1c-4c75-93bb-8cfc515b757b" data-next-break-before="avoid">
+        Building a form
+      </h2>
+      <p class="" data-ref="4cad23d1-779c-4939-84e9-27c616fe5cb0" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        To start taking advantage of the submission form builder, I recommend
+        beginning to build a form for your particular use case. A benefit of
+        Kotahi is that you can easily do this in a new tenant without affecting
+        any existing workflows you have already configured.
+      </p>
+      <p class="" data-ref="401b09dc-a221-435f-b17b-436a69f4f940">
+        Some tips on getting started:
+      </p>
+      <ul data-ref="7e13f9b5-e246-4222-abde-0a30096305e8">
+        <li data-ref="dcc04d06-fdb2-4848-80d3-a4822dd7de60">
+          <p class="" data-ref="369fd2bf-3d04-405c-b1f0-8c3a26db502c">
+            Make a plan of the key metadata fields and submission information
+            you need authors to provide. Organize these into logical groups or
+            sections.
+          </p>
+        </li>
+        <li data-ref="358d792d-b78d-42c5-a9ab-72c626266cdf">
+          <p class="" data-ref="7a4a76ac-15a7-4e0c-9033-bae6b5617495">
+            Look at forms you currently use and think about areas that could be
+            improved or streamlined in Kotahi.
+          </p>
+        </li>
+        <li data-ref="a09a8d94-3833-4085-8ebc-0d8d619dcc34">
+          <p class="" data-ref="293b03f4-061e-4c50-9b0d-6605f7667a0f">
+            Start by building a simple prototype form in a test tenant. You can
+            iterate on it and add complexity over time.
+          </p>
+        </li>
+        <li data-ref="e9993344-d46c-4643-b694-a2617cc70f92">
+          <p class="" data-ref="c08b5a88-cf97-4c40-8483-38af1a652382">
+            Use Kotahi's flexible form widgets like descriptions and tooltips to
+            optimize the author experience.
+          </p>
+        </li>
+        <li data-ref="1168b513-e6d4-4f15-bd4b-9780e90f514f">
+          <p class="" data-ref="857ff7ee-b82a-4ddb-a7bf-95bc400a6b71">
+            Don't worry about getting it perfect right away - tinker and tweak
+            as you learn. The form builder makes it easy to enact changes.
+          </p>
+        </li>
+      </ul>
+      <p class="" data-ref="e72e5d08-2a03-4c1f-abb6-baf82cd0ad4c">
+        The key is to dive in and start building a form for your workflow.
+        Kotahi makes it low-risk to experiment and learn. Taking an iterative
+        approach allows you to progressively improve the form to best fit your
+        needs.
+      </p>
+      <h3 data-ref="546ccce4-4f54-40fa-b3ab-1bf954fef0a6" data-next-break-before="avoid">
+        Starting a new form
+      </h3>
+      <p class="" data-ref="2831f814-b52e-4c07-aa00-dac13dd660eb" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        Lets look at a new form and start breaking apart the interface. In a new
+        form you will see the following.
+      </p>
+      <figure data-ref="c1a5bd5c-7964-4190-b5fd-87b2cc665f4e">
+        <img src="/images/90ab2a613b44_medium.png" alt="" data-fileid="895a67ae-cf6b-4896-a1fd-2ea16b8076cb" data-ref="bb59c838-8db7-448c-be1e-151cb2ac28c0">
+      </figure>
+      <p class="" data-ref="e891b725-1d30-4bd8-a4b3-ae53c0a286cf">
+        On the left is the button to add a new field (form element), and on the
+        right is a basic description for your form. Fill out the information on
+        the right with placeholder or actual data (you can always change it
+        later) and click ‘Update Form’.
+      </p>
+      <p class="" data-ref="901adb8c-4d2d-4ab5-8a4f-b1e8c15e0524">
+        Now click ‘+Add Field’, you will see something like the following.
+      </p>
+      <figure data-ref="0e9ce025-8331-4d2c-8164-f805c71ff918">
+        <img src="/images/a6d2736b031e_medium.png" alt="" data-fileid="1a739962-061c-46a6-b782-c597e2f29693" data-ref="df309173-42e8-454f-8b1e-11287b5692b2">
+      </figure>
+      <p class="" data-ref="492024dc-20af-45b5-8e0a-5bef607f4fff">
+        On the left you see a placeholder list item, on the right you see a new
+        box titled ‘Field Properties’. The
+        <strong data-ref="ace1ab5b-de9b-4302-8bc6-9241ff12b81b">Fieldtype </strong>dropdown within this box enables you to choose what kind of form
+        element you want. Currently, the choices are:
+      </p>
+      <ol data-ref="787907cc-080a-4390-971f-0150b9128b08">
+        <li data-ref="361c723b-855b-45d7-bbc4-c332d00835c2" data-item-num="1">
+          <p class="" data-ref="e1215cba-e38e-441e-be91-39bc7243d724">
+            ManuscriptFile
+          </p>
+        </li>
+        <li data-ref="9886fc98-6620-4edb-a46e-a3b8f2d848b4" data-item-num="2">
+          <p class="" data-ref="512de6a8-6ddf-42db-819e-15e8d7308551">
+            SupplementaryFiles
+          </p>
+        </li>
+        <li data-ref="be53cc24-8cb0-4094-906d-3d280958dc76" data-item-num="3">
+          <p class="" data-ref="615f4eca-59e4-4629-b96b-1d8e3748ac51">
+            VisualAbstract
+          </p>
+        </li>
+        <li data-ref="86168ea1-e6d8-44b0-9364-5935cab179a7" data-item-num="4">
+          <p class="" data-ref="78b5f36e-2a43-45f8-b13f-62f07adb3980">
+            AuthorsInput
+          </p>
+        </li>
+        <li data-ref="40ef5a11-3c67-4aca-83eb-323a3cf226b2" data-item-num="5">
+          <p class="" data-ref="38c4c981-4665-4b5f-a070-44f0dd2c8233">
+            LinksInput
+          </p>
+        </li>
+        <li data-ref="5eec935a-6e37-442e-9b74-98ccb8adc5cd" data-item-num="6">
+          <p class="" data-ref="2dc26585-c011-44d9-9593-7ef35ddce013">
+            AbstractEditor
+          </p>
+        </li>
+        <li data-ref="ba761ca2-f58d-4010-8867-579695c0ed14" data-item-num="7">
+          <p class="" data-ref="aceffa04-be17-41ef-a453-ccaa07068adc">
+            TextField
+          </p>
+        </li>
+        <li data-ref="4aea4ac2-f74b-46e0-8c22-75972396d9c8" data-item-num="8">
+          <p class="" data-ref="1fec60b0-da28-426f-bb20-aed84e4f29a6">
+            CheckboxGroup
+          </p>
+        </li>
+        <li data-ref="8ccbdf43-78fd-47dc-abc0-f4996a6a58be" data-item-num="9">
+          <p class="" data-ref="eb19786f-369a-4fb6-9a12-d3c383cb3952">
+            Select
+          </p>
+        </li>
+        <li data-ref="f7483a01-145f-420d-8694-113f8d6c9a1c" data-item-num="10">
+          <p class="" data-ref="2e813e90-4325-4070-b2b4-126f3acc4b93">
+            RadioGroup
+          </p>
+        </li>
+      </ol>
+      <p class="" data-ref="c1d0eac4-b3b6-4183-ad35-281a7b567f28">
+        When you choose one of these types then the page will display options
+        for that element.
+      </p>
+      <h3 data-ref="cd35213e-d5c3-4d63-be3b-5776f8759f96" data-next-break-before="avoid">
+        Adding your first element
+      </h3>
+      <p class="" data-ref="0e9406c6-a89b-4649-b68a-68bc29379951" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        Starting with something simple, lets choose to create a Select element
+        (dropdown menu).
+      </p>
+      <figure data-ref="79f20450-edeb-4a2f-a0df-842c38404e74">
+        <img src="/images/42e4592b0c78_medium.png" alt="" data-fileid="ac767a51-00de-4f73-be04-bcba4fd8a1d8" data-ref="8a279392-d4a1-4d75-ac0f-d725d6c2e97c">
+      </figure>
+      <p class="" data-ref="10ac6cb8-2e6a-47ef-af14-6bc0d2fd6bd1">
+        Let’s look at each of these controls.
+      </p>
+      <ol data-ref="5a6d86bb-e21d-482e-8dd6-92a2f80f259c">
+        <li data-ref="ffcce4cc-6cac-4100-bcfd-425f169bc937" data-item-num="1">
+          <p class="" data-ref="aadb46d6-eaa6-4634-b7a2-2a293b4a27af">
+            <strong data-ref="307646fc-0706-42bd-b373-9197049a9c3f">Field type</strong>
+            - the type of element (‘Select’ in this case)
+          </p>
+        </li>
+        <li data-ref="f0c9c71f-e6a1-454d-a2a0-70795c7a8631" data-item-num="2">
+          <p class="" data-ref="44577d87-15b2-426b-9c58-0229c22d4bb5">
+            <strong data-ref="b5dafe16-bb73-4eec-8b98-a426a7401e10">Field title</strong>
+            - the name of your field as it will appear in the rendered
+            submission form
+          </p>
+        </li>
+        <li data-ref="a6fcdef4-4110-4579-8da5-1c345a725d6a" data-item-num="3">
+          <p class="" data-ref="c5737061-026f-4ea1-b679-682bbebdc95c">
+            <strong data-ref="f6dcabf4-0866-409b-953a-eb35b34cffbc">Name (internal field name)</strong>
+            - Name (internal field name) - This metadata identifier is important
+            for integrating the form data throughout your workflow. Use a format
+            like submission.yourFieldNameHere. For example,
+            submission.preprintServer if collecting the preprint server name.
+          </p>
+          <p class="" data-ref="a01977f2-cf8d-46a6-9285-9b586fc06274">
+            The submission prefix carries the field through to other processes
+            like generating JATS XML, publishing with the Kotahi CMS, or sending
+            data to external systems.
+          </p>
+          <p class="" data-ref="07ac8d96-0080-4115-b49f-1f0b76559773">
+            With some planning on field names, you can efficiently pull form
+            data to where you need it later. See the documentation for more on
+            how naming conventions enable workflows. The key is to think ahead
+            on how you want to utilize the information collected in the form.
+          </p>
+        </li>
+        <li data-ref="32adba77-6f88-4e76-b309-90021cdaa17c" data-item-num="4">
+          <p class="" data-ref="ca2149d7-2853-4b56-a9b6-31fb8c5f57da">
+            <strong data-ref="79efd73e-5155-4014-bb4b-4ba19da97153">Field placeholder</strong>
+            - prompt the user through the user of informative text that is
+            visible in the form field text editor.
+          </p>
+        </li>
+        <li data-ref="107e1578-73f2-486b-b0d6-842a685e1bdc" data-item-num="5">
+          <p class="" data-ref="19b27bf7-ba50-43fb-b543-715fac2b250e">
+            <strong data-ref="a7287271-ee14-49cc-8af3-2dadfed1b4a9">Field description</strong>
+            - a full text explanation (if required). This description is
+            displayed below the field when submitting.
+          </p>
+        </li>
+        <li data-ref="3ded1f1e-3891-451f-b1ee-003806590e98" data-item-num="6">
+          <p class="" data-ref="98354dcb-a554-4d0d-b5d1-6fdecabb50b8">
+            <strong data-ref="146b9bb5-1f1e-4fcf-a448-d3ae64cc2e33">Field options</strong>
+            - allows additional configuration specific to each element type
+            added to the form. For a Select input type, Field options let you
+            build the list of items available for users to select from in the
+            dropdown menu.
+          </p>
+          <p class="" data-ref="21ed37fb-72cb-4ce2-b118-8cb562c644bf">
+            To create the select options first click ‘add another option’. You
+            can now add one option per line in the format of "label|value". The
+            label is what users see in the dropdown, while the value is the
+            internal metadata identifier that will be saved when an option is
+            selected.
+          </p>
+          <p class="" data-ref="6da82e55-2ff8-4902-b20c-ec4b9eab33f6">
+            For example you could have:
+          </p>
+          <p class="" data-ref="4d90da25-768a-40f4-a83b-e9ac4102f5db">
+            Preprint Server A | preprintServerA
+          </p>
+          <p class="" data-ref="3dcf5223-ef6b-430a-86d5-6408a81cd23e">
+            Preprint Server B | preprintServerB
+          </p>
+          <p class="" data-ref="5d8a4b41-3dab-48e8-b1f1-497cb476d44e">
+            This clearly labels the select options for users, while saving
+            standardized values for the backend. You can also choose a color for
+            the section if required.
+          </p>
+          <p class="" data-ref="522b413e-3c79-4d08-8f5e-5fa6f1e2df3e">
+            Once the options are defined this way in Field options, they will
+            populate the select dropdown. When users make a selection, the
+            corresponding value will be captured as the submission data.
+          </p>
+          <p class="" data-ref="b9eba1b5-b281-49ac-859d-20c3a38c0a27">
+            Using Field options allows tailoring the Select input type with
+            customized dropdowns that fit your metadata needs.
+          </p>
+        </li>
+        <li data-ref="54b8836e-2c44-43ee-84cc-02d060eda049" data-item-num="7">
+          <p class="" data-ref="d9de691c-8188-49d0-8d0b-d61cd95505fc">
+            <strong data-ref="0550f3f0-cfbb-4acd-a545-f436da47a54e">Short title (optional — used in concise listings)</strong>
+          </p>
+        </li>
+        <li data-ref="33cf576d-da2f-4594-9505-ad80b798c75c" data-item-num="8">
+          <p class="" data-ref="cb4662c7-d78b-4cd1-8572-6898549bc4d9">
+            <strong data-ref="7b7a6945-62b6-441e-bd72-eba0dd0f5a18">Validation options</strong>
+            - you can choose ‘Required’ if you wish this to be a required field.
+          </p>
+        </li>
+        <li data-ref="00fa8c5c-742b-49eb-a8f6-86d14c5d11a9" data-item-num="9">
+          <p class="" data-ref="49dddace-c94f-44a8-a123-c6e6b5d84779">
+            <strong data-ref="5380cffa-f78b-4514-836f-ecfd4260ccd3">Hide from reviewers?</strong>
+            - here you can specify if the reviewers should this data on the
+            Review page. In this way, you can use the form builder to determine
+            the data profile of the research object which is visible for review.
+          </p>
+        </li>
+        <li data-ref="f4b47973-f4fa-495e-981d-736d13996702" data-item-num="10">
+          <p class="" data-ref="a959cc72-c482-4b6e-81ce-7d25958b831f">
+            <strong data-ref="f2a16f5a-4984-4c60-a454-053c817524ac">Hide from authors?</strong>
+            - you can decide if the field will be visible to the submitting
+            author (if applicable).
+          </p>
+        </li>
+        <li data-ref="e7030ce8-9be5-47ab-b7a7-e0ecc3142d85" data-item-num="11">
+          <p class="" data-ref="506afea4-f474-4ba7-bc73-74ba67b4e548">
+            <strong data-ref="c1fadc60-fb43-4fa7-9fd7-171f1558cfca">Include when sharing or publishing?</strong>
+            - Kotahi supports selective publishing and this option enables you
+            to determine the data you will share at publish time.
+          </p>
+        </li>
+      </ol>
+      <p class="" data-ref="15295370-a6a9-4b4b-8feb-dd16dec7f87f">
+        Once you have completed all items press ‘Update Field’ and this will be
+        recorded. You can now add more form elements and build up your
+        submission form. See the documentation on each element.
+      </p>
+      <h3 data-ref="bb2411ac-f05b-4bd0-a8f9-5da04f2a472e" data-next-break-before="avoid">
+        Support for Multiple Submission Forms
+      </h3>
+      <p class="" data-ref="bf51be06-0d60-4ef8-bc43-7e2fd70195f6" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        Currently, you can create multiple submission forms but only a single
+        form can be selected for use. Only the ‘<strong data-ref="2605b539-ec2c-43ee-a90d-6c312ee67fbb">Form purpose identifier’</strong>
+        field populated with ‘submit’ will be available to authors.
+      </p>
+      <figure data-ref="a31cff71-0f6d-4398-8ec8-42841066e927">
+        <img src="/images/33d46cc9cd1e_medium.png" alt="" data-fileid="36a68a8c-1caa-4bad-99db-4364677dc92e" data-ref="6b5d8c6c-8bd5-4358-9cc6-b3fd30cd32f5">
+      </figure>
+    

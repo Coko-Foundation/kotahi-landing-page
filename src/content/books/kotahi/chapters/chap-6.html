@@ -1,70 +1,101 @@
 ---
-title: "Core workflows"
-class: "component-body  chapter "
+title: "What Can Kotahi Publish?"
+class: "component-body chapter"
 order: 6
 ---
 
       
-        <p class="">The
- workflow for submission, peer review, and publishing can look very 
-different depending on the publishing culture. Kotahi supports multiple 
-different workflows by design, but can be easily configured to support 
-two core workflows:</p><ol><li><p class=""><strong>Traditional journal publishing workflow</strong> (<code>aperture</code> instance archetype)</p></li><li><p class=""><strong>Preprint review/Publish, Review, Curate (PRC) workflow</strong> (<code>colab</code> instance archetype)</p></li></ol><p class="">Defining
- these two core workflows enables a developer to install Kotahi and 
-select a workflow configuration (instance archetype) that best supports a
- group/organisation’s intended workflow.</p><p class="">Utilising
- a core workflow serves as a foundational configuration where components
- such as the submission form structure, preprint import query, or 
-publishing endpoint can still be modified as required.</p><h3>Traditional journal publishing workflow</h3><p class="">Kotahi
- supports an end-to-end traditional journal publishing workflow in which
- the author submits and editors triage, with support for multiple peer 
-review cycles and publishing to Crossref and other endpoints, including 
-export to PDF and JATS.&nbsp;</p><ol><li><p class="">Author creates new submission&nbsp;</p></li><li><p class="">Author completes submission data requirements&nbsp;</p></li><li><p class="">Admin checks submission&nbsp;</p><ol><li><p class="">Admin may reject the article (feedback to author)&nbsp;</p></li><li><p class="">Admin corresponds with Author if necessary for changes&nbsp;</p></li><li><p class="">Author optionally amends submission and resubmits&nbsp;</p></li></ol></li><li><p class="">Admin passes submission to the Editor in Chief (EiC)&nbsp;</p></li><li><p class="">EiC selects Handling Editor (HE)&nbsp;</p></li><li><p class="">HE invites reviewers&nbsp;</p></li><li><p class="">Reviewers write reviews&nbsp;</p></li><li><p class="">HE evaluates reviews&nbsp;</p><ol><li><p class="">HE provides feedback to Author&nbsp;</p></li><li><p class="">Author might amend submission and resubmit</p></li><li><p class="">Another Review round might be initiated (go to 6)&nbsp;</p></li></ol></li><li><p class="">HE passes submission to EiC for final check&nbsp;</p></li><li><p class="">EiC confirms publication&nbsp;</p></li><li><p class="">EiC or HE can then publish the content</p></li></ol><figure><img src="/images/17a1ef1b7e43_medium.jpeg" alt="" data-fileid="10b84f0f-60d2-4394-8592-6a31bbc4386e"><figcaption id="77e4e754-ffed-4f1c-8d20-1997d8f33f8f" class="decoration">Traditional journal publishing workflow (<code>aperture</code> instance archetype).</figcaption></figure><h3>Preprint Review/Publish, Review, Curate (PRC) Workflow</h3><p class="">The
- ‘publish, review, curate’ model of publishing (PRC) is a process that 
-has emerged in recent years as a way to manage the increasing volume of 
-online content, particularly in academic and scientific fields.</p><p class="">In
- this model, the first step is Publishing, which involves making 
-research or other content available online through a variety of 
-channels, most commonly institutional repositories and preprint servers.
- The next step is Review, where the content is evaluated by peers in the
- same field, often through anonymous peer review handled by one or more 
-editors. Finally, Curate involves organising or selecting the content 
-for promotion and highlighting, sometimes with a statement summarising 
-the reviewers’ assessment of the paper or the editor’s or curator’s 
-reasons for endorsing the work. The increased amount of publicly 
-available material with the PRC workflow means it is more 
-straightforward (as less secrecy is involved), and there are more 
-opportunities to publish artefacts from the whole process, including the
- reviews and assessments, as objects in their own right.</p><p class="">Kotahi
- supports this model through an end-to-end workflow that broadly 
-encompasses elements such as importing manuscripts from a preprint 
-server, editor triage, customisable submission, review and evaluation 
-forms, and publishing endpoints.&nbsp;</p><p class="">The 
-following example is based on Biophysics Colab’s implementation of the 
-PRC model, where they use a mixture of author submissions and 
-submissions suggested by AI or from the latest research posted on 
-bioRxiv (a preprint server focusing on biology)</p><ol><li><p class="">Admin/automated import of preprints from bioRxiv / Author creates new submission</p></li><li><p class="">Curator selects preprints for review&nbsp;</p></li><li><p class="">Curator assigns Handling Editor (HE) to selected preprint</p></li><li><p class="">HE selects Reviewers&nbsp;</p><p class="">HE invites Reviewers&nbsp;</p><ol><li><p class="">Selects the type of peer review (shared vs blind)</p></li></ol></li><li><p class="">Reviewer completes a review form&nbsp;</p></li><li><p class="">Reviewer submits review&nbsp;</p></li><li><p class="">HE collates all reviews for sharing with Author</p><ol><li><p class="">HE applies shared review settings (e.g. share ‘anonymously’)&nbsp;</p></li></ol></li><li><p class="">HE shares review with Author&nbsp;</p></li><li><p class="">Author reads reviews or review summary</p></li><li><p class="">Author submits response and a new manuscript version</p></li><li><p class="">HE initiates second round of review&nbsp;</p></li><li><p class="">(go to step 5)&nbsp;</p></li><li><p class="">Curator/HE publishes</p></li></ol><figure><img src="/images/b0cf44178216_medium.png" alt="" data-fileid="1f9118bc-f0f4-4d91-8409-44be636389f3"><figcaption id="c3a84edb-8197-4b53-b319-19cea20d983d" class="decoration">Preprint review/PRC workflow (<code>colab</code> instance archetype).</figcaption></figure><h3>Kotahi also supports some other preprint workflows ‘out of the box’</h3><p class="">Kotahi
- comes with some preset configuration templates to support specific 
-workflows. Each of these can also be further configured.</p><h3><code>elife</code> workflow</h3><p class="">eLife,
- an open-access publisher and innovator, uses a single submission form 
-to capture and publish metadata, peer reviews and/or evaluation reports.
- Their submission and peer review processes are currently managed using a
- separate system. This is the right choice if your team is not required 
-to manage an end-to-end workflow, and you need a lightweight solution 
-that’s easy to use for publishing reviews and related content through 
-multiple channels.&nbsp;</p><figure><img src="/images/1646940ad073_medium.jpeg" alt="" data-fileid="f6496faf-b0b4-4832-a9dd-40316fe57946"><figcaption id="b693ad95-35ee-482c-aef8-0ccff9df1ad8" class="decoration"></figcaption></figure><h3><code>ncrc</code> workflow</h3><p class="">The
- Novel Coronavirus Research Compendium, a publicly available resource 
-from Johns Hopkins Bloomberg School of Public Health, US, that rapidly 
-curates and reviews emerging scientific evidence about SARS-CoV-2 and 
-COVID-19, uses Kotahi for writing and administering their review 
-content. To aid their workflow, Kotahi imports newly posted manuscripts 
-from a preprint server, categorises them to a set number of research 
-fields, and allows the team to quickly triage papers suitable for 
-review. The workflow uses a single submission form to capture and 
-publish metadata, peer reviews and/or evaluation reports to an endpoint.
- This configuration makes use of a Manuscripts table, where there is an 
-overview of all objects in the system, with specific features to support
- the triage process.&nbsp;</p><p class="">This is the right 
-choice if your team is not required to manage a submissions workflow but
- wants an end-to-end workflow that is lightweight, open and easy to 
-use.&nbsp;</p><figure><img src="/images/1fed738cd2fe_medium.jpeg" alt="" data-fileid="6970e46d-69d7-44f1-9774-caf8851fffb8"><figcaption id="6d3749ef-23fa-4705-b8d7-85c4b79b7249" class="decoration"></figcaption></figure>
+      
+      
+      
+      <p class="" data-ref="c6a5ceec-c3d6-4274-b402-b785664fcddc" data-after-page="chapitre-ouverture" data-previous-break-after="page">
+        Kotahi is highly configurable and can publish a wide variety of research
+        outputs.Here are some of the main options:
+      </p>
+      <h2 id="comp-number-4a939009-782d-4054-8b95-71bf86487d1d_ac3ecc2d-fafc-4742-91cb-179123394eb2" data-ref="ab04f3d5-fa31-4fe8-951b-21b7d66eb8bb" data-id="comp-number-4a939009-782d-4054-8b95-71bf86487d1d_ac3ecc2d-fafc-4742-91cb-179123394eb2" data-next-break-before="avoid">
+        Types of Content
+      </h2>
+      <ul data-ref="bddb7497-1d0a-4317-8200-086b4a11004e" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        <li data-ref="e1946d7f-fd83-4b51-93e5-7d82a32ef6de">
+          <p class="" data-ref="e28c28a8-9d2c-40ce-a653-3c604b185d3d">
+            <strong data-ref="8eec3bc4-c348-428b-8ce5-892a71325fc2">Evaluations</strong>
+            - Review content and decision summaries from the peer review
+            process. This could include full verbatim reviews or edited
+            excerpts.
+          </p>
+        </li>
+        <li data-ref="d07fc6a6-4de1-4126-90e4-5768ae8a7146">
+          <p class="" data-ref="a7c80237-810c-42d6-b0e9-8696e7a82da7">
+            <strong data-ref="045d3d79-049e-43ed-b9ef-2558ff5f6ba4">Data</strong>
+            - Datasets, metadata, code, multimedia, and other supplementary
+            files.
+          </p>
+        </li>
+        <li data-ref="f0fdbbec-369e-4b24-ab66-38d42cafbd78">
+          <p class="" data-ref="106bc48c-769e-4ed2-9caf-ad7899eca4a5">
+            <strong data-ref="440ca105-6550-45ce-9b75-6cfebeea247a">Manuscripts</strong>
+            - Preprints, journal articles, conference papers, micropublications,
+            and other scholarly documents.
+          </p>
+        </li>
+      </ul>
+      <figure data-ref="7f41a153-24ba-4bfa-aca5-770cde9e834f">
+        <img src="/images/73adabf61ed7_medium.png" alt="" data-fileid="bf2276c9-4a04-4762-b4c1-8a7bf2299eea" data-ref="422b5c31-148c-489f-a3b0-6761584ecf13">
+      </figure>
+      <h2 id="comp-number-4a939009-782d-4054-8b95-71bf86487d1d_9f9be853-1cb6-48a4-81f1-c121766b8511" data-ref="ed019688-b412-4684-80da-724908f684f8" data-id="comp-number-4a939009-782d-4054-8b95-71bf86487d1d_9f9be853-1cb6-48a4-81f1-c121766b8511" data-next-break-before="avoid">
+        Publishing Destinations
+      </h2>
+      <ul data-ref="d4871959-21fc-42af-a8a6-32f142cd23fa" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        <li data-ref="3147b1f0-21e1-4453-90db-90acab4e1c5c">
+          <p class="" data-ref="32987bfb-d64c-4db0-8bf9-f99a474cdbe1">
+            <strong data-ref="91831474-bb66-4569-aa7f-f6a5b4459945">Internal CMS</strong>
+            - Kotahi has a built-in content management system (CMS) to display
+            content. The CMS is customizable to fit your needs.
+          </p>
+        </li>
+        <li data-ref="d022e5bc-6aa3-4a38-a95a-90c2e5c4cf47">
+          <p class="" data-ref="5a220222-8c9b-45b5-a924-fdd1284eac01">
+            <strong data-ref="1e169d9c-6381-4bf5-93d9-46a365d0a174">External endpoints</strong>
+            - Kotahi can publish to any external endpoint or system provided it
+            can receive the data. This includes institutional repositories,
+            preprint servers, journals, archives, social media, and more.
+          </p>
+        </li>
+        <li data-ref="66198eb5-035c-4fa7-bbcf-a5838ff33faa">
+          <p class="" data-ref="d3a8a25d-4965-4c50-96fc-c17e64c02963">
+            <strong data-ref="49b4d8b4-e55a-4571-b3b6-80b978725201">Multiple targets</strong>
+            - Content can be published to the internal CMS, external endpoints,
+            or both simultaneously.
+          </p>
+        </li>
+      </ul>
+      <h2 id="comp-number-4a939009-782d-4054-8b95-71bf86487d1d_a94141e6-cd6c-4527-9323-fbc16e9f5c94" data-ref="ae4a1a59-7dd2-4f59-b235-e193f3b6158f" data-id="comp-number-4a939009-782d-4054-8b95-71bf86487d1d_a94141e6-cd6c-4527-9323-fbc16e9f5c94" data-next-break-before="avoid">
+        Configuration Options
+      </h2>
+      <p class="" data-ref="fab1aba2-c47a-4bf5-b2e3-478f789c06e8" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        Kotahi allows you to flexibly configure publishing in various ways:
+      </p>
+      <ul data-ref="6222c696-c03b-4be3-9be7-6b00ef946c84">
+        <li data-ref="eb49a730-28dc-4687-8796-8a30dfd3e158">
+          <p class="" data-ref="542a899e-867b-4694-be56-7f212c7af2d1">
+            Publish any combination of evaluations, data, and manuscripts or
+            none at all.
+          </p>
+        </li>
+        <li data-ref="760bac88-43ff-4b25-9125-1840192e5b59">
+          <p class="" data-ref="6788d23c-27c1-44fc-ad09-b1b8e75d9e57">
+            Publish to single or multiple endpoints.
+          </p>
+        </li>
+        <li data-ref="0ed911eb-4b65-4948-8884-b3808fcd3ddd">
+          <p class="" data-ref="71680c29-8c6c-4e87-904b-9bb02e343344">
+            Customize metadata, identifiers, licenses, formatting, layouts, and
+            more.
+          </p>
+        </li>
+      </ul>
+      <p class="" data-ref="98a3d199-8fa5-48c6-a770-581446fc7c9f">
+        In summary, Kotahi enables you to publish virtually any scholarly
+        content anywhere through a highly configurable system.
+      </p>
+    

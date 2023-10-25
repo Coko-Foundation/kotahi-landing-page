@@ -1,40 +1,90 @@
 ---
-title: "Drag-and-drop submission customisation"
-class: "component-body  chapter "
+title: "Architecture"
+class: "component-body chapter"
 order: 9
 ---
 
       
-        <p class="">Kotahi leverages a drag-and-drop form builder to customise the submission process.</p><p class="">By
- providing a flexible and user-friendly interface to create and manage 
-forms, the Kotahi submission form builder empowers users to tailor the 
-submission process according to their specific needs and workflows. 
-Journal staff can develop submission forms without the help of a 
-developer.</p><p class="">This approach has several key advantages:</p><ol><li><p class=""><strong>Flexibility</strong>:
- the Kotahi Submission Form Builder allows users to create custom forms 
-with various input fields, checkboxes, radio buttons, dropdowns, and 
-other elements to capture the required information from authors during 
-the submission process. This flexibility enables organisations to adapt 
-the submission process to their unique requirements and workflows.</p></li><li><p class=""><strong>Streamlined process:</strong>
- By customising the submission process using the form builder, 
-organisations can create forms that focus on gathering only the 
-necessary information, reducing the complexity and time required for 
-authors to complete submissions.</p></li><li><p class=""><strong>Improved data quality</strong>:
- Custom forms can be designed to include data validation and mandatory 
-fields, ensuring that authors provide accurate and complete information 
-during the submission process. This improves the overall data quality 
-and makes the subsequent review and publishing stages more efficient.</p></li><li><p class=""><strong>Better user experience</strong>:
- The form builder allows organisations to design user-friendly forms, 
-making the submission process more accessible and intuitive for authors.
- This can lead to increased submission rates and improved user 
-satisfaction.</p></li><li><p class=""><strong>Easy updates</strong>:
- The form builder makes it easy for users to modify forms as 
-requirements or workflows change. This ensures that the submission 
-process remains up-to-date and aligned with the organisation's needs 
-without requiring significant development effort.</p></li></ol><p class="">The
- Kotahi Submisison Form Builder offers a powerful way to customise the 
-submission process. The following are some examples of the Kotahi 
-Submission Form Builder in action:</p><p class="">Journal 
-Administrators can access the Submission Form Builder to create or 
-modify existing submission forms as required. Easily select and add a 
-new form field type from a list of options.</p><p class="">[gif]</p><p class="">Use advanced settings to specify validation, visibility and publishing outputs.</p><p class="">[gif]</p>
+      
+      
+      
+      <p class="" data-ref="1afa6935-1a0e-4fd3-98bc-fb2e419556b8" data-after-page="chapitre-ouverture" data-previous-break-after="page">
+        Kotahi has a number of screens or pages connected together that allow
+        for amazing versatility of workflows. From a very highlevel the
+        interconnected ‘spaces’ or pages look like the following.
+      </p>
+      <figure data-ref="f344d728-1344-411e-99bf-71f03d467e28">
+        <img src="/images/59fbb3714b25_medium.png" alt="" data-fileid="d0076f5f-fd72-4db2-b93b-40cc88152828" data-ref="53fbe82b-4911-45e3-a3ea-3ded7e83f690">
+      </figure>
+      <p class="" data-ref="c23b173e-ec29-407e-8f9a-95595a224fe0">
+        Each of these is convered in detail in this documentation. Here is a
+        brief overview:
+      </p>
+      <ol data-ref="78c95872-45cd-4fa9-83eb-b21c1cb2cd99">
+        <li data-ref="db7c063d-ac56-4c8b-8638-20cb780cd0e8" data-item-num="1">
+          <p class="" data-ref="b727972a-9955-482d-9bd5-6e33add28c07">
+            <strong data-ref="ecbd7cd4-04e9-40e4-b3e1-0b0d3a79ff95">Dashboard</strong>
+            - The starting page for most users where new submissions are created
+            and associated research objects accessed.
+          </p>
+        </li>
+        <li data-ref="62bf7450-f86c-47c4-a82c-ea0105b3ab38" data-item-num="2">
+          <p class="" data-ref="e54d1186-fb02-4889-91eb-1142eae2fd28">
+            <strong data-ref="4057d05a-797a-4c2c-99da-c8e45f245635">Submission Page</strong>
+            - Where metadata and files for new submissions are provided.
+          </p>
+        </li>
+        <li data-ref="5c0b9be2-05dd-47a6-81b8-4c125f562bb1" data-item-num="3">
+          <p class="" data-ref="0cc91886-747d-4226-ad1a-c93e6e6f3e6c">
+            <strong data-ref="5f8b4cd8-396c-4a18-b599-71ceb21c1f90">Manuscripts Page</strong>
+            - A configurable listing of all research objects in the system.
+            Access controls can be customized based on workflow needs.
+          </p>
+        </li>
+        <li data-ref="67385dcc-25ce-475f-9b31-97802f4f4ccc" data-item-num="4">
+          <p class="" data-ref="28a945a5-a520-424f-bc1e-47588d82042f">
+            <strong data-ref="29322b14-fd6e-47b6-b4d9-f8a0c76a4396">Control Page</strong>
+            - Where review cycles, tasks, and decisions are coordinated. Access
+            can be limited or open depending on hierarchy preferences.
+          </p>
+        </li>
+        <li data-ref="c377c040-9595-4e44-ad64-586af2610879" data-item-num="5">
+          <p class="" data-ref="45f9148f-0fe7-402c-a615-509d2353292a">
+            <strong data-ref="3745a0f8-880d-4481-aadf-62891866046a">Review Page</strong>
+            - The interface for reviewers to provide feedback on submissions.
+          </p>
+        </li>
+        <li data-ref="0b3e7bf6-9b4e-4fa2-ac7b-dd4dba449d1c" data-item-num="6">
+          <p class="" data-ref="22abb7f9-1baa-4001-ba41-a1d5680b8611">
+            <strong data-ref="9240665f-2b0d-4d5e-888c-83b1ec42f91b">Production Page</strong>
+            - Enables output of publication-ready files like PDFs and author
+            proofing.
+          </p>
+        </li>
+        <li data-ref="b12cfe8d-af68-4baa-b4f2-8e8b44f0694c" data-item-num="7">
+          <p class="" data-ref="2d31efcb-9a39-4cb3-81fc-de5bc3a33358">
+            <strong data-ref="110950d7-7342-4ddd-88f6-a54d238d0dd9">Settings</strong>
+            - Configuration options for the platform.
+          </p>
+        </li>
+        <li data-ref="3297724f-6b02-46a4-b79e-dc8d9f45bb68" data-item-num="8">
+          <p class="" data-ref="3cb4561c-f1b7-4e32-b35c-7903397e6719">
+            <strong data-ref="a45d3822-dfff-42a3-a0f5-e58455a08747">CMS</strong>
+            - Controls for customizing public-facing pages along with published
+            content endpoints.
+          </p>
+        </li>
+      </ol>
+      <p class="" data-ref="d9007092-1873-48bf-97e6-38dfde3b0be3">
+        To get started with Kotahi, focus on learning the Dashboard, Manuscripts
+        Page, and Control Page.
+      </p>
+      <figure data-ref="53335b30-979d-4ee5-8d38-8e8f9e20023d">
+        <img src="/images/951f32a32a96_medium.png" alt="" data-fileid="850ae907-f70c-4102-8a52-b756464df5b3" data-ref="8146a472-9c58-4098-9611-692f3d73c0ed">
+      </figure>
+      <p class="" data-ref="3b262f8b-8f6e-4525-95fd-6df6ee1419e6">
+        These spaces enable most core workflows and provide a general
+        understanding of Kotahi's capabilities. The modular architecture allows
+        flexible arrangement of screens to meet a wide variety of use cases.
+      </p>
+    

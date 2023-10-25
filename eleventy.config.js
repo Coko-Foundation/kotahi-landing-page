@@ -29,17 +29,23 @@ module.exports = function(eleventyConfig) {
   //lightningcss
   eleventyConfig.addPlugin(lightningCSS);
 
-
   eleventyConfig.addFilter("prependLinks", function(value, prepend) {
     let regex = /<a href="/g;
     return value.replace(regex, `<a href="${prepend}`);
   });
 
+  eleventyConfig.addCollection("book", function(collectionApi) {
+    return collectionApi
+
+      .getFilteredByGlob("./src/content*/books/kotahi/chapters/*.html")
+      .sort(function(a, b) {
+        return a.data.order - b.data.order;
+      });
+  });
+
   eleventyConfig.addCollection("sortedByOrder", function(collectionApi) {
     return collectionApi.getAll().sort((a, b) => {
-      const numA = parseInt(a.data.order);
-      const numB = parseInt(b.data.order);
-      return numA - numB;
+      return Number(a.order) - Number(b.order);
     });
   });
 
@@ -48,7 +54,7 @@ module.exports = function(eleventyConfig) {
   });
   eleventyConfig.addCollection("featuresTable", function(collectionApi) {
     return collectionApi.getFilteredByGlob(
-      "./src/content/features/featureList.md"
+      "./src/content/features/featureList.md",
     );
   });
 
@@ -114,7 +120,9 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.setLibrary("md", markdownLib);
 
   eleventyConfig.addFilter("markdownify", (value) => markdownLib.render(value));
-  eleventyConfig.addFilter("markdownifyInline", (value) => markdownLib.renderInline(value));
+  eleventyConfig.addFilter("markdownifyInline", (value) =>
+    markdownLib.renderInline(value),
+  );
 
   eleventyConfig.addFilter("showAvailableMeta", function(value) {
     return propertiesToArray(value);
