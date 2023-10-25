@@ -271,6 +271,7 @@ button:hover span.label {
   height: 100%;
   position: static;
   padding: 0;
+
   padding-right: 4ch;
   padding-left: 2ch;
   margin: 0;
@@ -432,4 +433,18 @@ button:hover span.label {
 
 .book-index .coverbook {
   display: none;
+
+
+}
+
+
+.book-single, .book-index {
+  & footer {
+    background: white;
+    color: var(--color-secondary);
+    padding-top: 1em;
+    overflow:hidden;
+    font-size: .7em;
+    bottom: 0;
+  }
 }
