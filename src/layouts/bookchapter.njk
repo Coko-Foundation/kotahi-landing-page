@@ -15,7 +15,9 @@
         <article class="content">
             {# {% include "./modules/nextprev.njk" %} #}
             <header>
+                    {% if order != 0 %}
                 <p class="chap-number">{{ order }}</p>
+{% endif %}
                 <h1>{{ title }}</h1>
             </header>
             <section class="chap-content">
