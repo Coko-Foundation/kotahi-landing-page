@@ -1,5 +1,5 @@
 ---
-title: "Configuration"
+title: "Building Tasks Templates"
 class: "component-body chapter"
 order: 18
 ---
@@ -8,414 +8,164 @@ order: 18
       
       
       
-      <p class="" data-ref="b3e3e6a5-c989-4ff2-a4ad-cfef5706e7a6" data-after-page="chapitre-ouverture" data-previous-break-after="page">
-        This page shows general settings for configuring many aspects of Kotahi.
-        To access this page choose Settings→Configuration.
+      <p class="" data-ref="ef253694-56ca-4919-88e5-05fffd41bd4d" data-after-page="chapitre-ouverture" data-previous-break-after="page">
+        The task configuration in Kotahi is an extremely powerful yet often
+        underestimated feature. Defining tasks is not just a todo list but
+        rather it is where you can further optimize and customize your editorial
+        and publishing workflows.
       </p>
-      <figure data-ref="8cdc52ca-0f10-46a1-a67f-40fb5135fe3a">
-        <img src="/images/52496020e984_medium.png" alt="" data-fileid="3e064a1f-cb1e-4cd0-a89a-c9eb584a5e91" data-ref="60283d12-ff93-4db5-b4e8-57b6e97a1c09">
+      <p class="" data-ref="cb5d97f9-8beb-4f95-99e5-b8e7bc5f3e5f">
+        In ‘Settings→Tasks’ you can set up a template for tasks that will be
+        inherited by all research objects submitted.
+      </p>
+      <figure data-ref="18e24394-56d4-4a8a-b99d-4f4eda1e6c49">
+        <img src="/images/c6eeec203d2b_medium.png" alt="" data-fileid="91afa1f2-c7f9-4f33-bb4c-62a3f37d2428" data-ref="d469d4ee-2de3-4ada-b7ac-25478e42052d">
       </figure>
-      <p class="" data-ref="de54d5d1-f8f4-4129-847f-743ebd64d63a">
-        There is a lot here! Lets go through the controls one by one, top to
-        bottom. This will be a long story as there is soe context that we need
-        to give for some of the items.
+      <p class="" data-ref="ded14cab-95ee-4f4e-be31-b2a35f77fc11">
+        Strategic task configuration unlocks benefits like:
       </p>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_dacbe4b7-90d1-4c01-87f1-b1285c1fac00" data-ref="a654ae58-9ad7-4f42-926d-a02ea972f938" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_dacbe4b7-90d1-4c01-87f1-b1285c1fac00" data-next-break-before="avoid">
-        Instance Type
+      <ul data-ref="85c050d4-1fec-47da-98dd-4ad7f0308f9b">
+        <li data-ref="a223d427-e75f-491e-8678-9e40d00b4674">
+          <p class="" data-ref="e5722011-84a1-4306-96b6-c532b4c83435">
+            Mapping out clear step-by-step workflows for different types of
+            research objects
+          </p>
+        </li>
+        <li data-ref="17acbe79-a30b-4dc6-9894-01e761008560">
+          <p class="" data-ref="2f968a68-5703-471c-b1d8-bfabc610d02f">
+            Automatically prompting editors/curators, reviewers and authors to
+            complete important actions
+          </p>
+        </li>
+        <li data-ref="612d6ce9-6d75-4a1f-99e7-eec54b8ab00a">
+          <p class="" data-ref="828e2b9b-b3dd-421f-b1c2-bbd07de84b59">
+            Improving transparency by providing visibility into workflow status
+          </p>
+        </li>
+        <li data-ref="7bd689d1-af37-4fe5-822b-67c72d90b26e">
+          <p class="" data-ref="871cb5a1-66d0-41e5-98fd-3c533719727f">
+            Identifying workflow bottlenecks
+          </p>
+        </li>
+        <li data-ref="19c18841-8b88-4e3b-91cd-85d5daf11d01">
+          <p class="" data-ref="1ccf1bf2-f00e-40c9-9e84-84b2575959be">
+            Adapting workflows over time by iteratively improving task
+            definitions
+          </p>
+        </li>
+        <li data-ref="f19e21aa-60fd-4a6e-81c6-48d31e47b1eb">
+          <p class="" data-ref="da77d96e-58f1-402a-9fb9-ff992ff6945e">
+            Standardizing workflows across users by assigning the same task
+            lists
+          </p>
+        </li>
+      </ul>
+      <p class="" data-ref="84ed917f-d0a1-43e9-b4ef-f12c4fe0365c">
+        With some upfront planning around aims, the flexible task engine enables
+        enacting efficient, consistent, and customizable workflows in Kotahi.
+        The tasks truly represent a powerful yet often overlooked opportunity
+        for workflow optimization.
+      </p>
+      <h2 id="comp-number-e2bee86a-2837-44e4-830f-4426c94d2bde_b680fd54-ce71-424f-b5d0-1377eccc3e14" data-ref="38c8b2ac-32a6-4273-83b8-0657cbcef815" data-id="comp-number-e2bee86a-2837-44e4-830f-4426c94d2bde_b680fd54-ce71-424f-b5d0-1377eccc3e14" data-next-break-before="avoid">
+        How to Make Task Templates
       </h2>
-      <p class="" data-ref="d16452b8-baff-4cd5-b2ca-bf2cca089015" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        Kotahi can be configured to meet many types of workflows and use cases.
-        What is also very powerful is that Kotahi comes with some ‘preset’
-        configurations you can choose from. We call these ‘archetypes’.
-        Typically you cannot change this setting for a group (tenant) in Kotahi
-        once it has been set by the adminstrator. However, you can create as
-        many groups as you like, each with its own archetype.
+      <p class="" data-ref="5d7bbbb0-e1ae-4c9b-96c4-7c720bf65c3d" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        The initial task list for the research object will be inherited from the
+        task list set up in the system settings (see that section). It is also
+        possible to add/delete/alter the inherited list to suit the needs of the
+        specific research object.
       </p>
-      <p class="" data-ref="75108643-a697-43ff-a575-1708100b022d">
-        It is also possible to create a workflow and save it as a template but
-        at this moment you will need a developer to do this for you.
+      <p class="" data-ref="6f0cca9e-38ef-414c-a437-08472a6c5f0c">
+        Tasks can be created, edited, deleted, modified, started, and reordered
+        from this interface.
       </p>
-      <p class="" data-ref="5e8f8bec-ebfc-4646-a4ff-0518b55e62a5">
-        Instance types at the moment include:
+      <p class="" data-ref="d7b29e60-8663-4d9c-8230-7c826be0f695">
+        <strong data-ref="a5a50ac2-dd44-4995-92a4-61271b650ab0">Starting a task</strong>
+        is done from the displayed ‘Start’ button.
       </p>
-      <ol data-ref="4ab7d6b4-983f-420e-81c9-4f40e7c2ee1f">
-        <li data-ref="fe8e505b-40ad-40f1-b52d-b249e58518e0" data-item-num="1">
-          <p class="" data-ref="84ae19be-66b1-4b77-9d04-021a359a0a26">
-            aperture - a typical Journal workflow
-          </p>
-        </li>
-        <li data-ref="22ea3f0b-24f9-450e-a526-b510ad390e26" data-item-num="2">
-          <p class="" data-ref="50c7f1ab-199b-4b42-8237-d7b5d2781615">
-            colab - a PRC workflow
-          </p>
-        </li>
-        <li data-ref="a0ae35ea-2523-4d64-814e-7f3c0654bc3d" data-item-num="3">
-          <p class="" data-ref="74c78612-2c3a-4ecd-978e-5f6f19e3fb53">
-            elife -
-          </p>
-        </li>
-        <li data-ref="0d16b095-47cb-4b59-a357-548e0d23e6d8" data-item-num="4">
-          <p class="" data-ref="b8e40ef2-f789-4742-bc2f-2f6ba23eeed9">
-            ncrc -
-          </p>
-        </li>
-      </ol>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_9a9b3a7b-1d1b-486e-a3d4-f723a6ec2b25" data-ref="5e374aaf-e0fc-4b40-b45b-c7f105bd3799" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_9a9b3a7b-1d1b-486e-a3d4-f723a6ec2b25" data-next-break-before="avoid">
-        Group Identity
-      </h2>
-      <p class="" data-ref="133a87cd-7d50-4839-81f1-a84121069673" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        Enables you to set basic branding for your group.
+      <p class="" data-ref="2c804ffe-48a3-4574-9b02-757b03034c1d">
+        <strong data-ref="ce3b58b8-f043-46c6-bb62-98572109f9d2">Adding tasks</strong>
+        is done via the ‘+’ button at the bottom of the task list.
       </p>
-      <figure data-ref="213dd22f-6b99-49d1-830c-bb3046d94193">
-        <img src="/images/9bdd91cf5745_medium.png" alt="" data-fileid="ec7755b3-27ee-413c-b97c-b8b458572ca2" data-ref="15b24fdf-b378-4879-bd4a-9216d82cb263">
+      <p class="" data-ref="e5047884-5bc7-444d-a0ff-dc0b94e990f6">
+        <strong data-ref="40c4f27a-d7f8-497c-a598-e820cd9816cf">Titling a task</strong>
+        and
+        <strong data-ref="50adecc7-1b75-405c-92b4-2216eb3160f6">adding a assignee</strong>
+        can all be done via the input fields provided. The assignee dropdown
+        displays a list of roles, and the full searchable list of users in the
+        system for selection.
+      </p>
+      <p class="" data-ref="978171ee-eaec-4a22-993b-470b38e33221">
+        <strong data-ref="fc8b9a18-e044-429c-b481-994a4a9f3af8">Duration</strong>
+        (in days) can be managed via the duration field.
+      </p>
+      <p class="" data-ref="427c52db-353c-4085-ad3d-3053e5886a8e">
+        <strong data-ref="8a28508e-4dac-49fd-b63d-a227d4266872">Deletion or editing</strong>
+        of the tasks can be managed through the icon displayed between the task
+        title and the assignee.
+      </p>
+      <figure data-ref="03c5be5a-9cbf-4bef-af6b-47e205b9ae95">
+        <img src="/images/cbdd24de16d9_medium.png" alt="" data-fileid="a00f30b7-a8a7-4a5e-ad42-512f9b6ba47e" data-ref="4b1b90ca-ca22-466c-86ff-ca377e3028fe">
       </figure>
-      <p class="" data-ref="baa7568a-34ac-4f8a-bc01-dda2aab37d70">
-        <strong data-ref="a3afb062-e41c-4ce1-a1f1-f8d144d24034">Brand name</strong>
-        - this enables you to set the name of the group. The group name is
-        displayed in a dropdown menu at login time for installations with
-        multiple groups.
+      <p class="" data-ref="889288d7-bbdb-4258-bbdd-76717437c4bf">
+        Deletion will ask you for a confirmation before completing.
       </p>
-      <p class="" data-ref="ab0dcbab-bec4-4cef-8d88-3db7f94ff227">
-        <strong data-ref="ed6f5810-d83b-4493-92a7-88144934a8fd">Brand primary color</strong>
-        - used for the left hand menu, some buttons, and title texts.
+      <p class="" data-ref="8ca60c1e-b93a-4d25-bcea-acabdbf0cc15">
+        When editing a task the overlay for that task will appear.
       </p>
-      <p class="" data-ref="3a531c33-df66-4750-b8a4-ed9e4625c0dd">
-        <strong data-ref="719a3161-a3a6-4db3-afde-bbc5dd704b99">Brand secondary color</strong>
-        - used for additional highlighting.
-      </p>
-      <p class="" data-ref="1355b9ba-fa7c-4e14-961f-c5ff6d9e2d3d">
-        <strong data-ref="bd0b326e-9fe2-4a10-abdd-47bed41a0f06">Logo</strong> -
-        the logo for the group. At this moment there is no manual upload.
-      </p>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_6b673243-0121-4c31-87ef-33fd25c33717" data-ref="30bb4807-9fd3-4ea0-8898-06bc6707afa5" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_6b673243-0121-4c31-87ef-33fd25c33717" data-next-break-before="avoid">
-        Dashboard
-      </h2>
-      <p class="" data-ref="746140b2-357f-472a-83e4-c201b0ef5101" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        In Kotahi you can change the landing page for users as the first page
-        the fall on when they log in.
-      </p>
-      <figure data-ref="4e00bc75-a8c9-40af-ae76-1287532fac87">
-        <img src="/images/ac9eecae5ab4_medium.png" alt="" data-fileid="8b11c756-d99b-473f-acc3-6fc07f73ea9f" data-ref="7752479e-8116-48e2-9a8b-e3ca576dd78c">
+      <figure data-ref="6499d4a8-b275-4d3f-8495-46b6a161dcea">
+        <img src="/images/b09a67bda603_medium.png" alt="" data-fileid="be13c78c-8d9a-43bf-bb10-c5e3d2836604" data-ref="2b994d46-76bd-475f-861d-46356bbb2589">
       </figure>
-      <p class="" data-ref="2a3cdde2-6ac1-4738-adca-80eede3ccc55">
-        The Landing page settings allows you to choose from either the Dashboard
-        or the Manuscripts Page as the landing page. The Dashboard is probably
-        the most common usecase but in flatter hierarchies the entire community
-        may wish to have access to the manuscripts page. We have found this to
-        be the case for small groups working together or some preprint review
-        communities.
-      </p>
-      <p class="" data-ref="d52e6690-83f3-4bd0-9bd0-62e41cf219a1">
-        You can additionally choose which tabs are displayed on the Dashboard.
-        Your choice here is also reflective of your use case. If you are a
-        Journal group then you probably want to select all three items. If you
-        are a community that reviews preprints that are automatically ingested
-        you may wish to only display the ‘To Review’ item etc
-      </p>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_9f07814e-fca0-472f-9fd0-7aeda3c06d18" data-ref="f70be73c-1a49-44c9-878a-2f21594a63fa" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_9f07814e-fca0-472f-9fd0-7aeda3c06d18" data-next-break-before="avoid">
-        Manuscripts Page
-      </h2>
-      <p class="" data-ref="14c16826-0f43-4c54-949c-6f9a806e47dd" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        Here you have some great options for configuring the Manuscripts Page.
-      </p>
-      <figure data-ref="2db98c41-4bc8-45ee-9129-ae717ecee1e4">
-        <img src="/images/fd7b909b5d73_medium.png" alt="" data-fileid="f504cf60-a67f-48cb-a437-bcf20a2af2cd" data-ref="7a81703f-3ab0-495d-95b3-49f4c4f3f3ad">
-        <figcaption id="debbfee8-9c3f-4ecc-a41f-d26a5e608a7b" class="decoration" data-ref="acd74655-4721-462e-bc11-83cd23d3716a" data-id="debbfee8-9c3f-4ecc-a41f-d26a5e608a7b"></figcaption>
+      <figure data-ref="ddcaca9d-45c4-4be7-ab14-bf46e9a5bc73">
+        <img src="/images/214fed84a384_medium.png" alt="" data-fileid="c483b05b-e7be-480d-8363-52ac1ed624c1" data-ref="19e7a416-b41d-48ae-adba-4d09b6b575f7">
+        <figcaption id="5ad8fd1f-03c3-4026-9215-8254193d2fa4" class="decoration" data-ref="db702301-2455-4b6a-bc80-1452b8dd31de" data-id="5ad8fd1f-03c3-4026-9215-8254193d2fa4"></figcaption>
       </figure>
-      <ol data-ref="7728263c-3692-4b04-af74-3de7317f754d">
-        <li data-ref="046616be-f829-449b-bb55-1a663cf83ca4" data-item-num="1">
-          <p class="" data-ref="f0a5d133-7e87-417a-86d8-a5670be1c6a3">
-            <strong data-ref="ad2fe97d-5d51-4a7b-b3e5-77bbafb4fcbb">List columns to display on the Manuscripts page</strong>
-            - you can configure the columns displayed on the manuscripts page.
-            This is actually more powerful that you might think! It is possible,
-            for example, to create a form element in the submission form builder
-            for the selection of workflow status from a drop down. This can then
-            be displayed as a column on the manuscripts page and effectively
-            functions as a workflow tool. There are many other possibilities and
-            experimentation is key! Columns are added using the comma separated
-            internal field name fields for each form element added in the
-            submission form (you can hide these elements from submission and
-            review forms if required via the form builder controls).
-          </p>
-        </li>
-        <li data-ref="b6b6b88f-55dd-4670-8e48-12fc28930a2f" data-item-num="2">
-          <p class="" data-ref="06ae4792-5105-4ac9-b88d-9c04665d95da">
-            <strong data-ref="2cf5da2c-19d3-412b-8820-731a383efabc">Number of manuscripts listed per page on the Manucripts
-              page</strong>
-            - this controls the number of items displayed as a list (pagination
-            controls).
-          </p>
-        </li>
-        <li data-ref="e2677dd5-bc93-4322-947b-cb9c99fbc6b4" data-item-num="3">
-          <p class="" data-ref="43cf45b2-36d9-44f0-b490-878642308434">
-            <strong data-ref="66c8105b-f4b1-4cf2-b88b-3bff339b0ee7">Hour when manuscripts are imported daily (UTC)</strong>
-            - this is a setting for the AI importing of preprint metadata.
-            Currently set up for the AI integration requires a developer but you
-            can use these settings to control how it works once set up.
-          </p>
-        </li>
-        <li data-ref="a6eca56f-6b5d-4d9e-b32d-c1981b97cdd0" data-item-num="4">
-          <p class="" data-ref="c1b3303f-4cd5-4208-94bb-125cde1cc027">
-            <strong data-ref="055d1fd4-fcec-4209-a693-14046d308fe9">Number of days a manuscript should remain in the Manuscripts page
-              before being automatically archived</strong>
-            - if you are auto ingesting manuscripts you might get a lot of
-            ingested items and not be able to get through them all in the time
-            window you desire. This option gives you the ability to auto archive
-            those ‘expired’ items if required.
-          </p>
-        </li>
-        <li data-ref="12bb2a65-c401-4546-b0b5-73dd7091042c" data-item-num="5">
-          <p class="" data-ref="debf54ec-d7aa-4f4c-8fa9-a394fe1b02eb">
-            <strong data-ref="38ec58ee-6766-4bbb-baaa-6873f3abafc3">Import manuscripts from Sematic Scholar no older than ‘x’ number
-              of days</strong>
-            - when auto ingesting preprints via AI you can specify the maximum
-            age of the preprint. This helps preprint review communities dicover
-            the latest preprint materials for review.
-          </p>
-        </li>
-        <li data-ref="4fd03dcc-3341-43a4-b97b-cbe51a0bd420" data-item-num="6">
-          <p class="" data-ref="070dfce9-ea39-4edd-9f01-73a7bfdd2130">
-            <strong data-ref="37f979fa-2e19-42c4-bf5b-1b86899d4a2d">'Add new submission' action visible on the Manuscripts
-              page</strong>
-            - displays the button to start a manual submission from the
-            Manuscripts Page. This is useful for many use cases, it has been
-            used to enable preprint review communities that have automated
-            ingestion of preprints to also add a item manually.
-          </p>
-        </li>
-        <li data-ref="d09ad891-c6df-4ad6-aea1-368f4ed8303b" data-item-num="7">
-          <p class="" data-ref="ebd5ab27-83bf-4a4e-a68f-d5ec8717357c">
-            <strong data-ref="605d532f-7ee9-4df5-9329-4918a60af496">Display action to ‘Select’ manuscripts for review from the
-              Manuscripts page - </strong>"Select" is a triaging feature, especially useful in conjunction
-            with bulk imports. It changes the 'label' field to "Ready to
-            evaluate". Filtering and bulk deletion can be used in conjunction
-            with these labels. It is also used for feeding AI selection criteria
-            in some use cases.
-          </p>
-        </li>
-        <li data-ref="eb8cbc9d-2819-48c6-9ab3-21a8bf41f4ad" data-item-num="8">
-          <p class="" data-ref="27ef2a72-63f6-499f-806b-ea968b8094ea">
-            <strong data-ref="7cfc8522-c56c-40c0-aa60-0f51a505c78c">Import manuscripts manually using the 'Refresh' action</strong>
-            - this will put a ‘Refresh’ button on the Manuscripts Page so you
-            can manually start the autoingestion process.
-          </p>
-        </li>
-      </ol>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_19fa2a18-feab-490f-8044-e1f893f9263c" data-ref="544400ed-1d00-4442-bcf3-8eae937e2471" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_19fa2a18-feab-490f-8044-e1f893f9263c" data-next-break-before="avoid">
-        Control Panel
-      </h2>
-      <p class="" data-ref="c8d71d33-3095-4aa6-acb5-e29ffb79dda0" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        This setting group enables you to configure various items on the Control
-        Page.
+      <p class="" data-ref="33cafd51-e200-4de6-ac8d-8f1477f0bf0f">
+        Duration can be changed from the
+        <strong data-ref="e1e9b4fe-015a-4fb0-82b3-71abbe54a31b">Due Date</strong>
+        item on the left. When clicked it will display a date picker where you
+        set a due date.
       </p>
-      <figure data-ref="88a19fc5-c3eb-493c-aedc-f27e2cccde99">
-        <img src="/images/3aceb296993c_medium.png" alt="" data-fileid="d4d82132-d400-4c39-b842-f06d12d71594" data-ref="b6d7e82e-021f-4561-91ab-879ee048cae9">
+      <p class="" data-ref="8670e835-0685-470a-a829-dc7cc254c7cd">
+        Clicking
+        <strong data-ref="24fbfbb8-5bc4-4a99-b934-0261ec1c6267">Add Notification Recipient</strong>
+        will display an interface for adding new recipients of notifications.
+        You can add as many recipients as you like. You can also select an email
+        notification template to be sent These notifications are triggered
+        according to how you configure the before/after settings.
+      </p>
+      <figure data-ref="bde8e03e-a42b-4f22-9d39-283bc30e201a">
+        <img src="/images/9847099e3199_medium.png" alt="" data-fileid="abdbbebf-9b56-49a7-abe4-7c2914445e56" data-ref="f1a9767f-77f6-4075-be4b-91b22bb51aeb">
       </figure>
-      <ol data-ref="97e98f26-5584-4429-a723-e9e4b72f1f0c">
-        <li data-ref="d97e3a00-c9b5-4e38-a78b-62b026ca5cc2" data-item-num="1">
-          <p class="" data-ref="2760175f-ff15-48e1-92d9-1c4728418b78">
-            <strong data-ref="f678108b-5ec6-4285-b2ce-1131f0ee32be">Display manuscript short id</strong>
-            - each research object has a unique ID given to it by Kotahi. This
-            is an ‘internal’ identifier largely just used so users can discuss
-            or find the item easily. Checking this item will display the
-            relevant manuscript ID on the Control Panel for each research
-            object.
-          </p>
-        </li>
-        <li data-ref="ffd7b9bc-fa92-4cec-9791-d6ca3ae9d68d" data-item-num="2">
-          <p class="" data-ref="1b8a892e-175b-434c-9975-37c08a6939b6">
-            <strong data-ref="fa5c3086-cbc3-406c-b0a5-27ed96e9e372">Reviewers can see submitted reviews</strong>
-            - set if you wish reviewers to see each others reviews. If not
-            checked reviewers can see only their own review.
-          </p>
-        </li>
-        <li data-ref="af5aab07-774c-474d-8394-4cfc502dca7d" data-item-num="3">
-          <p class="" data-ref="03d9b3e9-5b4c-4c43-b97b-214d63b15719">
-            <strong data-ref="9081b328-1122-4d60-974f-3d8404ebd334">Authors can see individual peer reviews</strong>
-            - if checked authors can see the entire review for each reviewer.
-          </p>
-        </li>
-        <li data-ref="b7fb093c-da76-410c-a310-87f32e5a8977" data-item-num="4">
-          <p class="" data-ref="be1c3a1a-2418-4e00-bca6-79a8d1570988">
-            <strong data-ref="fa333f96-22fc-44a7-90e7-ae469936e829">Control pages visible to editors</strong>
-            - you can hide various tabs if they are not relevant to our use
-            case.
-          </p>
-        </li>
-      </ol>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_0dcd1ea7-bde7-43f3-ab63-b4e1372168b3" data-ref="fdd3ed2a-9e53-456b-b432-aab6e5ea08a8" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_0dcd1ea7-bde7-43f3-ab63-b4e1372168b3" data-next-break-before="avoid">
-        Submission
-      </h2>
-      <p class="" data-ref="af61dbab-d289-4c2e-8a19-36dd71e526d1" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        There is one item -
-        <strong data-ref="2eabce68-0ebb-480a-9c48-8cf745687f36">Allow an author to submit a new version of their manuscript at any
-          time</strong>. This setting determines if an author/submitter needs to wait until
-        the beginning of a new review round to submit a new version of their
-        manuscript and metadata, or alternatively, if checked the author can
-        submit at anytime (even mid-review). This has been used by preprint
-        review communities where the review process (Kotahi) and submission
-        system (a preprint server) are decoupled.
+      <p class="" data-ref="bd9c27a6-6e62-4d71-a3d2-b192eaf4f93d">
+        The input fields require a chosen recipient from the Recipient dropdown
+        list. You can also add a recipient that is not registered in Kotahi by
+        choosing ‘Unregistered user’ from the dropdown. This selection will
+        display additional fields for the email address and name of the
+        recipient.
       </p>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_ab3067a5-5c8b-41a2-8b74-a1b2924b4ae2" data-ref="e6e59ec9-3cc4-4738-a890-a24d637a5c23" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_ab3067a5-5c8b-41a2-8b74-a1b2924b4ae2" data-next-break-before="avoid">
-        Review Page
-      </h2>
-      <p class="" data-ref="3d554bda-78c7-4144-8a12-2955609ea708" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        This setting determines if Reviewers can see the decision/evaluation
-        information.
-      </p>
-      <figure data-ref="6561453e-1e45-4779-84b4-b3e725f3f8b1">
-        <img src="/images/478cc55c05fb_medium.png" alt="" data-fileid="0ec5c9c9-41db-4244-bed9-ce537d4d4354" data-ref="735bf8ad-ad22-4308-9276-5c4a83448a6c">
+      <figure data-ref="1f177168-e772-4a1f-8b51-88ff65b36077">
+        <img src="/images/21f44787b103_medium.png" alt="" data-fileid="c3f70e8a-51af-4d12-94a7-e708f48d5dd2" data-ref="4032d1ed-a5b5-4dd9-b4ac-3967f4aa26ba">
       </figure>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_bc911684-f14e-4607-b369-1a7acc1a2cdf" data-ref="b7661375-898d-4cc8-b8d3-2e0978023ce8" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_bc911684-f14e-4607-b369-1a7acc1a2cdf" data-next-break-before="avoid">
-        Production
+      <p class="" data-ref="c85f45d2-16c0-4370-b11c-b6234f268de4">
+        You then set when the notification is sent out. The notification can be
+        sent at a time of your choosing (including ‘now’) relative to the due
+        date of the task. The
+        <strong data-ref="f7004422-db5b-4bb6-9953-e700db643eb2">Send notification</strong>
+        fields allow you to choose a time before or after the due date by the
+        number of days you require
+      </p>
+      <h2 id="comp-number-e2bee86a-2837-44e4-830f-4426c94d2bde_6a1fb4d8-9603-402b-b6e9-9d0abae1c34e" data-ref="fb7a0032-e5e0-4d39-98ff-bb17881fc82e" data-id="comp-number-e2bee86a-2837-44e4-830f-4426c94d2bde_6a1fb4d8-9603-402b-b6e9-9d0abae1c34e" data-next-break-before="avoid">
+        Special Actions
       </h2>
-      <p class="" data-ref="698cdfcc-5e86-490e-9471-da1f59b88cce" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        Settings relevant to the Production Page.
-      </p>
-      <figure data-ref="9683dfcd-9d29-43e2-848c-3eccec5dca8d">
-        <img src="/images/7fc01eca1f76_medium.png" alt="" data-fileid="fc3be693-7bf5-44c7-8e8b-5681f4d08364" data-ref="e9d5cabb-10db-410a-a0df-710cf805886b">
-      </figure>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_4057d200-8056-4035-8f57-1016dec46d45" data-ref="0814d163-70c4-4b83-8a32-61a4bae830dc" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_4057d200-8056-4035-8f57-1016dec46d45" data-next-break-before="avoid">
-        Publishing
-      </h2>
-      <p class="" data-ref="0d09e3f9-ef49-4e52-a2d2-c3dd0ca2b8d0" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        Settings related to some specific publishing endpoints. This may or may
-        not be relevant to you. Essentially, if you are publishing preprint
-        reviews to some external services the way in is via the hypothesis API.
-      </p>
-      <figure data-ref="35440373-bd3b-4093-929e-7b0af0fcae20">
-        <img src="/images/5f1963cc8113_medium.png" alt="" data-fileid="c0d9d48b-55a3-4254-8f6f-464d42377f33" data-ref="c3c9660b-ba3f-4ac8-92df-b1486a705eff">
-      </figure>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_b59b38fe-b947-45e3-b078-d35660100d0e" data-ref="9540a4c4-b8f1-4f7c-9e45-e6ffa8ecef87" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_b59b38fe-b947-45e3-b078-d35660100d0e" data-next-break-before="avoid">
-        Crossref
-      </h2>
-      <p class="" data-ref="bb1dd29e-aba8-403d-b614-2452dcd2b919" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        API information and controls for accessing Crossref.
-      </p>
-      <figure data-ref="ffa69662-9fd2-4086-8bb7-98a13e0781e7">
-        <img src="/images/31fc545446b1_medium.png" alt="" data-fileid="22cb8fa5-ee4c-4738-bb91-15b34392bb97" data-ref="6f459245-5c6d-419d-8f60-eefec0467cd0">
-      </figure>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_658dfda3-235a-42d7-838a-260686b84c7b" data-ref="3e2b59da-279f-425a-92e5-0706edb718b6" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_658dfda3-235a-42d7-838a-260686b84c7b" data-next-break-before="avoid">
-        Webhook
-      </h2>
-      <p class="" data-ref="d1102615-18a9-4187-bb72-a98e675edebb" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        This section enables you to set a webhook for publishing to an external
-        endpoint.
-      </p>
-      <figure data-ref="51670f81-cc5f-48a7-96ac-b3a6180b08cf">
-        <img src="/images/f299bd13c549_medium.png" alt="" data-fileid="f3b1cb03-8145-458e-92bd-dc9ae2ae950b" data-ref="48286b97-3ecf-465b-859b-0b5082957f0b">
-      </figure>
-      <p class="" data-ref="4441a140-4dc5-4541-844b-add31fc74189">
-        <strong data-ref="0aa26037-a569-4ed8-ae71-cc45b51be30d">Pubishing webhook URL</strong>
-        - the endpoint or target for the publishing action supplied as a URL.
-      </p>
-      <p class="" data-ref="62c6ca3f-5342-4256-ae42-210c982d71e9">
-        <strong data-ref="ebd4a198-67d1-46c1-a26a-d948f0395fa8">Publishing webhook token</strong>
-        - the secret token used to authenticate the exchange
-      </p>
-      <p class="" data-ref="a03c5d79-aa2d-49da-8f1e-c7d83b5f10cd">
-        <strong data-ref="75b004c5-1600-4529-9e88-108fa0f92513">Publishing webook reference</strong>
-        - data sent to the target to know how to process the information
-      </p>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_31452730-c460-412e-a3b7-92673307462f" data-ref="f80c1682-8613-4df8-9421-c42efbcaafb8" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_31452730-c460-412e-a3b7-92673307462f" data-next-break-before="avoid">
-        Task Manager
-      </h2>
-      <p class="" data-ref="5db5aeb2-97ad-4371-8d73-47cc07769f2c" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        Here you can set the timezone for the date picker when setting tasks.
-      </p>
-      <figure data-ref="6cae43b7-8d43-4e1c-9796-a8c60f4e0106">
-        <img src="/images/ef2eaa875f43_medium.png" alt="" data-fileid="c75c72e4-2dab-410d-b8df-ec22a3c08ece" data-ref="7b3b683d-e74b-40ce-9b5b-7b8154a56735">
-      </figure>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_2ff41e57-133e-46bb-af8c-3248cee65f9f" data-ref="8f337d2a-0e04-43ea-a7f6-c885fe8ab2f9" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_2ff41e57-133e-46bb-af8c-3248cee65f9f" data-next-break-before="avoid">
-        Emails
-      </h2>
-      <p class="" data-ref="4c5c0a7d-4db6-4889-8dda-dc5d3b0bfc83" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        Configuration for the account information through which Kotahi will send
-        emails. Currently Gmail only is supported.
-      </p>
-      <figure data-ref="5986b037-2653-47c8-8455-7ac43444463c">
-        <img src="/images/9be4bdbe952e_medium.png" alt="" data-fileid="2c412ed1-72f1-4187-ace3-a3f8bd4f9953" data-ref="a6f98e12-c152-4514-8660-a43a1140314e">
-      </figure>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_fb00a279-87ba-4702-af15-e27104ddc8c8" data-ref="ab770963-c1c0-48cd-9948-cfe6dd2f010d" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_fb00a279-87ba-4702-af15-e27104ddc8c8" data-next-break-before="avoid">
-        Event Notifications
-      </h2>
-      <p class="" data-ref="fd21d91c-0457-4930-bf0c-00cdbec000f4" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        Configuration options for sending notifications.
-      </p>
-      <figure data-ref="971bd0e2-ee22-4856-a1c6-533e447806d4">
-        <img src="/images/2c0567f24dc7_medium.png" alt="" data-fileid="2db2402c-1ae6-4aa7-ae44-c87fc0859718" data-ref="fb1e58cb-2ab9-4c38-9b9b-5dac730288b0">
-      </figure>
-      <ol data-ref="9a0108a3-ec65-4fa5-a153-4b946e380f21">
-        <li data-ref="ff0cac5f-3ff2-4e9c-80ea-afa86148b1c6" data-item-num="1">
-          <p class="" data-ref="94027d97-ae3d-4141-97c9-85657abfde17">
-            <strong data-ref="924d326a-e1bd-45f7-93b8-343d68d3af8f">Reviewer rejects an invitation to review</strong>
-            - choose from the email templates for the email to be sent to the
-            reviewer when they reject an invitation to review.
-          </p>
-        </li>
-        <li data-ref="14cfba59-b3f0-497a-b9e9-0e1206532ca9" data-item-num="2">
-          <p class="" data-ref="02a0714f-7fe9-447d-b8b1-28f2d63929ed">
-            <strong data-ref="b9dffa9c-bf5b-4d77-a7f0-69a07738b46f">Reviewer invitation</strong>
-            - set the email to be sent to the reviewer when they are invited to
-            review
-          </p>
-        </li>
-        <li data-ref="33cd4a86-977e-4f89-b64b-3879a04d380e" data-item-num="3">
-          <p class="" data-ref="15fd65e5-20c8-40f3-a4cb-5f0745ca48b8">
-            <strong data-ref="940b7f79-a9b8-4d53-95c6-b0696f848384">Submitted review</strong>
-            - set the email to be sent to the reviewer when they have submitted
-            a review
-          </p>
-        </li>
-        <li data-ref="c057e4bb-c4d7-48de-a2d8-d9b99fc662af" data-item-num="4">
-          <p class="" data-ref="0367b452-3ff5-48fd-887f-d217aed02aed">
-            <strong data-ref="c38d2cd8-a717-43bf-b1b7-ee2c07e192da">Submitted manuscript</strong>
-            - choose the email to be sent to the submitter when a research
-            object is submitted
-          </p>
-        </li>
-        <li data-ref="560950df-be6b-4c96-aa1e-e47b4c079e56" data-item-num="5">
-          <p class="" data-ref="bab00e83-570d-49de-8397-3a39155ca9fa">
-            <strong data-ref="64060d55-20a4-46f6-aa2a-6d89f6b3d51f">Unread discussion message</strong>
-            - choose the email to be read when messages are remaining to be read
-            in a chat for all users
-          </p>
-        </li>
-        <li data-ref="2549705a-5eff-44f2-a40f-3a3aac7481a2" data-item-num="6">
-          <p class="" data-ref="63fd8c65-b71f-4d36-8d4e-25dc537e5c26">
-            <strong data-ref="d316377e-b204-4965-9ddd-c8ba844e2f7a">Immediate Notification for users @mentioned in a message</strong>
-            - choose the email template to be sent when a user is @ mentioned in
-            the chat
-          </p>
-        </li>
-      </ol>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_1cedb65a-726c-41fb-b751-4d0a240d5192" data-ref="31f86c4c-5287-496a-a440-08eaa96238b8" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_1cedb65a-726c-41fb-b751-4d0a240d5192" data-next-break-before="avoid">
-        Reports
-      </h2>
-      <p class="" data-ref="c5a868e4-9089-49cc-a383-c07df1794387" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        Setings to show or hide the reports page.
-      </p>
-      <figure data-ref="d6242e2f-6f25-4614-ae55-3896f9169928">
-        <img src="/images/839c75c1072a_medium.png" alt="" data-fileid="2df0fe01-4740-4755-8240-48d3a97553f4" data-ref="0cbe11c3-7ed2-4c4c-8886-2c12fb87250d">
-      </figure>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_49000be3-ea99-4f29-963a-a89771bf33cd" data-ref="44eeb640-8946-485c-8115-f52d89b036f4" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_49000be3-ea99-4f29-963a-a89771bf33cd" data-next-break-before="avoid">
-        User Management
-      </h2>
-      <p class="" data-ref="499da555-0ee8-4aae-b656-6d6f4d42ae40" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        One interesting user setting and a misplaced API key setting ;.
-      </p>
-      <figure data-ref="6a862029-514d-44cf-9d62-6cd38e90fef2">
-        <img src="/images/f1ccf95b9342_medium.png" alt="" data-fileid="d842c7c1-4650-4822-9844-9e49a60d620b" data-ref="3469f7a1-a254-4c90-aeaa-99f27cb3db50">
-      </figure>
-      <p class="" data-ref="ed203eba-6c62-4637-93c9-e1eb11de785b">
-        <strong data-ref="2b26a83a-d621-4b8d-9cab-9dd85431a680">All users are assigned Group Manager and Admin roles</strong>
-        - essentially gives you a flat community heirarchy. All users can see
-        all parts of the process.
-      </p>
-      <h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_b5aa3800-e1d4-4464-b933-0c95e35157e5" data-ref="b3a9242e-1834-47b1-87b9-0cd9fb1b6478" data-id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_b5aa3800-e1d4-4464-b933-0c95e35157e5" data-next-break-before="avoid">
-        Kotahi API tokens
-      </h2>
-      <p class="" data-ref="f5b252c7-855a-4535-bfa7-2e778086d318" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        A setting for the Kotahi API to be used by external applications.
+      <p class="" data-ref="a708c2f5-7455-4f39-a2b7-1c6dba5799b5" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
+        We are adding further controls to the task manager as we believe it has
+        enormous potential. Two important actions already possible from the task
+        manager are inviting authors and inviting reviewers. You can action
+        these from the notification controls. Inviting reviewers will add the
+        reviewer invitation to the research objects reviewer list (accessible
+        from the control page). Inviting authors is for inviting an author to
+        join a submission if that submission was automatically ingested (useful
+        for some preprint review workflows).
       </p>
     
