@@ -1,12 +1,24 @@
 .book-all {
+  display: grid;
+  grid-template-rows: [topbar-start] 80px [topbar-end content-start] 1fr [content-end footer-start] auto [footer-end];
+  grid-template-columns: [content];
+  height: 100vh;
+  & .topbar {
+    grid-row: topbar;
+    grid-columns: content;
+  }
+
   & main {
+    grid-row: content;
+    grid-column: content;
     /* max-width: 1200px; */
     /* margin: auto; */
     font-family: var(--font-body);
     padding: 0;
-    height: 90vh;
-    overflow-y: auto; 
-    /* overflow-y: hidden; */ 
+    height: 100%;
+    /* height: 90vh; */
+    overflow-y: auto;
+    /* overflow-y: hidden; */
     display: grid;
     grid-template-columns: [toc-start] minmax(300px, 1fr) [toc-end content-start] 3fr [content-end];
     gap: 0 3ch;
@@ -83,7 +95,7 @@
     width: max-content;
     padding: 0.5em 0.7ch;
     background: var(--color-main);
-    color:white;
+    color: white;
     border-bottom: none;
     top: 0;
     width: 100%;
@@ -113,4 +125,9 @@
   a[href="#"] {
     display: none;
   }
+}
+
+footer {
+  grid-row: footer;
+  grid-column:content;
 }

@@ -1,11 +1,73 @@
 ---
-title: "☙ Production ❧"
-class: "component-body chapter"
+title: "Advanced CMS Use"
+class: "component-body  chapter  "
 order: 26
 ---
 
-      
-      
-      
-      
-    
+       <p class="" data-ref="bdd727be-6096-44eb-a0db-a79deaa7aeda" data-previous-break-after="page" data-after-page="chapitre-ouverture">The
+ Kotahi CMS is an Agile Digital Content Platforms (or ACP* for short), 
+better known as 'static website generator' or 'headless CMS'. ACP’s are a
+ game-changing solution. With an ACP, publishers define the logic and 
+organisation of their content using plain text files. This paradigm 
+escapes the 'hard-coded' and predefined logic imposed by a GUI, and 
+allows for enormous flexibility for publishers wanting to tailor their 
+content's structure, design, and functionality.</p><p class="" data-ref="297dcb5f-3fa3-4bb8-83dd-165fa675d7b1">ACPs are not new in the web world. There are <a href="https://websitesetup.org/best-static-site-generators/?ref=robotscooking.com" rel="" target="blank" data-ref="f5f58d85-dff6-4d7b-99d0-2fff86875d2e">plenty of these tools available</a>, the most popular of which are probably <a href="https://www.11ty.dev/?ref=robotscooking.com" rel="" target="blank" data-ref="d9d92866-0659-40f1-89ef-ae6c3290ca29">11ty</a>, <a href="https://gohugo.io/?ref=robotscooking.com" rel="" target="blank" data-ref="90e53cb5-1314-4beb-bea5-cd2e90c99ec3">Hugo</a> and <a href="https://jekyllrb.com/?ref=robotscooking.com" rel="" target="blank" data-ref="3f95d167-e58b-43a2-8714-b7fe67da6e64">Jekyll</a>.</p><p class="" data-ref="2ae72273-c105-40d5-8cca-d60da224144e">ACPs
+ are also not new in the publishing world, but usage in this domain is 
+relatively rare. The rarity in publishing is due largely to legacy 
+thinking and narratives from incumbent vendors that are heavily invested
+ in their own technology. Consequently, most publishers think that a 
+traditional CMS is the only way there is to present their content. Not 
+so. The British Medical Journal <a href="https://www.thinslices.com/insights/reinventing-bmj.com-front-end-development?ref=robotscooking.com" rel="" target="blank" data-ref="d43f2d46-37c7-4ee0-9539-2d82a5582f5b">has used the ACP approach</a>, <a href="https://www.getty.edu/publications/digital/digitalpubs.html?ref=robotscooking.com" rel="" target="blank" data-ref="141c1152-3628-44b7-b0c2-59d8595be0af">so has the Getty,</a> and you can also have a look at a <a href="https://livres.louvre.fr/vandyck/?ref=robotscooking.com" rel="" target="blank" data-ref="ed6fc511-343f-446a-af69-00479b86a3a6">recent work by the Louvre</a>
+ made by Coko's ACP - FLAX (built into Kotahi). The scope illustrated by
+ these projects, built by prestigious organizations, should tell you 
+that the ACP approach is mature and mission-ready, as well as giving you
+ some idea of the flexibility of content presentation that can be 
+achieved.</p><p class="" data-ref="99aaa419-64b1-446b-ad01-76f29a186513">*<em data-ref="97e10315-7629-4d72-b2de-ef48109a5f92">Agile
+ Digital Content Platform is a term used in this article for the purpose
+ of better explaining this technical category to publishers. Many thanks
+ to <a href="https://kohl.consulting/?ref=robotscooking.com" rel="" target="blank" data-ref="1be6367c-17aa-4ed4-9f39-58efefefb9c3">Christian Kohl</a> for the name.</em></p><h2 id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_4d45ddc5-b537-4194-9ebb-d10e8ce02dd4" data-ref="7a84f3d7-0961-4e5f-bf44-c4e933fb8a78" data-id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_4d45ddc5-b537-4194-9ebb-d10e8ce02dd4" data-next-break-before="avoid">How it works</h2><p class="" data-ref="b32e7ed1-0318-4e3d-ba95-8d2b1a62039d" data-break-before="avoid" data-following="following-1545e1c3-e6e3-48b9-b8aa-ab4ddfbcd616">As an example, let's look at the Kotahi CMS developed by Coko for publishing use cases, built on top of 11ty (an approach <a href="https://github.com/thegetty/quire/?ref=robotscooking.com" rel="" target="blank" data-ref="565ba7b7-4c63-4087-82a9-96163ee5e20d">also adopted by the Getty</a>).</p><p class="" data-ref="35da6bf8-6041-4d66-a987-cc9b016074ad">With
+ the Kotahi CMS you edit text files that allow you to define three 
+principle items - your data, your content, and your layout. There is 
+more to it than this, but this idea is central to the design.</p><p class="" data-ref="9d6c551d-5d1b-44fd-904f-f40da5acde58">By
+ way of example, let's consider creating an 'About' page for a journal. 
+This process involves creating a simple text file as follows:</p><figure data-ref="8eb87ab5-aafb-4af3-be8b-187301e65086"><img src="/images/0276cf122c8a_medium.png" alt="" data-fileid="8b74503e-3c46-4a3f-ae9e-9c8801567c44" data-ref="93decf58-4f54-4f93-a3d3-b44a6e99bba0"></figure><p class="" data-ref="7bd0d42c-736e-429a-9ffc-d47bbd589929">Let's dig into a brief, lightly technical, explanation. In the file above, the section between the <code data-ref="699948ab-8a31-472d-b178-fecb20543438">---</code> lines is known as the front matter. It defines variables (<code data-ref="40c30ebd-e06d-49e7-bb48-320ef497411a">title</code>, <code data-ref="d23d0944-463b-4269-bf46-1d0e5b5eed11">description</code>, and <code data-ref="e66c94f0-8439-4284-83e4-2f4865d8eb99">last_updated</code>). The content following the front matter is the content of your 'About Us' page.</p><p class="" data-ref="38d51e9b-6f97-466f-b4ba-3ce80e370766">Alongside the this you would also have a template file which defines a layout for your page:</p><figure data-ref="9a3aa617-74cb-46a4-ba73-682ea4421aef"><img src="/images/7bd97be556f0_medium.png" alt="" data-fileid="e946af49-9a7b-40d8-a0ab-e62388635b51" data-ref="555dd48f-6efa-4037-80f2-792dba7d212b"></figure><p class="" data-ref="baeedefc-6430-49d1-9eb6-8a5cdb47fc1c">In this template, the <code data-ref="c9fa35ca-a461-4bd7-a2b1-cddff0405507">{{ title }}</code>, <code data-ref="bd3ae08b-bfb0-4f59-9b5f-398ad0742d43">{{ description }}</code>, <code data-ref="209f59a8-9503-49c3-b810-fb8af1180b7c">{{ content }}</code> , and <code data-ref="d13b1ed6-4f61-4b65-a20d-9f3d3b193fa6">{{ last_updated }}</code> parts are placeholders for your data as you already defined in the first file.</p><p class="" data-ref="bdd1521a-2deb-4e0b-b7e1-f87cbb95d180">The
+ Kotahi CMS interprets the 2 files, processes the variables, applies the
+ templates, and generates static HTML files (HTML files on a server).</p><p class="" data-ref="123867a5-9097-407d-aa4a-f656a3df7e8f">For our 'About Us' page, the output would be:</p><figure data-ref="738ea664-daa5-4369-a523-38a4f53e8628"><img src="/images/d2cbd1c0dc16_medium.png" alt="" data-fileid="8e6fb195-da77-47fc-9bf0-dc110f9b8aae" data-ref="75795eeb-a2d6-48da-ac61-244a98f34374"></figure><p class="" data-ref="6a6328ef-d94b-426c-8a88-38930707d268">Your users would then see the above HTML rendered as page in their browser.</p><p class="" data-ref="c71a7ec2-93c6-4b3b-8095-12980ff0b4c9">This
+ is an obviously over-simplified example - there is enormous additional 
+sophistication to be had via API integrations, calling external 
+databases, plugins, Javascript, CSS etc - but it gets across the basic 
+principles.</p><p class="" data-ref="b8fe48a3-d358-4a95-9004-97a33b5b659e">Core
+ to the paradigm is the idea that you can provide any data you want, and
+ surface it (and your content) in any kind of structure you want, as 
+described using just text files.</p><p class="" data-ref="3d2adac2-6438-4964-9059-bf9fadba83e8">Furthermore,
+ because the entire system is defined simply by a bunch of text files, 
+you can expose the directory tree to the user (which contains these 
+files), giving the user full control over the way their content is 
+presented.</p><figure data-ref="483ebaa0-ee18-4c0e-93e6-2667554b82e7"><img src="/images/63992a9fefea_medium.png" alt="" data-fileid="bf3b5d45-85fc-4ac8-afe0-6759b74236bc" data-ref="edac5a90-9a43-4bf4-82e7-577a3541b65a"></figure><h2 id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_93e2a361-fdaa-4caa-b4bf-1c0ead74349e" data-ref="1bcefa27-df8b-4fb9-84d4-8e46690963b2" data-id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_93e2a361-fdaa-4caa-b4bf-1c0ead74349e" data-next-break-before="avoid">Advantages</h2><p class="" data-ref="c19622e4-7400-44e9-8f33-889323f41ad7" data-break-before="avoid" data-following="following-1545e1c3-e6e3-48b9-b8aa-ab4ddfbcd616">The use of the Kotahi CMS instead of a traditional CMS provides many advantages:</p><ol data-ref="41179532-5c51-46e1-b7b2-fb0d2383d51e"><li data-ref="c5e7a5f8-9b31-4f0d-8870-9db9f9424a27" data-item-num="1"><p class="" data-ref="45e8749a-7105-4358-a84d-77bb40cc6f72"><strong data-ref="1e2476cf-051e-4275-829e-a2537fa84c97">Independence from CMS constraints:</strong> You're not tied to a particular CMS's complex, opinionated, codebase and predetermined constraints.</p></li><li data-ref="9a929f4b-8f32-4a73-a966-b3a7e309f820" data-item-num="2"><p class="" data-ref="efa09e71-abbe-4367-801d-5f189178a97f"><strong data-ref="5833da50-e45d-44ac-9302-8ab0c06a6163">Flexibility</strong>: You have enormous flexibility to define the structure, design, and behavior of your publishing front end.</p></li><li data-ref="8abcdde8-8693-4dbe-9339-f221e7af3473" data-item-num="3"><p class="" data-ref="62c6d72c-d440-4ade-a879-f1f6bcccc00c"><strong data-ref="fc40306e-5120-4b46-8ca1-a594b82bc21b">Ease of Use:</strong>
+ Even with its high customisability, only a minimal amount of technical 
+knowledge is required to build your content portal using this approach.</p></li><li data-ref="edd3e18f-3492-41b5-817e-260e99da7e9a" data-item-num="4"><p class="" data-ref="e916bdc1-d6bf-47b5-aa27-e735d79978ab"><strong data-ref="fc1e5e53-d8c4-4fa1-b766-d08090cc637f">Lightweight and Efficient content delivery</strong>:
+ ACPs generate static HTML files, leading to fast-loading pages and 
+enhanced website performance. This is especially beneficial for users 
+with slow internet connections or when your site experiences high 
+traffic. This is also incredibly cheap when it comes to hosting costs as
+ opposed to the hosting costs of a heavy duty CMS.</p></li></ol><h2 id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_b4fc611a-548d-48e7-b767-a1937117e685" data-ref="9caf706d-1cb0-4205-a91f-126da5e6d875" data-id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_b4fc611a-548d-48e7-b767-a1937117e685" data-next-break-before="avoid">Publisher autonomy</h2><p class="" data-ref="0af1750e-1abd-4c4d-b574-3fa68dc4001e" data-break-before="avoid" data-following="following-1545e1c3-e6e3-48b9-b8aa-ab4ddfbcd616">One
+ further, major, advantage of this approach is that it liberates 
+publishers from dependency on third-party software vendors for altering 
+the CMS's internal logic. Traditionally, such alterations can be costly 
+and time-consuming, leaving publishers at the mercy of software vendors.
+ Particularly with proprietary software vendors, publishers have limited
+ options but to request or pay for changes. Even when successful, the 
+process of incorporating those changes is often protracted, as the 
+vendor has to modify their code base's internal logic to accommodate the
+ publisher's requirements.</p><p class="" data-ref="1a312d3a-7587-4fe4-abdc-f44dcb38b8e2">In
+ contrast,the Kotahi CMS allows publishers to collaborate with any 
+technician - be it an in-house staff member or a local web developer to 
+make these changes by simply editing text files. The required skill set 
+falls within the web development realm, which is a more accessible and 
+cost-effective field compared to traditional programming.</p><p class="" data-ref="d627a800-8ca6-4f8f-a82f-328209450dad">In
+ essence, this approach provides publishers with an escape route from 
+vendor lock-in, granting you greater autonomy and flexibility in 
+managing and customising your content.</p><h2 id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_f4681003-efa2-482b-86af-3f91edb7d33b" data-ref="f9133b5f-572c-4a7d-8dd0-d82803d35b50" data-id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_f4681003-efa2-482b-86af-3f91edb7d33b" data-next-break-before="avoid">Getting Stuck In</h2><p class="" data-ref="81ff08ed-10bd-4f9d-a8ba-fd9a804ad3e3" data-break-before="avoid" data-following="following-1545e1c3-e6e3-48b9-b8aa-ab4ddfbcd616">To
+ move ahead with advanced Kotahi CMS use it is best to join the support 
+channel at Coko and start talking to the folks there. At the moment this
+ level of customisation is not covered in this manual.</p>

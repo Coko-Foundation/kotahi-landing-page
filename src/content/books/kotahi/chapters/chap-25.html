@@ -1,156 +1,24 @@
 ---
-title: "Advanced CMS use"
-class: "component-body chapter"
+title: "Using the CMS Interface"
+class: "component-body  chapter  "
 order: 25
 ---
 
-      
-      
-      
-      
-      <p class="" data-ref="c52a8f3d-429c-45e9-b117-5014b3b17600" data-after-page="chapitre-ouverture" data-previous-break-after="page">
-        The Agile Digital Content Platforms (or ACP* for short), better known as
-        'static website generators' or 'headless CMS', is a game-changing
-        solution. With an ACP, publishers define the logic and organization of
-        their content using plain text files. This paradigm escapes the
-        'hard-coded' and predefined logic imposed by a GUI, and allows for
-        enormous flexibility for publishers wanting to tailor their content's
-        structure, design, and functionality.
-      </p>
-      <p class="" data-ref="8d6c8f68-053e-49c2-866c-78b1d42f79bc">
-        ACPs are not new in the 'web world'. There are
-        <a href="https://websitesetup.org/best-static-site-generators/?ref=robotscooking.com" rel="" target="blank" data-ref="bfae2505-aa4a-470e-ab61-755091afbeb1">plenty of these tools available</a>, the most popular of which are probably
-        <a href="https://www.11ty.dev/?ref=robotscooking.com" rel="" target="blank" data-ref="d3f86c35-a1dd-4dc9-a82e-38ec6af0eba9">11ty</a>,
-        <a href="https://gohugo.io/?ref=robotscooking.com" rel="" target="blank" data-ref="bd6ff878-da84-496f-bfb7-2fdcd93b2542">Hugo</a>
-        and
-        <a href="https://jekyllrb.com/?ref=robotscooking.com" rel="" target="blank" data-ref="7a1be8e1-1fe9-479f-9796-a25db3bbcf8a">Jekyll</a>.
-      </p>
-      <p class="" data-ref="ccebfaf1-4d66-4ff6-a669-310227a23d8e">
-        ACPs are also not new in the publishing world, but usage in this domain
-        is relatively rare. I think the rarity in publishing is due largely to
-        legacy thinking and narratives from incumbent vendors that are heavily
-        invested in their own technology. Consequently, most publishers think
-        that a traditional CMS is the only way there is to present their
-        content. Not so! The British Medical Journal
-        <a href="https://www.thinslices.com/insights/reinventing-bmj.com-front-end-development?ref=robotscooking.com" rel="" target="blank" data-ref="1ba6abd8-6905-486b-8305-183228152a3f">have used the ACP approach</a>,
-        <a href="https://www.getty.edu/publications/digital/digitalpubs.html?ref=robotscooking.com" rel="" target="blank" data-ref="164d441a-907d-4f47-ab30-54bd5b99903c">so has the Getty,</a>
-        and you can also have a look at a
-        <a href="https://livres.louvre.fr/vandyck/?ref=robotscooking.com" rel="" target="blank" data-ref="f6cbd9d7-497a-4b13-a258-b1c8aaf99c84">recent work by the Louvre</a>
-        made by Coko's ACP - FLAX. The scope illustrated by these projects,
-        built by prestigious organizations, should tell you that the ACP
-        approach is mature and mission ready, as well as giving you some idea of
-        the flexibility of content presentation that can be achieved.
-      </p>
-      <p class="" data-ref="24dcf49c-bed7-4a8a-997e-480ba702b221">
-        *<em data-ref="ddfcb3fd-b5d9-4eb7-8b1e-6a2a72a17bfb">Agile Digital Content Platform is a term used in this article for the
-          purpose of better explaining this technical category to publishers.
-          Many thanks to
-          <a href="https://kohl.consulting/?ref=robotscooking.com" rel="" target="blank" data-ref="9ffc8553-cc8b-4b7a-997d-2811a64a9cbd">Christian Kohl</a>
-          for the name.</em>
-      </p>
-      <h2 id="comp-number-8fdc5cb3-e8c6-4e48-9884-428184f8dc52_db81e03c-69ad-4282-b817-d1e3b7aee59a" data-ref="5cff9341-9405-4274-811e-73843334b18a" data-id="comp-number-8fdc5cb3-e8c6-4e48-9884-428184f8dc52_db81e03c-69ad-4282-b817-d1e3b7aee59a" data-next-break-before="avoid">
-        How it Works
-      </h2>
-      <p class="" data-ref="5da5d869-8bb4-4b21-bb22-4862871577cb" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        As an example, let's look at FLAX - an ACP developed by Coko for
-        publishing use cases, built on top of 11ty (an approach
-        <a href="https://github.com/thegetty/quire/?ref=robotscooking.com" rel="" target="blank" data-ref="63506bd6-6c30-4a4b-85da-efd35b3577f2">also adopted by the Getty</a>).
-      </p>
-      <p class="" data-ref="616b3d55-4a59-4be9-be6e-fc8c02cd4856">
-        With FLAX you edit text files that allow you to define three principle
-        items - your data, your content, and your layout. There is more to it
-        than this, but this idea is central to the ACP design.
-      </p>
-      <p class="" data-ref="385146df-6400-4184-bb54-111b977203e0">
-        Core to the paradigm is the idea that you can provide any data you want,
-        and surface it (and your content) in any kind of structure you want, as
-        described using just text files.
-      </p>
-      <p class="" data-ref="84031b3d-18db-4be9-b174-3f8bbb931ab7">
-        Furthermore, because the entire system is defined simply by a bunch of
-        text files, you can expose the directory tree to the user (which
-        contains these files), giving the user full control over the way their
-        content is presented.
-      </p>
-      <figure data-ref="8ac62f07-7aa1-4af1-81c1-4d618054b646">
-        <img src="/images/f2c0dc23528f_medium.png" alt="" data-fileid="333749c7-3cea-4307-b13d-4b66876619d3" data-ref="e0808bf6-9aa4-4b89-b40b-5fa0b8b47c79">
-        <figcaption id="060d2c5c-2c16-41b5-9cb2-759328daeaf5" class="decoration" data-ref="e4012e87-4d15-47e2-b5bd-d2162891d183" data-id="060d2c5c-2c16-41b5-9cb2-759328daeaf5">
-          FLAX directory tree.
-        </figcaption>
-      </figure>
-      <h2 id="comp-number-8fdc5cb3-e8c6-4e48-9884-428184f8dc52_514bb484-cf5b-465b-9ad1-44541f34fabf" data-ref="f494815e-0d2e-4335-a4c2-c648922e749e" data-id="comp-number-8fdc5cb3-e8c6-4e48-9884-428184f8dc52_514bb484-cf5b-465b-9ad1-44541f34fabf" data-next-break-before="avoid">
-        Advantages
-      </h2>
-      <p class="" data-ref="6ba2d5c2-5eea-40b9-a4ee-0a23a68d5c1f" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        The use of Agile Digital Content Platforms instead of a traditional CMS
-        provides many advantages:
-      </p>
-      <ol data-ref="d867a62e-0f85-4ec4-875c-83e70ef6b9f8">
-        <li data-ref="17247754-cbf8-4523-a682-70609bce1c62" data-item-num="1">
-          <p class="" data-ref="f92b0879-1b1b-43b0-a364-08c633de6e41">
-            <strong data-ref="a74d76a5-aee0-4645-b927-393b6e45ea2b">Independence from CMS constraints:</strong>
-            You're not tied to a particular CMS's complex, opinionated, codebase
-            and predetermined constraints.
-          </p>
-        </li>
-        <li data-ref="fc493f2a-4321-48da-8a46-1fa4b963b2aa" data-item-num="2">
-          <p class="" data-ref="25284bae-c059-4d80-a0fd-b50fee64773d">
-            <strong data-ref="0257f0b5-9624-4063-aa82-6ec8d5a70b06">Flexibility</strong>: You have enormous flexibility to define the structure, design,
-            and behavior of your publishing front end.
-          </p>
-        </li>
-        <li data-ref="6c7c6d9e-0c55-4262-ae7b-a33a70699f0d" data-item-num="3">
-          <p class="" data-ref="23b9b410-8f0d-4e10-aaec-0a077b202ff9">
-            <strong data-ref="c1151ab0-77a7-425d-87e3-2ce0fb715aa1">Ease of Use:</strong>
-            Even with its high customizability, only a minimal amount of
-            technical knowledge is required to build your content portal using
-            this approach.
-          </p>
-        </li>
-        <li data-ref="22127691-255e-45f7-8638-80698d4026bd" data-item-num="4">
-          <p class="" data-ref="ad239902-d160-4244-84e7-85d3e275ba58">
-            <strong data-ref="4f7c1f73-1e75-4ec0-81da-48feb1246e75">Lightweight and Efficient content delivery</strong>: ACPs generate static HTML files, leading to fast-loading pages
-            and enhanced website performance. This is especially beneficial for
-            users with slow internet connections or when your site experiences
-            high traffic. This is also incredibly cheap when it comes to hosting
-            costs as opposed to the hosting costs of a heavy duty CMS.
-          </p>
-        </li>
-      </ol>
-      <h2 id="comp-number-8fdc5cb3-e8c6-4e48-9884-428184f8dc52_c7a5611f-4f9a-4f7f-872d-a454a671a88a" data-ref="ec7e8980-4292-48ed-991e-33adbb1afe69" data-id="comp-number-8fdc5cb3-e8c6-4e48-9884-428184f8dc52_c7a5611f-4f9a-4f7f-872d-a454a671a88a" data-next-break-before="avoid">
-        Publisher Autonomy
-      </h2>
-      <p class="" data-ref="e9deddd6-feb2-4ff3-94db-44f7a8082750" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        One further, major, advantage of the Agile Digital Content Platform
-        (ACP) approach is that it liberates publishers from dependency on
-        third-party software vendors for altering the CMS's internal logic.
-        Traditionally, such alterations can be costly and time-consuming,
-        leaving publishers at the mercy of software vendors. Particularly with
-        proprietary software vendors, publishers have limited options but to
-        request or pay for changes. Even when successful, the process of
-        incorporating those changes is often protracted, as the vendor has to
-        modify their code base's internal logic to accommodate the publisher's
-        requirements.
-      </p>
-      <p class="" data-ref="1cfdc185-d7e8-4f4b-9b78-05667238e1a5">
-        In contrast, using an ACP allows publishers to collaborate with any
-        technician - be it an in-house staff member or a local web developer to
-        make these changes by simply editing text files. The required skill set
-        falls within the web development realm, which is a more accessible and
-        cost-effective field compared to traditional programming.
-      </p>
-      <p class="" data-ref="0e255aff-c3e3-493c-aeeb-7de03e0e8fbf">
-        In essence, this approach provides publishers with an escape route from
-        vendor lock-in, granting them greater autonomy and flexibility in
-        managing and customizing their content.
-      </p>
-      <h2 id="comp-number-8fdc5cb3-e8c6-4e48-9884-428184f8dc52_3347ea4d-6cfa-4b71-95ff-f42857605a08" data-ref="1c77c829-3dd3-4d0e-af56-d8949a00c943" data-id="comp-number-8fdc5cb3-e8c6-4e48-9884-428184f8dc52_3347ea4d-6cfa-4b71-95ff-f42857605a08" data-next-break-before="avoid">
-        How to do this?
-      </h2>
-      <p class="" data-ref="25adeb9c-c129-40e0-8ab5-4206ef7486a7" data-break-before="avoid" data-following="following-39fc880a-3c48-44af-afc7-30a2a1fa0916">
-        In essence you need a developer to assist you with this. The scope and
-        complexity fo what is achievable is beyond the limits of this manual.
-        Should you wish to go down this path please chat to the friendly folks
-        at Coko.
-      </p>
-    
+       <p class="" data-ref="bc732e58-bdb2-4c63-bf79-01f1e0ab8bc7" data-previous-break-after="page" data-after-page="chapitre-ouverture">The
+ CMS interface is provided for creating simpler publishing sites easily.
+ You can locate the controls under Settings→CMS. If you choose the first
+ of the items (‘Pages’) below the CMS selector, you will see the 
+following.</p><figure data-ref="9213f269-3f0c-48dc-9298-ca38b5af3a9e"><img src="/images/f93eed030982_medium.png" alt="" data-fileid="e2781e18-879a-4dc4-b899-840476ae4a9d" data-ref="78eaa5f0-e4c7-4609-a192-3c16ec29c318"></figure><p class="" data-ref="3f388715-469d-458d-ad0f-f171776ed731">Create new pages here and edit them with the editor provided.</p><p class="" data-ref="9a9dfda3-8556-4d02-9abc-6a8bf21aae79">To
+ add a new page, click the ‘+’ icon. The page won’t be added to the 
+publishing site until you include it in the menu and choose to publish 
+it. You can publish pages by clicking on the <strong data-ref="abe23139-726a-4cdb-8599-29984e61203b">Publish </strong>action.</p><p class="" data-ref="4333ea0d-5768-4117-81a9-73788165c63b">You
+ can fill out the new page title, the ‘stub’ (effectively the URL the 
+page will appear on), and then add the initial content. The editor also 
+supports image insertion.</p><h2 id="comp-number-e8b93328-fe41-4e4d-8a04-fa2dd7423c91_8783a978-32c1-4c6a-b873-70f055e22fa4" data-ref="8711e6ae-4c3d-4167-b919-7c524921ea60" data-id="comp-number-e8b93328-fe41-4e4d-8a04-fa2dd7423c91_8783a978-32c1-4c6a-b873-70f055e22fa4" data-next-break-before="avoid">Layout</h2><p class="" data-ref="12863eb6-7f18-4f22-9974-1ef6cf3b66c8" data-break-before="avoid" data-following="following-1545e1c3-e6e3-48b9-b8aa-ab4ddfbcd616">Layout of the page is accessed by clicking ‘Layout’ in the CMS menu.</p><figure data-ref="f183a026-b19d-4739-a683-3d584bb2c3bb"><img src="/images/e38ce350aa62_medium.png" alt="" data-fileid="a49f2478-e67a-473e-a803-81741718df70" data-ref="5f429f7c-95df-4eef-9109-3baf0fd67720"><figcaption id="486d058f-1ac5-4f46-82a6-066eaaf73776" class="decoration" data-ref="f59a0688-fa70-4f74-b79e-22ce05e25849" data-id="486d058f-1ac5-4f46-82a6-066eaaf73776"></figcaption></figure><p class="" data-ref="6d4b6ed5-e085-40eb-9237-fb98b35c7169">Here you have some basic settings for the brand, uploading a logo, and selecting a primary and secondary color.</p><h2 id="comp-number-e8b93328-fe41-4e4d-8a04-fa2dd7423c91_cf596fc0-c283-44d4-ba8d-7b59ad30da84" data-ref="1fd9809a-3a92-4a92-80cb-87ae7a0f0258" data-id="comp-number-e8b93328-fe41-4e4d-8a04-fa2dd7423c91_cf596fc0-c283-44d4-ba8d-7b59ad30da84" data-next-break-before="avoid">Header</h2><p class="" data-ref="42b7b9ff-4726-462d-a3eb-282c5f007564" data-break-before="avoid" data-following="following-1545e1c3-e6e3-48b9-b8aa-ab4ddfbcd616">In
+ the Header section, you can control the menu. The header section 
+appears on every page. Pages ordered top to bottom are displayed from 
+left to right as links in the header. Only selected pages are displayed 
+when published.</p><figure data-ref="b5bec9ed-63d3-4801-b5c8-a44006d100d2"><img src="/images/bc1f00070997_medium.png" alt="" data-fileid="1e867055-205c-4ff0-a3d5-804b50c7cf93" data-ref="fbdde845-59cd-4e3a-bd86-53156cd0ecb7"><figcaption id="9650acaa-8332-40e4-b56f-6d6a8f057ee5" class="decoration" data-ref="08477164-ac17-4355-b19f-0743f29542fc" data-id="9650acaa-8332-40e4-b56f-6d6a8f057ee5">Pages selected to appear in the header section on the publishing site (Flax).</figcaption></figure><figure data-ref="d7fa6413-da1b-4977-9b61-f8ee779bb44f"><img src="/images/fad7b38d230e_medium.png" alt="" data-fileid="08b50251-0244-4abf-a569-197f455d27a9" data-ref="1226b2f0-b87d-4038-8848-a1b919726435"><figcaption id="4948aa59-4e00-4d54-aa8c-5e411d166f64" class="decoration" data-ref="30d19c31-1629-49c7-9402-10755493d05e" data-id="4948aa59-4e00-4d54-aa8c-5e411d166f64">View of published header page links on the publishing site (Flax).</figcaption></figure><h2 id="comp-number-e8b93328-fe41-4e4d-8a04-fa2dd7423c91_860b3080-6caf-43b1-9b07-3360ecf79dba" data-ref="ce270ac7-a926-4860-a7fc-40d55773cf37" data-id="comp-number-e8b93328-fe41-4e4d-8a04-fa2dd7423c91_860b3080-6caf-43b1-9b07-3360ecf79dba" data-next-break-before="avoid">Footer</h2><p class="" data-ref="48c92772-f9c0-4099-8529-4c64bf07a176" data-break-before="avoid" data-following="following-1545e1c3-e6e3-48b9-b8aa-ab4ddfbcd616">In
+ the following options, you can configure what appears in the footer, 
+starting with partner logos and associated website link. Footers are 
+displayed on all pages.</p><figure data-ref="091d8a5f-a00d-46e7-8322-d72bc4dd9f50"><img src="/images/d3af5580fca4_medium.png" alt="" data-fileid="391412da-8152-497e-89c8-796178739611" data-ref="5fe7f8cf-ad22-4184-a8cc-677c7140cdb6"></figure><p class="" data-ref="1a9f6b76-67c4-4acd-b8b6-f2418e5d76f0">Next you can set the footer text.</p><figure data-ref="a1f1b11e-5843-46d8-a7e3-9ba7fd7f8930"><img src="/images/33dc762aa321_medium.png" alt="" data-fileid="9376be4d-7e39-4249-b5c1-77df684fc90f" data-ref="3db0d1e9-4081-4807-a516-e4951a601588"></figure><p class="" data-ref="f63276a7-b5a3-4230-8acb-8347004c4f0b">Lastly you can include links to additional pages in the footer (possibly items not in the topmost menu).</p><figure data-ref="04f9b878-1231-4372-a729-ac8f4f1ba6dd"><img src="/images/1dbad6c5b9f1_medium.png" alt="" data-fileid="38746f67-c2d3-4199-906e-74ef2328df6e" data-ref="807560a5-d424-4ddb-b7f8-03f2a4ed1802"><figcaption id="57639d8c-9776-49ce-9982-ee193a475188" class="decoration" data-ref="cedba89c-e21e-449b-a7e7-7add1d2ae91d" data-id="57639d8c-9776-49ce-9982-ee193a475188"></figcaption></figure><p class="" data-ref="76633b5d-d5ef-4888-88c9-9fd0cb39ca8a">When you press ‘Publish’, the updated settings will be pushed to your publishing site.</p>
