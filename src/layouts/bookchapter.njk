@@ -22,6 +22,7 @@
                 {{ content | addID(page.url) | safe }}
             </section>
             <section class="next-previous">
+            <!---
                 {# previous and next stuff #}
                 {% for item in collections.book %}
                     {% if item.data.order == order + 1 %}
@@ -39,6 +40,7 @@
                         </span>
                     {% endif %}
                 {% endfor %}
+                -->
             </section>
         </article>
     </main>
