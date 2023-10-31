@@ -69,8 +69,12 @@
   h2,
   h3 {
     color: var(--color-main);
+    margin-top: 1.2em;
+    margin-bottom: 0.1em;
+    /* 
     margin-top: 3em;
     margin-bottom: 1em;
+    */
   }
 
   & p {
