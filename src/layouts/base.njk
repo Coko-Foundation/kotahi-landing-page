@@ -24,6 +24,11 @@
                 <link rel="stylesheet" href="{{"/" | url }}css/{{ theme }}/book.css">
             {% endif %}
         {% endblock %}
+        {% block bookstyle %}
+            {% if page.url and "docs/" in page.url %}
+                <link rel="stylesheet" href="{{"/" | url }}css/{{ theme }}/book.css">
+            {% endif %}
+        {% endblock bookstyle %}
         <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
         <script src="/js/smtp.js"></script>
     </head>
@@ -32,18 +37,15 @@
             {% include "modules/menu.njk" %}
         {% endblock %}
         {% block lines %}
-            {# <div class="linesTest"> #}
-            {#     <div class="firstLine">{% include "modules/line.njk" %}</div> #}
-            {#     <div class="secondLine">{% include "modules/line.njk" %}</div> #}
-            {# </div> #}
             <div class="linesTest">
                 <div class="firstLine">{% include "modules/line.njk" %}</div>
-                {# <div class="secondLine">{% include "modules/line.njk" %}</div> #}
             </div>
         {% endblock lines %}
         {% block content %}
-            <h1>{{ title }}</h1>
-            {{ content | safe }}
+            <main>
+                <h1>{{ title }}</h1>
+                {{ content | safe }}
+            </main>
         {% endblock %}
         {% block further %}
             {% include "modules/sponsors.njk" %}
@@ -55,7 +57,8 @@
       {% include "js/form.js" %}
       {# {% include "js/hidemodal.js" %}#}
         </script>
-        {% block scripts %}{% endblock %}
+        {% block scripts %}
+        {% endblock %}
         <!-- Matomo -->
         <script type="text/javascript">
       var _paq = window._paq = window._paq || [];

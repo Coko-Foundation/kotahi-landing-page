@@ -1,0 +1,63 @@
+@font-face {
+  font-family: "source";
+  src: url("/font/SourceSans3-VariableFont_wght.ttf");
+  font-weight: 100 900;
+  font-style: normal;
+}
+@font-face {
+  font-family: "source";
+  src: url("/font/SourceSans3-Italic-VariableFont_wght.ttf");
+  font-weight: 100 900;
+  font-style: italic;
+}
+
+/*inria font*/
+
+@font-face {
+  font-family: "Inria Sans";
+  src: url("/font/InriaSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Inria Sans";
+  src: url("/font/InriaSans-RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+}
+@font-face {
+  font-family: "Inria Sans";
+  src: url("/font/InriaSans-Bold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Inria Sans";
+  src: url("/font/InriaSans-BoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+}
+
+:root {
+  --color-primary: rgb(47, 172, 102, 1);
+  --color-primary-light: rgb(213, 238, 224);
+  --color-secondary-dark: #704f79;
+  --color-secondary: #831da0;
+  /* color-secondary-light is not accessbile*/
+  --color-secondary-light: #b283d9;
+  --color-third: rgb(255, 115, 0);
+  --color-third-light: #ffc87c;
+  --color-third-dark: darkorange;
+  --color-body: black;
+  --color-grey: #efefef;
+
+  --color-main: #704f79;
+  --color-main-lighter: #e0dcea;
+  --color-link: var(--color-main);
+  --logoColor: var(--color-main);
+  --font-body: "source";
+  --font-menu: "Inria Sans";
+  --font-head: "source";
+  --font-link: "source";
+  --color-background: white;
+}

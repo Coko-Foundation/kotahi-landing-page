@@ -1,45 +1,28 @@
-/*book index*/
+@import url("../modules/_menu.css");
+@import url("../modules/_reset.css");
+@import url("../book/_book-variables.css");
+@import url("../modules/_fontface.css");
+@import url("../modules/_lines.css");
 
-:is(.book-index, .book-single) {
-  & main {
-    background: white;
-    max-width: 1200px;
-    margin: auto;
-    font-size: calc(1em + var(--text-zoom));
-    grid-column: 2 / -1;
-    display: block;
-    margin-top: 2em;
-    font-size: var(--font-size);
-    & h3 {
-      margin-bottom: 0.8em;
-      margin-top: 3em;
-    }
-    & h2 {
-      margin-top: 2em;
-      margin-bottom: 0.7em;
-    }
-    & article {
-      padding: 0;
-    }
-    & footer {
-      border-top: 2px solid var(--color-secondary);
-      bottom: 0;
-      position: sticky;
-    }
+.book-all {
+all: unset;
+}
+
+
+.book-index main {
+  background: var(--color-background, white);
+  padding: 3em;
+  max-width: 1200px;
+  margin: auto;
+  & article {
+    padding: 0;
+
+  background: var(--color-background, white);
   }
 }
-.book-index {
-  color: orange;
-  & main {
-    & header {
-      border-bottom: 4px solid var(--color-primary-light);
-      text-align: center;
-      margin-bottom: 3em;
-    }
-  }
-  & .coverbook {
-    display: none;
-  }
+
+.book-index main header {
+  text-align: center;
 }
 
 :is(.book-index, .book-single) .toc {
@@ -48,19 +31,6 @@
   margin: auto;
   margin-left: 3ch;
 
-  & ol {
-    list-style-type: none;
-    padding-top: 3em;
-    & li {
-      margin-top: 0.3em;
-      margin-bottom: 0.5em;
-    }
-    & ol {
-      display: none;
-      margin-top: 1em;
-      padding-top: 1em;
-    }
-  }
   & a {
     border-bottom: none;
     color: var(--color-secondary);
@@ -70,33 +40,61 @@
   }
 }
 
-.book-index {
-  & .booktitle {
-    font-size: 3em;
-  }
-  & .lvl-1 {
-    font-size: 2.5em;
-    margin-top: 3em;
-    color: orange !important;
-  }
-  & .lvl-2 {
-    font-weight: 400;
-    font-size: 1.2em;
-    margin-top: 3em;
-  }
+:is(.book-index, .book-single) .toc ol {
+  list-style-type: none;
+  padding-top: 3em;
+}
+:is(.book-index, .book-single) .toc ol ol {
+  display: none;
+  margin-top: 1em;
+  padding-top: 1em;
 }
 
+:is(.book-index, .book-single) li {
+  margin-top: 0.3em;
+  margin-bottom: 0.5em;
+}
+
+.book-index article a {
+  text-decoration: none;
+}
+
+.book-index article a:hover {
+  color: var(--color-secondary);
+}
+.book-index .booktitle {
+  font-size: 3em;
+}
+.book-index .lvl-1 {
+  font-size: 2.5em;
+  margin-top: 3em;
+  color: orange !important;
+}
+.book-index .lvl-2 {
+  font-weight: 400;
+  font-size: 1.2em;
+  margin-top: 3em;
+}
+.book-index .toc .toc {
+  line-height: 1.4;
+}
 .book-index ul .number {
   display: none;
 }
 
 .book-single main {
   display: grid;
-  background: white;
+  /* max-width: 0ch; */
+  padding: 2em 4ch;
   margin: auto;
-  margin: auto;
+  background: var(--color-background, white);
 }
 :is(.book-index, .book-single) main {
+  font-size: calc(1em + var(--text-zoom));
+  grid-column: 2 / -1;
+  display: block;
+  margin-top: 2em;
+  font-size: var(--font-size);
 }
 
 :is(.book-index, .book-single) section {
@@ -110,14 +108,11 @@
   color: var(--color-secondary);
 }
 .book-single .chap-number {
-  line-height: 1;
-  font-weight: 800;
   font-size: 3em;
-  margin-bottom: 0;
-  color: var(--color-primary-light);
-  font-size: 5em;
-  margin-bottom: 0;
-  line-height: 0;
+  margin-bottom:0;
+  font-weight: 800;
+  color:var(--color-primary);
+  /* position:absolute; */
 }
 :is(.book-index, .book-single) .next-previous {
   font-weight: 700;
@@ -163,7 +158,7 @@
   border: 7px solid var(--color-background);
   padding: 1em 3ch 1em 3ch;
   bottom: 10vh;
-  /* max-height: 80vh; */
+  max-height: 80vh;
   box-shadow:
     0 0 0 3px var(--color-background),
     0 0 0 3px inset var(--color-background);
@@ -237,6 +232,7 @@ button:hover span.label {
   color: var(--color-primary);
   margin-bottom: 2em;
   margin-top: 1em;
+  font-size: 4em;
 }
 
 .book-single h2 {
@@ -246,46 +242,49 @@ button:hover span.label {
 /* /the subtoc/ */
 
 .book-single {
+  grid-column: content;
+  /* padding: 2em; */
+}
+
+.book-single {
   & .previous {
     display: none;
   }
 }
-
 .book-single main {
-  /* position: absolute; */
   display: grid;
-  grid-template-columns: [subtoc-start] 400px [subtoc-end content-start] 1fr [content-end];
+  grid-template-columns: [subtoc-start] 340px  [subtoc-end content-start] 2fr [content-end];
   align-items: start;
-  gap: 4ch;
-  height:90vh;
-  margin: auto;
-  /* padding: 0 5em; */
- margin-top: 10vh;
-  /* padding-right: 3ch; */
-  padding-bottom: 10em;
+  max-width: 1800px;
+  gap: 3ch;
+  height: 90vh;
+  padding: 0;
   & article {
     margin: unset;
     padding: unset;
+    padding-left: 4ch;
   }
 }
 .book-single main .content {
-  overflow-y: auto;
-  padding-top: 4em;
+  overflow-y: scroll;
   height: 100%;
   & img {
     display: block;
     margin: 2em auto;
     width: 80%;
   }
+  & figure {
+    margin: 2em 4em 2em 0;
+  }
 }
-
 .book-single .subtoc {
   overflow-y: scroll;
   height: 100%;
   position: static;
   padding: 0;
+
+  padding-right: 4ch;
   padding-left: 2ch;
-  padding-right: 10ch;
   margin: 0;
   grid-column: subtoc;
   font-weight: 300;
@@ -334,26 +333,26 @@ button:hover span.label {
       padding-bottom: 8em;
     }
     .subtoc {
-      padding-bottom: 8em;
+            padding-bottom: 8em;
+
     }
+
   }
   a {
     text-align: center;
   }
   #toc {
     display: none;
-
-    &:target {
-      display: block;
-      position: fixed;
-      z-index: 300000;
-      inset: 9em 0;
-
-      padding: 3em 5ch;
-      height: calc(100vh - 9em);
-      overflow-y: scroll;
-      background: white;
-    }
+  }
+  #toc:target {
+    display: block;
+    position: fixed;
+    z-index: 300000;
+    inset: 4em 0 0;
+    padding: 3em 5ch;
+    z-index: 30000;
+    overflow-y: scroll;
+    background: white;
   }
 
   .next-previous {
@@ -369,23 +368,94 @@ button:hover span.label {
     background: var(--color-primary);
     color: var(--color-primary-light);
     border-bottom: none;
+    top: 0;
+    width: 100%;
+    z-index:30000;
+
   }
 
-}
+  a[href="#"] {
+        position: sticky;
+        top: .9em;
+ }
 
+  a[href="#toc"] {
+        position: sticky;
+        top: 4vh;
+        box-shadow: 0 -1em 0 0 var(--color-primary);
+ }
+
+  .subtoc .showcontent {
+    display: block;
+  }
+  .subtoc .toc-content {
+    display: none;
+  }
+}
 @media screen and (min-width: 801px) {
-  a[href="#toc"], 
+  a[href="#toc"],
   a[href="#"] {
     display: none;
   }
 }
 
-.book-single main {
-  & figcaption {
-    text-align: center;
+
+
+.book-single .subtoc .coverbook {
+  font-size:2em;
+}
+
+.book-index .subtoc .coverbook {
+  display: none;
+}
+
+
+.book-single, .book-index {
+  & main {
+    & h2 {
+      margin-top: 3em;
+      margin-bottom: 1em;
+    }
+    & h3 {
+      margin-top: 3em;
+      margin-bottom: 1em;
+    }
   }
-  & figure {
-    margin-bottom: 5em;
-    margin-top: 4em;
+}
+
+
+.subtoc ol, ul {
+  list-style-type: none;
+  
+  & li {
+    margin-bottom: .5em;
+
+  }
+}
+
+
+.book-single  article :is(p, li) {
+  max-width: 79ch;
+}
+
+.book-single article {
+  max-width: unset;
+}
+
+.book-index .coverbook {
+  display: none;
+
+
+}
+
+
+.book-single, .book-index {
+  & footer {
+    background: white;
+    color: var(--color-secondary);
+    padding-top: 1em;
+    overflow:hidden;
+    font-size: .7em;
+    bottom: 0;
   }
 }

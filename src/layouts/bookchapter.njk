@@ -1,29 +1,45 @@
 {% extends "base.njk" %}
-{% block bodyclass %}book-single{% endblock %}
+{% block bodyclass %}book-all book-single{% endblock %}
+{% block styles %}
+    {# nothing     #}
+{% endblock styles %}
 {% block content %}
     <main>
-        <a href="#toc">Table of contents</a>
         <aside class="subtoc">
+            <a href="#toc">Table of contents</a>
             {# table of content #}
             <div id="toc" class="toc-content">
-
                 <a href="#">Close table of contents</a>
-                
                 {% include "modules/booktoc.njk" %}
             </div>
         </aside>
         <article class="content">
-            {# {% include "./modules/nextprev.njk" %} #}
             <header>
-                    {% if order != 0 %}
-                <p class="chap-number">{{ order }}</p>
-{% endif %}
+                {% if order != 0 %}<p class="chap-number">{{ order }}</p>{% endif %}
                 <h1>{{ title }}</h1>
             </header>
             <section class="chap-content">
                 {{ content | addID(page.url) | safe }}
             </section>
-            {% include "./modules/nextprev.njk" %}
+            <section class="next-previous">
+                {# previous and next stuff #}
+                {% for item in collections.book %}
+                    {% if item.data.order == order + 1 %}
+                        <span class="next">
+                            <span style="display: block;">next</span>
+                            <a href="{{ item.url }}">{{ item.data.title }}</a>
+                        </span>
+                    {% endif %}
+                {% endfor %}
+                {% for item in collections.book %}
+                    {% if item.data.order == order - 1 %}
+                        <span class="previous">
+                            <span style="display: block;">previous</span>
+                            <a href="{{ item.url }}">{{ item.data.title }}</a>
+                        </span>
+                    {% endif %}
+                {% endfor %}
+            </section>
         </article>
     </main>
 {% endblock %}
@@ -31,6 +47,6 @@
 {% block further %}{% endblock %}
 {% block footer %}
     <footer>
-        {{book.licence | safe}}
+        {{ book.licence | safe }}
     </footer>
 {% endblock footer %}

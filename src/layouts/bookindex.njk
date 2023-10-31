@@ -1,23 +1,27 @@
 {% extends "base.njk" %}
-{% block bodyclass %}book-index{% endblock %}
+{% block bodyclass %}book-all book-index{% endblock %}
+{% block styles %}
+    {# nothing     #}
+{% endblock styles %}
 {% block content %}
     <main>
-        <header>
-            <h1 class="booktitle">{{ title }}</h1>
-            <section class="intro">
-                {{ content | safe }}
-            </section>
-        </header>
         <article>
-            <ul>
-                {% include "modules/booktoc.njk" %}
-            </ul>
+            <header>
+                <h1 class="booktitle">{{ title }}</h1>
+                <section class="intro">
+                    {{ content | safe }}
+                </section>
+            </header>
+            <aside class="subtoc">
+                <ul>
+                    {% include "modules/booktoc.njk" %}
+                </ul>
+            </aside>
         </article>
     </main>
 {% endblock %}
-
 {% block footer %}
-<footer>
-{{book.licence | safe}}
-</footer>
+    <footer>
+        {{ book.licence | safe }}
+    </footer>
 {% endblock footer %}

@@ -1,0 +1,121 @@
+.book-all {
+  & main {
+    font-family: var(--font-body);
+
+    & article {
+      margin: auto;
+      /* background: white; */
+      width: 100%;
+      & .chap-content {
+        max-width: 90ch;
+        background: white;
+      }
+      & header {
+        padding: 0;
+        margin-top: 6em;
+        margin-bottom: 3em;
+        color: var(--color-secondary-dark);
+        border-bottom: 1px solid var(--color-secondary);
+
+        & h1 {
+          padding-left: 2ch;
+          /* margin-left: 8ch; */
+          display: inline;
+        }
+        & .chap-number {
+          display: inline;
+          vertical-align: text-bottom;
+          padding-right: 0.5ch;
+          padding-left: 0.5ch;
+          z-index: -1;
+          font-size: 3em;
+          overflow: visible;
+          font-weight: 300;
+          background: var(--color-main);
+          /* font-style: italic; */
+          color: var(--color-main-lighter);
+          margin: 0;
+          /* position:absolute; */
+          line-height: 0;
+          /* z-index: 0; */
+        }
+      }
+
+      & p {
+        /* text-align: justify; */
+        hyphens: auto;
+        margin-bottom: 1em;
+      }
+      & ol,
+      ul {
+        & li {
+          margin-bottom: 0.5em;
+        }
+      }
+    }
+  }
+}
+
+.book-all article {
+  & h1,
+  h2,
+  h3 {
+    color: var(--color-main);
+    margin-top: 3em;
+    margin-bottom: 1em;
+  }
+
+  & p {
+    max-width: 80ch;
+  }
+  & figure {
+    border: 1px solid var(--color-main);
+    padding: 1em;
+    margin: 2em 0;
+    & figcaption {
+      margin-top: 0.8em;
+      font-size: 0.9em;
+      text-align: center;
+      font-style: italic;
+    }
+  }
+}
+
+.book-all footer {
+  color: var(--color-main);
+
+  text-align: center;
+  /* border-top: 2px solid var(--color-main); */
+  font-family: var(--font-body);
+  padding: 1em 3ch 0.4em;
+  font-size: 0.8em;
+}
+
+@media screen and (min-width: 901px) {
+  .book-all footer {
+    /* position: sticky; */
+    /* bottom: 0; */
+  }
+}
+
+.next-previous {
+  border-top: 1px solid var(--color-main);
+  text-align: center;
+  & :is(.next, .previous) {
+    display: block;
+    margin: 2em 0;
+    text-transform: lowercase;
+    font-style: italic;
+    & > span {
+      font-weight: 300;
+      padding-right:3ch;
+    }
+
+    & a {
+      font-weight:800;
+      color: var(--color-main);
+      font-size:1.3em;
+      text-decoration: none;
+    }
+  }
+}

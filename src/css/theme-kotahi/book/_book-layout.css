@@ -1,0 +1,115 @@
+.book-all {
+  & main {
+    max-width: 1200px;
+    margin: auto;
+    font-family: var(--font-body);
+    padding: 0;
+    height: 90vh;
+    overflow-y: auto;
+    display: grid;
+    grid-template-columns: [toc-start] minmax(300px, 1fr) [toc-end content-start] 3fr [content-end];
+    gap: 0 3ch;
+  }
+
+  & aside.subtoc {
+    padding: 2em 5ch;
+    grid-column: toc;
+    height: 100%;
+    width: 100%;
+    overflow-y: auto;
+  }
+
+  &.book-all article {
+    height: 100%;
+    overflow-y: auto;
+    /* padding-top: 8em; */
+    /* padding-bottom: 8em; */
+    & section {
+      margin: 2em auto;
+      max-width: 80ch;
+      padding: 2em 5ch;
+    }
+    & header {
+      margin: 2em auto;
+      margin-top: 8em;
+      padding: 0;
+      max-width: 80ch;
+    }
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .book-single main {
+    display: block;
+    height: unset;
+    & article {
+      padding: 2em 3em;
+    }
+    & article,
+    .subtoc {
+      height: auto;
+      overflow: auto;
+      padding-bottom: 8em;
+    }
+    .subtoc {
+      padding-bottom: 8em;
+    }
+  }
+  a {
+    text-align: center;
+  }
+  #toc {
+    display: none;
+  }
+  #toc:target {
+    display: block;
+    position: fixed;
+    z-index: 9999999999999999;
+    inset: 4em 0 0;
+    padding: 3em 5ch;
+    overflow-y: scroll;
+    background: white;
+  }
+
+  .next-previous {
+    display: none !important;
+  }
+
+  a[href="#toc"],
+  a[href="#"] {
+    display: block;
+    margin: 0 auto 2em;
+    width: max-content;
+    padding: 0.5em 0.7ch;
+    background: var(--color-main);
+    color:white;
+    border-bottom: none;
+    top: 0;
+    width: 100%;
+    z-index: 30000;
+  }
+
+  a[href="#"] {
+    position: sticky;
+    top: 0.9em;
+  }
+
+  a[href="#toc"] {
+    position: sticky;
+    top: 4vh;
+    box-shadow: 0 -1em 0 0 var(--color-main);
+  }
+
+  .subtoc .showcontent {
+    display: block;
+  }
+  .subtoc .toc-content {
+    display: none;
+  }
+}
+@media screen and (min-width: 901px) {
+  a[href="#toc"],
+  a[href="#"] {
+    display: none;
+  }
+}
