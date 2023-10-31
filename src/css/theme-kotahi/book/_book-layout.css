@@ -5,8 +5,8 @@
     font-family: var(--font-body);
     padding: 0;
     height: 90vh;
-    /* overflow-y: auto; */
-    overflow-y: hidden; 
+    overflow-y: auto; 
+    /* overflow-y: hidden; */ 
     display: grid;
     grid-template-columns: [toc-start] minmax(300px, 1fr) [toc-end content-start] 3fr [content-end];
     gap: 0 3ch;
