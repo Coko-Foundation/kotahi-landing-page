@@ -1,0 +1,72 @@
+{% extends "base.njk" %}
+{% block bodyclass %}book-all book-single{% endblock %}
+{% block styles %}
+    {# nothing     #}
+{% endblock styles %}
+{% block content %}
+    <main>
+        <aside class="subtoc">
+            <a href="#toc">Table of contents</a>
+            {# table of content #}
+            <div id="toc" class="toc-content">
+                <a href="#">Close table of contents</a>
+                {% if page.data.title != "Kotahi user guide" %}
+                    <h3 class="coverbook">
+                        <a href="{{ "/docs/" }}"><span class='subtoc-item-title'>Kotahi User Guide</span></a>
+                    </h3>
+                {% endif %}
+                <h3>
+                    <a href="Kotahi User Guide"></a>
+                </h3>
+                {% for item in collections.book %}
+                    <h3 class="{% if "part" in item.data.class %} lvl-1 {% elif "chapter" in item.data.class %} lvl-2 {% endif %} {% if page.url == item.url %}activepage{% endif %}">
+                        <a href="#chapter-{{ item.data.order }}">
+                            {% if item.data.order != 0 %}<span class="number">{{ item.data.order }}.</span>{% endif %}
+                            <span class='subtoc-item-title'>{{ item.data.title | markdownifyInline | safe }}</span></a>
+                    </h3>
+                {% endfor %}
+            </div>
+        </aside>
+        {% for chapter in collections.book %}
+            <article id="chapter-{{ chapter.data.order }}" class="content">
+                <header>
+                    {% if chapter.data.order != 0 %}<p class="chap-number">{{ chapter.data.order }}</p>{% endif %}
+                    <h1>{{ chapter.data.title }}</h1>
+                </header>
+                <section class="chap-content">
+                    {{ chapter.templateContent |  safe }}
+                </section>
+            </article>
+        {% endfor %}
+    </main>
+{% endblock %}
+{% block side %}{% endblock %}
+{% block further %}{% endblock %}
+{% block footer %}
+    <footer>
+        {{ book.licence | safe }}
+    </footer>
+{% endblock footer %}
+{% block scripts %}
+    <script>
+        //on load get first link
+  // Check if there is no hash in the URL
+      window.addEventListener('load', function () {
+            // Check if there is no hash in the URL
+            if (window.location.hash === "") {
+                // Add a specific hash
+                window.location.replace("#chapter-0");
+            }
+          document.querySelector(`a[href="${window.location.hash}"]`).classList.add("activepage");
+        });
+
+        // set the active when clicking
+            let toclist = document.querySelectorAll(".lvl-2, .lvl-1")
+            toclist.forEach(el =>{
+                el.addEventListener("click", function(event) {
+                    document.querySelector(".activepage")?.classList.remove("activepage");
+                    el.classList.add("activepage");
+                })
+            })
+    </script>
+{% endblock %}

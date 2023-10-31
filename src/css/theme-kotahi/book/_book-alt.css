@@ -1,0 +1,10 @@
+.book-single article {
+  display: none;
+  &:target {
+    display: block;
+  }
+}
+
+.activepage * {
+  font-weight:700;
+}

@@ -1,7 +1,7 @@
 .book-all {
   & main {
-    max-width: 1200px;
-    margin: auto;
+    /* max-width: 1200px; */
+    /* margin: auto; */
     font-family: var(--font-body);
     padding: 0;
     height: 90vh;

@@ -1,10 +1,10 @@
 ---
 title: Kotahi user guide
 authors: 
-layout: 'bookindex.njk'
+layout: 'bookchapter-alt.njk'
 #  menu: "user guide"
 theme: theme-kotahi
 book: "kotahi"
-permalink: "/docs/subindex.html"
+permalink: "/docs/"
 order: 900
 ---
