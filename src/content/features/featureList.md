@@ -162,8 +162,10 @@ permlaink: false
 {% feature "Author proofs" %}
 {% feature "Corrections" %}
 {% feature "Semantic tagging (XML markup)" %}
-{% feature "Automated citation parser", "23q2" %}
-{% feature "Math" %}
+{% feature "Automated citation parser"  %}
+{% feature "Inbrowser PDF CSS Editor", "23q3" %}
+{% feature "Inbrowser PDF Template Editor", "23q3" %}
+{% feature "Math Support" %}
 
 {% featureTitle "Publishing" %}
 {% feature "Customisable publishing" %}
