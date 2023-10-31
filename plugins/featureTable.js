@@ -8,7 +8,7 @@ module.exports = async function (eleventyConfig, options = {}) {
   <thead>
 		<tr>
 			<th>Features</th>
-			<th>Current</th>
+			<th>DONE</th>
 			<th>Q1 2023</th>
 			<th>Q2 2023</th>
 			<th>Q3 2023</th>
