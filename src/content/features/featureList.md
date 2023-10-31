@@ -2,6 +2,22 @@
 permlaink: false
 ---
 {% featureTable %}
+{% featureTitle "Upcoming Development" %}
+{% feature "COAR notify", "23q3" %}
+{% feature "ROR" , "23q3" %}
+{% feature "Scopus" , "23q3" %}
+{% feature "COAR Notify" , "23q3" %}
+{% feature "Inbrowser PDF CSS Editor", "23q3" %}
+{% feature "Inbrowser PDF Template Editor", "23q3" %}
+{% feature "Inbrowser CMS CSS Editor", "23q3" %}
+{% feature "Inbrowser CMS Template Editor", "23q3" %}
+{% feature "Interface to draft email notifications (frontend)", "23q3" %}
+{% feature "Plugin architecture" , "23q3" %}
+{% feature "Multitenancy (move data between groups)", "23q4" %}
+{% feature "Payment Processor" , "23q4" %}
+{% feature "Concurrent editing", "23q4" %}
+
+
 {% featureTitle "Stack" %}
 {% feature "Node" %}
 {% feature "React" %}
@@ -39,7 +55,7 @@ permlaink: false
 {% feature "COAR notify", "23q3" %}
 {% feature "DocMaps" %}
 {% feature "SSO Support" %}
-{% feature "FLAX" %}
+{% feature "FLAX (Kotahi CMS)" %}
 {% feature "ROR" , "23q3" %}
 {% feature "Scopus" , "23q3" %}
 {% feature "COAR Notify" , "23q3" %}
@@ -83,7 +99,7 @@ permlaink: false
 {% feature "Customisable workflows" %}
 {% feature "Frontend configuration manager" %}
 {% feature "Customisable manuscripts table display" %}
-{% feature "Payment Processor" , "23q3" %}
+{% feature "Payment Processor" , "23q4" %}
 
 {% featureTitle "Notifications and communications" %}
 {% feature "Live chat (editorial team)" %}
