@@ -1,11 +1,12 @@
 .book-all {
-  display: grid;
-  grid-template-rows: [topbar-start] 80px [topbar-end content-start] 1fr [content-end footer-start] auto [footer-end];
-  grid-template-columns: [content];
-  height: 100vh;
   & .topbar {
     grid-row: topbar;
-    grid-columns: content;
+    grid-column: content;
+    padding-bottom: 1em;
+    a {
+      text-decoration: none;
+      border-bottom: 0;
+    }
   }
 
   & main {
@@ -129,5 +130,15 @@
 
 footer {
   grid-row: footer;
-  grid-column:content;
+  grid-column: content;
+}
+
+@media screen and (min-width: 900px) {
+  .book-all {
+    display: grid;
+    grid-template-rows: [topbar-start] 80px [topbar-end content-start] 1fr [content-end footer-start] auto [footer-end];
+    grid-template-columns: [content-start] 1fr [content-end];
+    height: 100vh;
+    width: 100vw;
+  }
 }

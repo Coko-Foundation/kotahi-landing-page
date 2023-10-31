@@ -60,7 +60,7 @@
 
 /* topbar and menu */
 
-@media screen and (max-width: 1000px) {
+@media screen and (max-width: 900px) {
   .topbar {
     margin-top: 3em;
     gap: 2em;
@@ -125,6 +125,7 @@
     justify-content: center;
     height: auto;
     padding-top: 0;
+
   }
 
   .topbar .back-home {
