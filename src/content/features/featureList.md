@@ -3,7 +3,7 @@ permlaink: false
 ---
 {% featureTable %}
 {% featureTitle "Upcoming Development" %}
-{% feature "COAR notify", "23q3" %}
+{% feature "COAR notify integration", "23q3" %}
 {% feature "ROR" , "23q3" %}
 {% feature "Scopus" , "23q3" %}
 {% feature "COAR Notify" , "23q3" %}
@@ -153,7 +153,6 @@ permlaink: false
 {% feature "By role" %}
 {% feature "Date range filtering" %}
 {% feature "Status board" %}
-{% endfeatureTable %}
 
 {% featureTitle "Integrations" %}
 {% feature "Import API" %}
@@ -196,4 +195,5 @@ permlaink: false
 {% feature "Pagedjs (PDF rendering)" %}
 {% feature "Anystyle (Citation parser)" %}
 {% feature "FLAX (Publishing frontend)" %}
+{% endfeatureTable %}
 
