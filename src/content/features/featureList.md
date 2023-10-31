@@ -41,6 +41,8 @@ permlaink: false
 {% feature "SSO Support" %}
 {% feature "FLAX" %}
 {% feature "ROR" , "23q3" %}
+{% feature "Scopus" , "23q3" %}
+{% feature "COAR Notify" , "23q3" %}
 
 {% featureTitle "General" %}
 {% feature "Modern interface" %}
@@ -92,7 +94,7 @@ permlaink: false
 {% feature "Task notifications" %}
 {% feature "Presence indicators" %}
 {% feature "Create / customise email notification templates (backend)" %}
-{% feature "Interface to draft email notifcations (frontend)", "23q2" %}
+{% feature "Interface to draft email notifications (frontend)", "23q3" %}
 {% feature "Threaded discussions" %}
 
 {% featureTitle "Submission" %}
@@ -120,7 +122,7 @@ permlaink: false
 {% feature "Images" %}
 {% feature "Comments" %}
 {% feature "Track changes" %}
-{% feature "Concurrent editing", "23q2" %}
+{% feature "Concurrent editing", "23q4" %}
 {% feature "Asset manager" %}
 
 {% featureTitle "Editorial" %}
@@ -160,6 +162,7 @@ permlaink: false
 {% feature "Author proofs" %}
 {% feature "Corrections" %}
 {% feature "Semantic tagging (XML markup)" %}
+{% feature "Automated citation parser", "23q2" %}
 {% feature "Math" %}
 
 {% featureTitle "Publishing" %}
