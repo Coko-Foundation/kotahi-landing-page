@@ -88,6 +88,9 @@ permlaink: false
 {% featureTitle "Notifications and communications" %}
 {% feature "Live chat (editorial team)" %}
 {% feature "Live chat (with author)" %}
+{% feature "Chat moderation (editing / deleting)" %}
+{% feature "@ mentions" %}
+{% feature "Muting of notifications" %}
 {% feature "Video calls (editorial team)" %}
 {% feature "Email notifications" %}
 {% feature "Event notifications" %}
@@ -174,6 +177,9 @@ permlaink: false
 {% feature "Staged publishing" %}
 {% feature "Integrated CMS (FLAX)" %}
 {% feature "CMS (FLAX) management UI" %}
+{% feature "Inbrowser CMS CSS Editor", "23q4" %}
+{% feature "Inbrowser CMS Template Editor", "23q4" %}
+
 
 {% featureTitle "Reports" %}
 {% feature "Realtime reports" %}
