@@ -1,5 +1,5 @@
 {
-  "permalink": "/docs/{{title | slugify}}/",
+  "permalink": "/docs/{{order}}/",
   "book": "kotahi",
   "layout": "bookchapter.njk",
   "theme": "theme-kotahi"
