@@ -20,7 +20,7 @@ features:
       #### Kotahi can grow with you.
 
 
-      Kotahi grows with you. Our flexible workflows integrate seamlessly at every stage, from submission to publishing. We use open standards so your content integrates easily with third-party services for payments, analytics, multimedia, and more. Our pluggable architecture simplifies adding new capabilities like AI tools or virtual conferencing. Kotahi interoperates now and into the future.
+      Kotahi grows with you. We use open standards so your content integrates easily with third-party services for payments, analytics, multimedia, and more. Our pluggable architecture simplifies adding new capabilities like AI tools or virtual conferencing. Kotahi interoperates now and into the future.
     avatar: /static/images/uploads/kotahi-api.svg
   - name: Open
     text: >-
@@ -34,7 +34,7 @@ features:
       #### Kotahi works with you and your community, everywhere they are.
 
 
-      Our system is designed to enhance the author and publisher experience. We offer a seamless user experience with an easy-to-use interface and optimized layouts that are designed for readability and accessibility.
+      Our system is designed to enhance the researcher and publisher experience. We offer a seamless user experience with an easy-to-use interface and optimized layouts that are designed for readability and accessibility.
     avatar: /static/images/uploads/kotahi-browser.svg
   - name: Innovative
     text: >-
