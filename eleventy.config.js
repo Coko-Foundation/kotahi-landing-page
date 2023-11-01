@@ -44,8 +44,8 @@ module.exports = function(eleventyConfig) {
   });
 
   eleventyConfig.addCollection("sortedByOrder", function(collectionApi) {
-    return collectionApi.getAll().sort((a, b) => {
-      return Number(a.data.order) - Number(b.data.order);
+    return collectionApi.getAll().sort(function(a, b) {
+      return a.data.order - b.data.order;
     });
   });
 
