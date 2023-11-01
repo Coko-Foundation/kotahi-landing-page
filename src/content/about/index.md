@@ -7,12 +7,12 @@ menu: About
 order: 001
 # permalink: /index.html
 features:
-  - name: Compliant
+  - name: Modern Compliance
     text: >-
       #### Kotahi meets the latest publishing standards.
 
 
-      The platform is continuously evolving to keep pace with the evolving publishing landscape and new features added regularly. Our development teams are experts in publishing systems and technology and will work with you every step of the way to make sure that the platform is customized to meet your needs and migration is smooth.
+      Kotahi evolves with publishing standards. Our workflows meet the latest requirements for discoverability, integration, and accessibility. We optimize for modern compliance so you can focus on content. With Kotahi, trust your system adheres to current best practices.
     avatar: /static/images/uploads/kotahi-upToDate.svg
     cta: []
   - name: Interoperable
@@ -20,14 +20,14 @@ features:
       #### Kotahi can grow with you.
 
 
-      Our workflows are adaptable, and our platform integrates seamlessly with existing infrastructure at every stage of the process–from submission and review to production and writing and publishing. Our use of standards and commonly used technologies means your content is easily accessible to developers and third-party service integrations like payment processors or a separate mobile application. Event-driven architecture, plugins, and open software practices make integration with other services like video, text chat, and AI-powered tools a breeze.
+      Kotahi grows with you. Our flexible workflows integrate seamlessly at every stage, from submission to publishing. We use open standards so your content integrates easily with third-party services for payments, analytics, multimedia, and more. Our pluggable architecture simplifies adding new capabilities like AI tools or virtual conferencing. Kotahi interoperates now and into the future.
     avatar: /static/images/uploads/kotahi-api.svg
   - name: Open
     text: >-
       #### Kotahi uses open-source technologies and follows development best practices.
 
 
-      We are committed to being open in everything that we do. Our system can work with all content types including pre-prints, journal articles, datasets, and more. All content is fully accessible to data mining and indexing services, and our workflows and content are optimized for publishing to the web and third-party services like Crossref, PubMed, BioRvix, and Sciety.
+      We are committed to being open in everything that we do. Our system can work with all content types including preprints, journal articles, datasets, and more. All content is fully accessible to data mining and indexing services, and our workflows and content are optimized for publishing to the web and third-party services like Crossref, PubMed, BioRvix, and Sciety.
     avatar: /static/images/uploads/kotahi-openSource.svg
   - name: Intuitive
     text: >-
