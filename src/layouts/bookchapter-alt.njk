@@ -4,12 +4,12 @@
     {# nothing     #}
 {% endblock styles %}
 {% block content %}
+    <a href="#toc">Table of contents</a>
     <main>
         <aside class="subtoc">
-            <a href="#toc">Table of contents</a>
             {# table of content #}
             <div id="toc" class="toc-content">
-                <a href="#">Close table of contents</a>
+                <a href="javascript:history.back()">Close table of contents</a>
                 {% if page.data.title != "Kotahi user guide" %}
                     <h3 class="coverbook">
                         <a href="{{ "/docs/" }}"><span class='subtoc-item-title'>Kotahi User Guide</span></a>

@@ -33,11 +33,9 @@
     overflow-y: auto;
   }
 
-  &.book-all article {
+  & article {
     height: 100%;
     overflow-y: auto;
-    /* padding-top: 8em; */
-    /* padding-bottom: 8em; */
     & section {
       margin: 2em auto;
       max-width: 80ch;
@@ -57,16 +55,20 @@
     display: block;
     height: unset;
     & article {
-      padding: 2em 3em;
+      margin: 0;
+      padding: 0.5em 3em;
+      & header {
+        margin-top: 0;
+      }
     }
     & article,
     .subtoc {
       height: auto;
       overflow: auto;
-      padding-bottom: 8em;
+      /* padding-bottom: 8em; */
     }
     .subtoc {
-      padding-bottom: 8em;
+      /* padding-bottom: 8em; */
     }
   }
   a {
@@ -79,7 +81,7 @@
     display: block;
     position: fixed;
     z-index: 9999999999999999;
-    inset: 4em 0 0;
+    inset: 0 0;
     padding: 3em 5ch;
     overflow-y: scroll;
     background: white;
@@ -89,31 +91,6 @@
     display: none !important;
   }
 
-  a[href="#toc"],
-  a[href="#"] {
-    display: block;
-    margin: 0 auto 2em;
-    width: max-content;
-    padding: 0.5em 0.7ch;
-    background: var(--color-main);
-    color: white;
-    border-bottom: none;
-    top: 0;
-    width: 100%;
-    z-index: 30000;
-  }
-
-  a[href="#"] {
-    position: sticky;
-    top: 0.9em;
-  }
-
-  a[href="#toc"] {
-    position: sticky;
-    top: 4vh;
-    box-shadow: 0 -1em 0 0 var(--color-main);
-  }
-
   .subtoc .showcontent {
     display: block;
   }
@@ -121,8 +98,59 @@
     display: none;
   }
 }
-@media screen and (min-width: 901px) {
+
+@media screen and (max-width: 901px) {
+  .book-all .topbar {
+    margin-top: 1em;
+    /* margin-top: 0; */
+    top: unset;
+  }
+  .subtoc {
+    padding-bottom: 0;
+  }
+  a[href="#toc"] {
+    font-family: var(--font-body);
+    font-weight:600;
+    text-decoration: none;
+  }
   a[href="#toc"],
+  a[href="javascript:history.back()"],
+  a[href="#"] {
+    font-weight: 600;
+    display: block;
+    margin: 0 auto;
+    padding: 0.5em 0.7ch;
+    background: var(--color-main);
+    color: white;
+    border-bottom: none;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 30000;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  a[href="#toc"],
+  a[href="javascript:history.back()"],
+  a[href="#"] {
+    z-index: 9999999;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: unset;
+  }
+}
+@media screen and (min-width: 901px) {
+  .book-all main {
+    font-size: 0.8em;
+  }
+  .book-all article {
+    padding: 0 2ch;
+  }
+  a[href="#toc"],
+  a[href="javascript:history.back()"],
   a[href="#"] {
     display: none;
   }
