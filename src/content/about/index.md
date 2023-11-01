@@ -7,7 +7,7 @@ menu: About
 order: 001
 # permalink: /index.html
 features:
-  - name: Modern Compliance
+  - name: Compliant
     text: >-
       #### Kotahi meets the latest publishing standards.
 
@@ -41,14 +41,14 @@ features:
       #### Kotahi solves problems other publishing systems can’t solve.
 
 
-      We know building robust, functional software starts before you write the first line of code and continues until it reaches the user. Our information architects understand publishing workflows and the behaviour of authors and publishers alike. At the same time, they understand the importance of meeting quality standards and paying attention to the details so that every feature and function makes publishing better.
+      Our architects deeply understand publishing workflows to build robust, user-centric software. We design quality into every feature to enhance publishing. Our rigorous approach solves problems at their root. The result - a system optimized end-to-end for modern publishing.
     avatar: /static/images/uploads/kotahi-innovation.svg
   - name: Built by the Coko Community
     text: >-
       #### We believe in the power of collaboration.
 
 
-      We're proud to bring together multiple organizations and stakeholders who share our vision of building an open-source publishing toolset. Our community includes eLife, Amne, BioPhysics CoLab, Sciety, Novo Coronavirus Research Compendium (NCRC), and many others. Together, we're working to create a publishing system that is flexible, scalable, and accessible to all. Join us in our mission and become part of Coko Community today.
+      We're proud to bring together multiple organizations and stakeholders who share our vision of building an open-source publishing toolset. Our community includes eLife, Amnet, BioPhysics CoLab, Sciety, Novo Coronavirus Research Compendium (NCRC), and many others. Together, we're working to create a publishing system that is flexible, scalable, and accessible to all. Join us in our mission and become part of Coko Community today.
     avatar: /static/images/uploads/kotahi-community.svg
   - name: Kotahi by Coko
     text: Transform your publishing workflows.  Switch to Kotahi by Coko
