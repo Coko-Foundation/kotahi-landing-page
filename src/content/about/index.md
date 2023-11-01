@@ -48,7 +48,7 @@ features:
       #### We believe in the power of collaboration.
 
 
-      We're proud to bring together multiple organizations and stakeholders who share our vision of building an open-source publishing toolset. Our community includes eLife, Amnet, BioPhysics CoLab, Sciety, Novo Coronavirus Research Compendium (NCRC), and many others. Together, we're working to create a publishing system that is flexible, scalable, and accessible to all. Join us in our mission and become part of Coko Community today.
+      We're proud to bring together multiple organizations and stakeholders who share our vision of building an open-source publishing toolset. Our community includes eLife, Amnet, BioPhysics CoLab, Sciety, Novel Coronavirus Research Compendium (NCRC), and many others. Together, we're working to create a publishing system that is flexible, scalable, and accessible to all. Join us in our mission and become part of Coko Community today.
     avatar: /static/images/uploads/kotahi-community.svg
   - name: Kotahi by Coko
     text: Transform your publishing workflows.  Switch to Kotahi by Coko
