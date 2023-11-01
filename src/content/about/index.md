@@ -24,7 +24,7 @@ features:
     avatar: /static/images/uploads/kotahi-api.svg
   - name: Open
     text: >-
-      #### Kotahi uses open-source technologies and follows development best practices.
+      #### Kotahi uses open-source technologies and is optimised for open.
 
 
       We are committed to being open in everything that we do. Our system can work with all content types including preprints, journal articles, datasets, and more. All content is fully accessible to data mining and indexing services, and our workflows and content are optimized for publishing to the web and third-party services like Crossref, PubMed, BioRvix, and Sciety.
