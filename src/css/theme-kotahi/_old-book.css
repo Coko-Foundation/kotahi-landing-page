@@ -319,7 +319,7 @@ button:hover span.label {
   color: purple;
 }
 
-@media screen and (max-width: 800px) {
+@media screen and (max-width: 900px) {
   .book-single main {
     display: block;
     height: unset;

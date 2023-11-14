@@ -1,0 +1,73 @@
+{% extends "base.njk" %}
+{% block content %}
+    <article>
+        <header class="intro">
+            <h1>{{ title }}</h1>
+            {% if subtitle %}<p class="subtitle">{{ subtitle }}</p>{% endif %}
+        </header>
+        <section class="videolist">
+            <ul>
+                {% for video in collections.kotahivids %}
+                    <li id="{{ video.id }}">
+                        <a id="vidlink-{{ video.name | slugify }}"
+                           href="#vid-{{ video.name | slugify }}">
+                            <img src="https://peertube.coko.foundation{{ video.thumbnailPath }}"
+                                 alt="thumbnail for the video named: {{ video.name }}">
+                            <div class="meta">
+                                <date datetime="{{ video.publishedAt }}">{{ video.publishedAt | fulldate }}</date>
+                                <h2>
+                                    {{ video.name }} <span class="duration">{{ video.duration | formattime | safe }}</span>
+                                </h2>
+                                <p>{{ video.truncatedDescription | safe }}</p>
+                            </div>
+                        </a>
+                    </li>
+                    <article id="vid-{{ video.name | slugify }}" class="videocontent">
+                        <header class="intro">
+                            {# <date datetime="{{ video.publishedAt }}">{{ video.publishedAt | fulldate }}</date> #}
+                            {# <h1>{{ video.name }}</h1> #}
+                            {# <p class="description">{{ video.truncatedDescription | safe }}</p> #}
+                        </header>
+                        <div class="aspect-ratio">
+                            <iframe class="video"
+                                {# width="560" #}
+                                {# height="315" #}
+                                sandbox="allow-same-origin allow-scripts allow-popups"
+                                loading="lazy"
+                                title="{{ video.name }}"
+                                src="https://peertube.coko.foundation/videos/embed/{{ video.uuid }}"
+                                frameborder="0"
+                            allowfullscreen></iframe>
+                        </div>
+                        <a class="video-closelink" href="#vidlink-{{ video.name | slugify }}">Close video</a>
+                    </article>
+                {% endfor %}
+            </ul>
+        </section>
+        <section class="hiddenvids">
+            {% for video in collections.kotahivids %}{% endfor %}
+        </section>
+    </article>
+{% endblock %}
+{% block scripts %}
+    <script>
+    /**
+ * Stop all iframes or HTML5 <video>'s from playing
+ */
+var stopVideos = function () {
+	var videos = document.querySelectorAll('iframe, video');
+	Array.prototype.forEach.call(videos, function (video) {
+		if (video.tagName.toLowerCase() === 'video') {
+			video.pause();
+		} else {
+			var src = video.src;
+			video.src = src;
+		}
+	});
+};
+
+    window.onhashchange =  stopVideos;
+
+
+    </script>
+{% endblock scripts %}

@@ -69,7 +69,7 @@ svg #baseline {
   justify-content: space-between;
   margin: 0;
   flex-wrap: wrap;
-  gap: 3ch;
+  gap: 1ch;
 }
 
 .menu ul li {

@@ -5,6 +5,7 @@
   --color-secondary: #831da0;
   /* color-secondary-light is not accessbile*/
   --color-secondary-light: #b283d9;
+  --color-secondary-lighter: #d5cadf;
   --color-third: rgb(255, 115, 0);
   --color-third-light: #ffc87c;
   --color-third-dark: darkorange;

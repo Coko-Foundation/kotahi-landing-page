@@ -1,0 +1,44 @@
+{% extends "base.njk" %}
+{% block bodyclass %}
+     book-single
+{% endblock bodyclass %}
+{% block content %}
+    <a href="#toc">Table of contents</a>
+    <main>
+        <aside class="subtoc">
+            {# table of content #}
+            <div id="toc" class="toc-content">
+                <a href="javascript:history.back()">Close table of contents</a>
+                {% for item in collections.kotahivids %}
+                    <a href="#vid-{{ iten.name | slugify }}">
+                        <h3>
+                            <span class="subtoc-item-title">{{ item.name }}</span>
+                        </h3>
+                    </a>
+                {% endfor %}
+            </div>
+        </aside>
+        {% for video in collections.kotahivids %}
+            <article id="vid-{{ video.name | slugify }}" class="content">
+                <header class="intro">
+                    <date datetime="{{ video.publishedAt }}">{{ video.publishedAt | fulldate }}</date>
+                    <h1>{{ video.name }}</h1>
+                    <p class="description">{{ video.truncatedDescription | safe }}</p>
+                </header>
+                <div class="aspect-ratio">
+                    <iframe class="video"
+                            width="560"
+                            height="315"
+                            sandbox="allow-same-origin allow-scripts allow-popups"
+                            title="{{ video.name }}"
+                            src="https://peertube.coko.foundation/videos/embed/{{ video.uuid }}"
+                            frameborder="0"
+                            allowfullscreen></iframe>
+                </div>
+            </article>
+        {% endfor %}
+    </main>
+{% endblock %}
+{% block side %}{% endblock %}
+{% block further %}{% endblock %}
+
