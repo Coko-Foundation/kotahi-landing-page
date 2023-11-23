@@ -6,7 +6,7 @@
         {{ content | safe }}
         <nav class="menu hide" role="main">
             <ul>
-                {% for item in collections.sortedByOrder %}
+            {% for item in collections.menuitems %}
                     {% if item.data.menu.length %}
                         <li class="{% if item.url == page.url %}active{% endif %}">
                             <a href="{{ item.url }}">{{ item.data.menu }}</a>
