@@ -5,7 +5,7 @@ permlaink: false
 {% featureTitle "Upcoming Development" %}
 {% feature "Inbrowser CMS CSS Editor", "23q4" %}
 {% feature "Inbrowser CMS Template Editor", "23q4" %}
-{% feature "Plugin architecture" , "23q3" %}
+{% feature "Plugin architecture" , "23q4" %}
 {% feature "Multitenancy (move data between groups)", "23q4" %}
 {% feature "Payment Processor" , "23q4" %}
 {% feature "Concurrent editing", "23q4" %}
