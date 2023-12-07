@@ -121,7 +121,7 @@ permlaink: false
 {% feature "Task notifications" %}
 {% feature "Presence indicators" %}
 {% feature "Create / customise email notification templates (backend)" %}
-{% feature "Interface to draft email notifications (frontend)", "23q3" %}
+{% feature "Interface to draft email notifications (frontend)" %}
 {% feature "Threaded discussions" %}
 
 {% featureTitle "Article Editing" %}
