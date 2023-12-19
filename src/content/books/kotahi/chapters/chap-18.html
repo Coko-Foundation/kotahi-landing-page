@@ -1,21 +1,17 @@
 ---
-title: "Building a Decision/Evaluation Form"
+title: "Building a Reviewer Form"
 class: "component-body  chapter  "
 order: 18
 ---
 
-       <p class="" data-ref="0a3dd2ec-ee07-4619-abc9-996e1493976b" data-previous-break-after="page" data-after-page="chapitre-ouverture">The
- decision/evaluation form builder allows customisation of the controls 
-on the Decision tab in the manuscript review interface. This enables 
-capturing nuanced details of your evaluation workflows.</p><p class="" data-ref="74da2711-ba59-4350-9be9-f5340aa91ed9">The form builder provides advantages such as:</p><ul data-ref="d6c4a2fb-d891-460a-8ab3-1bb795e4d7a5"><li data-ref="c1f53def-cd5d-4166-96e2-39583f7329bf"><p class="" data-ref="aeff416c-4d20-4ed0-9144-d2c94b906123">adding
- custom fields related to the decision itself, like evaluation criteria 
-ratings, rather than just a basic accept/reject choice</p></li><li data-ref="121fd81b-c515-4d58-8ebe-53b5c8037574"><p class="" data-ref="d4df180e-4ac1-4bbd-abf3-0b9d6cf29b77">incorporating additional metadata fields beyond the core decision, such as status markers, that relate to workflow steps</p></li><li data-ref="0f8e83b0-0ea9-4143-a941-e31d99d7c5a4"><p class="" data-ref="303bd57a-b445-4c10-83a7-a5fa4c93ba36">guiding editors/curators to provide structured inputs through smart form design, rather than just freeform comments</p></li><li data-ref="3c15c2b4-e52c-4bf8-abee-932abaf13678"><p class="" data-ref="731d4212-8731-4882-9e22-3966a5c0a51e">collecting consistently structured data across all decisions for better reporting and analytics</p></li><li data-ref="272e737a-6284-4a3d-b3be-747bcd6e7c22"><p class="" data-ref="02ca6e7d-4552-4961-98bb-818e089c92e4">adapting the decision inputs over time by altering the form fields to fit evolving needs</p></li><li data-ref="497e57a7-5e11-4dd0-8bc4-ccf1b7d86d2b"><p class="" data-ref="47caccfc-49f2-4fc6-9373-05982225a591">streamlining the decision process by focusing inputs on what's most relevant</p></li></ul><p class="" data-ref="d1dc347d-1d53-441e-8ba5-dae32028e6a4">The
- flexibility to customise the editor/reviewer decision form allows the 
-creation of optimised workflows for evaluation. This moves beyond basic 
-decisions to gather meaningful metadata that informs the publishing 
-process.</p><p class="" data-ref="4c9ae754-ba3c-4353-aec7-37987e1b2b9c">To get started, choose Settings→Forms→Decision.</p><figure data-ref="d8d71fe7-a127-439d-802b-266b005f65f5"><img src="/images/82b41b2f1971_medium.png" alt="" data-fileid="d1165357-cc0c-49d5-8554-9a97ccc9df52" data-ref="b7862a44-d240-4d31-bd1c-7104ba54a53d"></figure><p class="" data-ref="02e2257e-e5ee-43b0-b3d9-9cfb48e98e9b">The
- above image shows a completed decision form. Building a decision form 
-is essentially the same process as building a submission form (see 
-documentation).</p><h3 data-ref="3a2e9c6f-86c7-4b95-a49b-d42e33e159bf" data-next-break-before="avoid">Support for multiple decision forms</h3><p class="" data-ref="4ca939db-36de-4da4-bb99-a92e222ce045" data-break-before="avoid" data-following="following-1545e1c3-e6e3-48b9-b8aa-ab4ddfbcd616">Currently, you can create multiple submission forms but only a single form can be selected for use. Only the <strong data-ref="cea59510-fbc6-4c3e-b782-f13928e7fd21">Form purpose identifier</strong> field populated with ‘decision’ will be available to editors.</p><p class="" data-ref="d6c994fe-f358-44c1-a4ae-ab9fc4334f32">Furthermore,
- if your workflow supports a decision of ‘Accept’, ‘Revise’ and ‘Reject’
- then you can use a RadioGroup form field type, set the <strong data-ref="24f1a2cc-7fe0-4d21-b170-65453a3fef84">Name (internal field name) </strong>to ‘verdict’ and configure the settings as follows;</p><ul data-ref="1c19263b-2a04-4424-b9ab-7237f59bd321"><li data-ref="249560e0-65b5-4f8f-bdad-28499eae6b47"><p class="" data-ref="6ac9cd5f-d2cf-4c7d-a6c9-f3126d5dfea5">selecting ‘Accept’ will enable the ‘Publish’ action</p></li><li data-ref="e4b9a711-e7a2-4ca9-a6f7-1de8223ab5ea"><p class="" data-ref="fa23db93-7e7d-4326-b05b-9446e3502a80">selecting ‘Revise’ will allow the author to submit a new version</p></li><li data-ref="9abc7cac-115b-42b9-8d5e-bba6577bdb0d"><p class="" data-ref="eda31c62-f918-4039-9503-ccffbbee2882">selecting ‘Reject’ will disable the ‘Publish’ action</p></li></ul><figure data-ref="9699b8fd-8f1a-481a-925d-a07a98bfd762"><img src="/images/bbd9757826b8_medium.png" alt="" data-fileid="4a7362e3-5668-4fc4-a9aa-cf2e7d6917b1" data-ref="805c1758-69cd-42cc-8c6d-4920c627d654"></figure><p class="" data-ref="2c85593f-0117-40f3-b269-ba081727e071">You will need to set the <strong data-ref="81cf4796-4222-4861-a8a2-84f1d748aa1e">Name (internal field name) </strong>to ‘verdict’ to enable this functionality. <br data-ref="7d05352d-93ea-43ed-ac0a-dd130dc2b785"></p>
+      
+        <p class="">You
+ can build your own reviewer form through the form settings. Tailored 
+reviewer forms focus the process, reduce fatigue, provide guidance, 
+collect consistent structured data, and adapt over time. This ultimately
+ leads to more robust, useful reviewer feedback and analytics.</p><p class="">To get started choose Settings→Forms→Review.</p><figure><img src="/images/5e335525c916_medium.png" alt="" data-fileid="2b91aeca-819c-4561-8f7a-f852516dcfbf"></figure><p class="">The
+ above image shows a completed reviewer form. Building a review form is 
+essentially the same process as building a submission form (see 
+documentation).</p><p class="">It is important to note that 
+Kotahi enables individualised and shared reviews. These two options are 
+not controlled here (see documentation on reviews).</p><h3>Support for Multiple Review Forms</h3><p class="">Currently, you can create multiple review forms but only a single form can be selected for use. Only the <strong>Form purpose identifier </strong>field populated with ‘review’ will be available to reviewers.</p>

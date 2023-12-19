@@ -1,7 +1,28 @@
 ---
-title: "☙ The Kotahi CMS ❧"
+title: "Email Templates"
 class: "component-body  chapter  "
 order: 23
 ---
 
-       
+      
+        <p class="">You
+ can view, edit and/or create email notification templates here. All 
+templates appear as options to assign in the event in the Configuration 
+manager, recipients in the Task manager and when sending an ad-hoc 
+Notification.</p><figure><img src="/images/03f423e9295c_medium.png" alt="" data-fileid="849e5a8b-3136-4508-a32d-5ed82ba28b24"></figure><p class="">Group Managers can create a new template or edit an existing template from the Settings&gt;Email page.</p><p class="">Email
+ body content can be personalised using the Handlebars.js variables 
+framework. A set of variables map to select metadata content that is 
+either system-generated (e.g. manuscript id) or captured in a form (e.g.
+ manuscript title).</p><p class="">These initial variables 
+allow for the insertion of text and hyperlinks in the body content of an
+ email notification template e.g. Manuscript titles, sender/recipient 
+usernames, manuscript ids etc.</p><p class="">A list of variables that can be used include:</p><ol><li><p class="">Manuscript title - &#123;&#123; manuscriptTitle }}</p></li><li><p class="">Group login link - &#123;&#123;&#123; loginLink }}}</p></li><li><p class="">Sender name - &#123;&#123; senderName }}</p></li><li><p class="">Recipient name - &#123;&#123; recipientName }}</p></li><li><p class="">Author name - &#123;&#123; authorName }}</p></li><li><p class="">*Manuscript link (URL) - &#123;&#123;&#123; manuscriptLink }}}</p></li><li><p class="">Manuscript title link (<code>submission.link</code>) - &#123;&#123;&#123; manuscriptTitleLink }}}</p></li><li><p class="">Manuscript number (<code>shortId</code>) - &#123;&#123; manuscriptNumber }}</p></li></ol><p class="">*This
+ link is adapted based on the receiver's role. If an editor receives an 
+email notification that includes a link to a Manuscript in Kotahi - the 
+link will point to the Control panel. If the recipient is a reviewer, 
+the link will direct the user to the Review page and the author to the 
+Submission page.</p><p class="">Group Managers can manually add
+ a CC  from the Emails&gt;Email template&gt;CC field, allowing someone 
+apart from the primary recipient to receive a copy of the email. 
+Selecting the checkbox will CC all editors assigned to a manuscript into
+ the email notification when sent. </p><figure><img src="/images/3195d5074159_medium.png" alt="" data-fileid="8f44ee86-0cf6-4d1b-8dae-c12e9bb53a32"></figure>

@@ -1,10 +1,86 @@
 ---
-title: "Email Templates"
+title: "Configuration"
 class: "component-body  chapter  "
 order: 22
 ---
 
-       <p class="" data-ref="d3def679-1e24-4f0f-9cfb-09d2b00edcb9" data-previous-break-after="page" data-after-page="chapitre-ouverture">You
- can view all email notification templates here. All templates appear as
- options to assign in the event in the Configuration manager, recipients
- in the Task manager and when sending an ad-hoc Notification.</p><figure data-ref="3d3951d4-c3c2-4256-beca-e346c27e4862"><img src="/images/03f423e9295c_medium.png" alt="" data-fileid="849e5a8b-3136-4508-a32d-5ed82ba28b24" data-ref="5d6cbb4d-ae0b-40a0-8bb7-4aa4de77da3f"></figure><p class="" data-ref="c4af6117-6b12-4fa2-ad29-e31d551a9f86">Changes, deletions and additions to email templates currently need to be done by a developer (about to change shortly).</p><p class="" data-ref="f2f837e8-9a85-4317-ae74-f6c6671fe90a">A list of short codes that can be used include:</p><ol data-ref="f4a047b0-f0d9-433f-810e-16b87ffc3ff3"><li data-ref="237b39b7-0b7b-45be-a590-8e72190cc3f0" data-item-num="1"><p class="" data-ref="fed527fa-42f8-4369-a85a-dd996cf08f0b">&#123;&#123; currentUser &#125;&#125; - the person that sent the message</p></li><li data-ref="4a6072ab-ad7e-42b4-ab5a-274aba491336" data-item-num="2"><p class="" data-ref="1ffde629-77ad-4451-9837-7b0dddfa49fe">&#123;&#123; recipientName &#125;&#125; - the recipient name of the email</p></li><li data-ref="cb9dcd8e-92c8-40f8-b56e-fdcf886a03a8" data-item-num="3"><p class="" data-ref="35c2df39-f57e-4f45-8b3c-2deb97072ac6">&#123;&#123; discussionUrl &#125;&#125; - a direct link to the discussion (if applicable)</p></li><li data-ref="ded6b748-e007-4a1a-acd2-2bf289c4e291" data-item-num="4"><p class="" data-ref="f6405053-dbae-47f5-9d86-53ca2fc4316e">&#123;&#123;&#123; acceptInviteLink &#125;&#125;&#125; - generates a direct link to accept an invitation to be associated with a research object as an author</p></li><li data-ref="ced17fb5-e10c-48f7-994e-d049d90aa5c0" data-item-num="5"><p class="" data-ref="588f317f-df0b-4b32-8ec6-de872adc41f3">&#123;&#123;&#123; declineInviteLink &#125;&#125;&#125; - generates a reject link to a invitation</p></li><li data-ref="213f43af-10cf-4b33-8d3e-b2b836007c64" data-item-num="6"><p class="" data-ref="d1ad182e-d763-40bc-a1ff-25874bb76137">&#123;&#123;&#123; manuscriptLink &#125;&#125;&#125; - link to the research objects submission</p></li></ol>
+      
+        <p class="">This page shows general settings for configuring many aspects of Kotahi. To access this page choose Settings→Configuration.</p><figure><img src="/images/52496020e984_medium.png" alt="" data-fileid="3e064a1f-cb1e-4cd0-a89a-c9eb584a5e91"></figure><p class="">There
+ is a lot here! Let’s go through the controls one by one, top to bottom.
+ This will be a long story as there is some context that we need to give
+ for some of the items.</p><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_0">Instance type</h2><p class="">Kotahi
+ can be configured to meet many types of workflows and use cases (see 
+section titled ‘Pre-configured workflows’). What is also very powerful 
+is that Kotahi comes with some preset configurations you can choose 
+from. We call these ‘archetypes’. Typically you cannot change this 
+setting for a group (tenant) in Kotahi once it has been set by the 
+administrator. However, you can create as many groups as you like, each 
+with its own archetype. Instance types are set by a developer via the 
+system configuration (.env) file.</p><p class="">It is also 
+possible to create a workflow and save it as a template but at this 
+moment you will need a developer to do this for you.</p><p class="">Instance types at the moment include:</p><ol><li><p class=""><strong>aperture</strong> - a typical Journal workflow</p></li><li><p class=""><strong>colab</strong> - a PRC workflow</p></li><li><p class=""><strong>elife</strong> - submit, review and publish from a single form</p></li><li><p class=""><strong>ncrc</strong> - submit, review and publish from a single form, and import preprints</p></li></ol><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_1">Group identity</h2><p class="">Enables you to set basic branding for your group.</p><figure><img src="/images/9bdd91cf5745_medium.png" alt="" data-fileid="ec7755b3-27ee-413c-b97c-b8b458572ca2"></figure><p class=""><strong>Brand name</strong>
+ - this enables you to set the name of the group. The group name is 
+displayed in a dropdown menu at login time for installations with 
+multiple groups.</p><p class=""><strong>Brand primary color</strong> - used for the left hand menu, some buttons, and title texts.</p><p class=""><strong>Brand secondary color</strong> - used for additional highlighting.</p><p class=""><strong>Logo</strong> - the logo for the group. At this moment there is no manual upload.</p><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_2">Dashboard</h2><p class="">In Kotahi, you can change the landing page for users as the first page they arrive at after they log in.</p><figure><img src="/images/ac9eecae5ab4_medium.png" alt="" data-fileid="8b11c756-d99b-473f-acc3-6fc07f73ea9f"></figure><p class="">The Landing page settings allows you to choose from either the <strong>Dashboard</strong> or the <strong>Manuscripts </strong>page
+ as the landing page. The Dashboard is probably the most common use case
+ but in flatter hierarchies, the entire community may wish to have 
+access to the manuscripts page. We have found this to be the case for 
+small groups working together or some preprint review communities.</p><p class="">You
+ can additionally choose which tabs are displayed on the Dashboard. Your
+ choice here is also reflective of your use case. If you are a Journal 
+group, then you probably want to select all three items. If you are a 
+community that reviews preprints that are automatically ingested, you 
+may wish to only display the ‘To Review’ item etc</p><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_3">Manuscripts page</h2><p class="">Here you have some great options for configuring the Manuscripts page.</p><figure><img src="/images/fd7b909b5d73_medium.png" alt="" data-fileid="f504cf60-a67f-48cb-a437-bcf20a2af2cd"><figcaption id="debbfee8-9c3f-4ecc-a41f-d26a5e608a7b" class="decoration"></figcaption></figure><ol><li><p class=""><strong>List columns to display on the Manuscripts page</strong>
+ - you can configure the columns displayed on the Manuscripts page. This
+ is actually more powerful than you might think. It is possible, for 
+example, to create a form element in the submission form builder for the
+ selection of workflow status from a dropdown. This can then be 
+displayed as a column on the Manuscripts page and effectively functions 
+as a workflow tool. There are many other possibilities and 
+experimentation is key. Columns are added using the comma-separated 
+internal fieldname fields for each form element added in the submission 
+form (you can hide these elements from submission and review forms if 
+required via the form builder controls).</p></li><li><p class=""><strong>Number of manuscripts listed per page on the Manucripts page</strong> - this controls the number of items displayed as a list (pagination controls).</p></li><li><p class=""><strong>Hour when manuscripts are imported daily (UTC)</strong>
+ - this is a setting for the AI importing of preprint metadata. 
+Currently set up for the AI integration requires a developer but you can
+ use these settings to control how it works once set up.</p></li><li><p class=""><strong>Number of days a manuscript should remain in the Manuscripts page before being automatically archived</strong>
+ - if you are auto-ingesting manuscripts, you might get a lot of 
+ingested items and not be able to get through them all in the time 
+window you desire. This option gives you the ability to auto archive 
+those ‘expired’ items if required.</p></li><li><p class=""><strong>Import manuscripts from Semantic Scholar no older than ‘x’ number of days</strong>
+ - when auto-ingesting preprints via AI you can specify the maximum age 
+of the preprint. This helps preprint review communities discover the 
+latest preprint materials for review.</p></li><li><p class=""><strong>'Add new submission' action visible on the Manuscripts page</strong>
+ - displays the button to start a manual submission from the Manuscripts
+ page. This is useful for many use cases, it has been used to enable 
+preprint review communities that have automated ingestion of preprints 
+to also add an item manually.</p></li><li><p class=""><strong>Display action to ‘Select’ manuscripts for review from the Manuscripts page - </strong>‘Select’
+ is a triaging feature, especially useful in conjunction with bulk 
+imports. It changes the 'label' field to ‘Ready to evaluate’. Filtering 
+and bulk deletion can be used in conjunction with these labels. It is 
+also used for feeding AI selection criteria in some use cases.</p></li><li><p class=""><strong>Import manuscripts manually using the 'Refresh' action</strong> - this will put a ‘Refresh’ button on the Manuscripts page so you can manually start the auto ingestion process.</p></li></ol><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_4">Control panel</h2><p class="">This setting group enables you to configure various items on the Control page.</p><figure><img src="/images/3aceb296993c_medium.png" alt="" data-fileid="d4d82132-d400-4c39-b842-f06d12d71594"></figure><ol><li><p class=""><strong>Display manuscript short ID</strong>
+ - each research object has a unique ID given to it by Kotahi. This is 
+an ‘internal’ identifier largely just used so users can discuss or find 
+the item easily. Checking this item will display the relevant manuscript
+ ID on the Control Panel for each research object.</p></li><li><p class=""><strong>Reviewers can see submitted reviews</strong> - set if you wish reviewers to see each others’ reviews. If not checked, reviewers can see only their own review.</p></li><li><p class=""><strong>Authors can see individual peer reviews</strong> - if checked, authors can see the entire review for each reviewer.</p></li><li><p class=""><strong>Control pages visible to editors</strong> - you can hide various tabs if they are not relevant to your use case.</p></li></ol><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_5">Submission</h2><p class="">There is one item - <strong>Allow an author to submit a new version of their manuscript at any time</strong>.
+ This setting determines if an author/submitter needs to wait until the 
+beginning of a new review round to submit a new version of their 
+manuscript and metadata, or alternatively, if checked, the author can 
+submit at any time (even mid-review). This has been used by preprint 
+review communities where the review process (Kotahi) and submission 
+system (a preprint server) are decoupled.</p><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_6">Review page</h2><p class="">This setting determines whether Reviewers can see the decision/evaluation information.</p><figure><img src="/images/478cc55c05fb_medium.png" alt="" data-fileid="0ec5c9c9-41db-4244-bed9-ce537d4d4354"></figure><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_7">Production</h2><p class="">Settings relevant to the Production page include controls to configure output when using the ‘Reference’ parser.</p><figure><img src="/images/7fc01eca1f76_medium.png" alt="" data-fileid="fc3be693-7bf5-44c7-8e8b-5681f4d08364"></figure><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_8">Publishing</h2><p class="">Settings
+ related to some specific publishing endpoints. This may or may not be 
+relevant to you. Essentially, if you are publishing preprint reviews to 
+some external services the way in is via the hypothesis API.</p><figure><img src="/images/5f1963cc8113_medium.png" alt="" data-fileid="c0d9d48b-55a3-4254-8f6f-464d42377f33"></figure><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_9">Crossref</h2><p class="">API information and controls for accessing Crossref.</p><figure><img src="/images/31fc545446b1_medium.png" alt="" data-fileid="22cb8fa5-ee4c-4738-bb91-15b34392bb97"></figure><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_10">Webhook</h2><p class="">This section enables you to set a webhook for publishing to an external endpoint.</p><figure><img src="/images/f299bd13c549_medium.png" alt="" data-fileid="f3b1cb03-8145-458e-92bd-dc9ae2ae950b"></figure><p class=""><strong>Publishing webhook URL</strong> - the endpoint or target for the publishing action supplied as a URL</p><p class=""><strong>Publishing webhook token</strong> - the secret token used to authenticate the exchange</p><p class=""><strong>Publishing webhook reference</strong> - data sent to the target to know how to process the information</p><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_11">Task manager</h2><p class="">Here you can set the timezone for the date picker when setting tasks.</p><figure><img src="/images/ef2eaa875f43_medium.png" alt="" data-fileid="c75c72e4-2dab-410d-b8df-ec22a3c08ece"></figure><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_12">Emails</h2><p class="">Configuration for the account information through which Kotahi will send emails. Currently, only Gmail is supported. These <a href="https://support.google.com/accounts/answer/185833?hl=en" rel="" target="blank">instructions</a> outline the correct Gmail password to use when configuring your account.</p><figure><img src="/images/9be4bdbe952e_medium.png" alt="" data-fileid="2c412ed1-72f1-4187-ace3-a3f8bd4f9953"></figure><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_13">Event notifications</h2><p class="">Configuration
+ options for sending email notifications. Each workflow type has 
+supporting events, and the option to assign an email notification 
+template.</p><figure><img src="/images/2c0567f24dc7_medium.png" alt="" data-fileid="2db2402c-1ae6-4aa7-ae44-c87fc0859718"></figure><ol><li><p class=""><strong>Reviewer rejects an invitation to review</strong> - choose from the email templates for the email to be sent to the reviewer when they reject an invitation to review.</p></li><li><p class=""><strong>Reviewer invitation</strong> - set the email to be sent to the reviewer when they are invited to review.</p></li><li><p class=""><strong>Submitted review</strong> - set the email to be sent to the reviewer when they have submitted a review.</p></li><li><p class=""><strong>Submitted manuscript</strong> - choose the email to be sent to the submitter when a research object is submitted.</p></li><li><p class=""><strong>Unread discussion message</strong> - choose the email to be read when messages are remaining to be read in a chat for all users.</p></li><li><p class=""><strong>Immediate Notification for users @mentioned in a message</strong> - choose the email template to be sent when a user is @ mentioned in the chat.</p></li></ol><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_14">Reports</h2><p class="">Settings to show or hide the reports page from the menu.</p><figure><img src="/images/839c75c1072a_medium.png" alt="" data-fileid="2df0fe01-4740-4755-8240-48d3a97553f4"></figure><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_15">User management</h2><p class="">One interesting user setting and a misplaced API key setting</p><figure><img src="/images/f1ccf95b9342_medium.png" alt="" data-fileid="d842c7c1-4650-4822-9844-9e49a60d620b"></figure><p class=""><strong>All users are assigned Group Manager and Admin roles</strong>
+ - essentially gives you a flat community hierarchy in which all users 
+can access all pages in the menu and see all parts of the process.</p><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_16">Kotahi API tokens</h2><p class="">A setting for the Kotahi API to be used by external applications.</p><h2 id="comp-number-4c02f359-f475-4406-8786-dd32b2cfce98_h2_17">COAR Notify </h2><p class="">Kotahi can receive messages from <a href="https://www.coar-repositories.org/notify/" rel="" target="blank">COAR's Notify service</a>.
+ Authors can submit a manuscript to a 3rd party server and request a 
+review from a group in Kotahi. Selected server IP addresses can be 
+inserted (as comma-separated variables) and whitelisted - Kotahi can 
+only receive requests from servers that are whitelisted. </p><figure><img src="/images/2dc2b243d2d4_medium.png" alt="" data-fileid="c7b272e3-ef9e-48b8-ba10-cca97e8c951d"></figure><p class="">A
+ request results in a manuscript being imported and displayed on the 
+Manuscripts page. Manuscripts imported via COAR Notify are identifiable 
+by the Notify logo in the title text.</p><figure></figure><figure><img src="/images/ed8a94548b0d_medium.png" alt="" data-fileid="7cc90a93-d000-4ead-b966-903c0e0e274a"></figure>
