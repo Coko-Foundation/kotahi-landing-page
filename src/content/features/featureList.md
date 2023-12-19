@@ -39,6 +39,7 @@ permlaink: false
 {% feature "Customisable workflows" %}
 {% feature "Frontend configuration manager" %}
 {% feature "Customisable manuscripts table display" %}
+{% feature "User interface language translation" %}
 {% feature "Payment Processor" , "23q4" %}
 
 {% featureTitle "Workflows" %}
@@ -127,7 +128,7 @@ permlaink: false
 {% feature "Event notifications" %}
 {% feature "Task notifications" %}
 {% feature "Presence indicators" %}
-{% feature "Create / customise email notification templates (backend)" %}
+{% feature "Interface to create / customise email notification templates" %}
 {% feature "Interface to draft email notifications (frontend)", "23q3" %}
 {% feature "Threaded discussions" %}
 
