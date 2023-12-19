@@ -3,16 +3,9 @@ permlaink: false
 ---
 {% featureTable %}
 {% featureTitle "Upcoming Development" %}
-{% feature "COAR notify integration", "23q3" %}
-{% feature "ROR" , "23q3" %}
-{% feature "Scopus" , "23q3" %}
-{% feature "COAR Notify" , "23q3" %}
-{% feature "Inbrowser PDF CSS Editor", "23q3" %}
-{% feature "Inbrowser PDF Template Editor", "23q3" %}
-{% feature "Inbrowser CMS CSS Editor", "23q3" %}
-{% feature "Inbrowser CMS Template Editor", "23q3" %}
-{% feature "Interface to draft email notifications (frontend)", "23q3" %}
-{% feature "Plugin architecture" , "23q3" %}
+{% feature "Inbrowser CMS CSS Editor", "23q4" %}
+{% feature "Inbrowser CMS Template Editor", "23q4" %}
+{% feature "Plugin architecture" , "23q4" %}
 {% feature "Multitenancy (move data between groups)", "23q4" %}
 {% feature "Payment Processor" , "23q4" %}
 {% feature "Concurrent editing", "23q4" %}
@@ -103,8 +96,8 @@ permlaink: false
 {% feature "Corrections" %}
 {% feature "Semantic tagging (XML markup)" %}
 {% feature "Automated citation parser"  %}
-{% feature "Inbrowser PDF CSS Editor", "23q3" %}
-{% feature "Inbrowser PDF Template Editor", "23q3" %}
+{% feature "Inbrowser PDF CSS Editor" %}
+{% feature "Inbrowser PDF Template Editor" %}
 {% feature "Math Support" %}
 
 {% featureTitle "Publishing" %}
@@ -167,13 +160,12 @@ permlaink: false
 {% feature "ORCID" %}
 {% feature "CrossRef" %}
 {% feature "Hypothesis" %}
-{% feature "COAR notify", "23q3" %}
+{% feature "COAR notify" %}
 {% feature "DocMaps" %}
 {% feature "SSO Support" %}
 {% feature "FLAX (Kotahi CMS)" %}
-{% feature "ROR" , "23q3" %}
-{% feature "Scopus" , "23q3" %}
-{% feature "COAR Notify" , "23q3" %}
+{% feature "ROR" , "23q4" %}
+{% feature "Scopus" , "23q4" %}
 
 {% featureTitle "Stack" %}
 {% feature "Node" %}
