@@ -2,7 +2,7 @@
 layout: home.njk
 class: home
 title: Kotahi
-subtitle: The Next Generation of Scholarly Publishing Platform
+subtitle: The Next Generation Scholarly Publishing Platform
 permalink: /index.html
 ---
 
