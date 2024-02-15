@@ -1,0 +1,25 @@
+<dialog id="modal">
+    <button id="closeRequest">close</button>
+    <div class="content">
+
+
+        <h2>Request a demo!</h2>
+        <form id="requestDemo" action="" method="post">
+            <fieldset>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Nina Simone">
+                {# <label for="orga">Org</label>
+<input type="text" id="orga" name="orga" placeholder="the house of soul"> #}
+                <label for="mail">Email</label>
+                <input id="mail"
+                       name="mail"
+                       placeholder="nina@rock.sl"
+                       type="email"
+                       required
+                       onchange="checkMail(this.value)">
+                <input type="submit" value="Submit">
+                <input type="text" id="gotcha" name="_gotcha">
+            </fieldset>
+        </form>
+    </div>
+</dialog>

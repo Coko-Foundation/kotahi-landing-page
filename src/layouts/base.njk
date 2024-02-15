@@ -33,6 +33,10 @@
         <script src="/js/smtp.js"></script>
     </head>
     <body class="{{ class }} {% block bodyclass %}{% endblock %}">
+        {% block mailbutton %}
+            <button id="openDialog">request a demo</button>
+            {% include "./modules/modalalt.njk" %}
+        {% endblock mailbutton %}
         {% block topbar %}
             {% include "modules/menu.njk" %}
         {% endblock %}
