@@ -5,6 +5,7 @@
   max-height: 80vh;
   min-width: 300px;
   position: relative;
+  border: 5px solid var(--color-primary);
 }
 
 #modal .content {
@@ -131,6 +132,7 @@ input::placeholder {
   position: fixed;
   bottom: 3vh;
   right: 3vw;
+  z-index: 99999999999;
   cursor: pointer;
 
   &:hover {
