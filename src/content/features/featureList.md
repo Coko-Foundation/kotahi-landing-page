@@ -3,7 +3,7 @@ permlaink: false
 ---
 {% featureTable %}
 {% featureTitle "Upcoming Development" %}
-{% feature "Inbrowser CMS CSS Editor", "23q4" %}
+{% feature "Inbrowser CMS CSS Editor", "24q1" %}
 {% feature "Inbrowser CMS Template Editor", "23q4" %}
 {% feature "Plugin architecture" , "23q4" %}
 {% feature "Multitenancy (move data between groups)", "23q4" %}
