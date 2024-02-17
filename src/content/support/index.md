@@ -33,4 +33,4 @@ Kotahi's team is committed to helping publishers with any questions or issues th
 
 ## Join the dicussion
 
-Visit the Kotahi website to find information or contact our team for support. If you would like to join the Kotahi discussion list, click [here](http://lists.kotahi.community/listinfo.cgi/discuss-kotahi.community).
+Visit the Kotahi website to find information or contact our team for support. If you would like to join the Kotahi discussion, click [here](https://mattermost.coko.foundation/).
