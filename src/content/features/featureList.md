@@ -3,20 +3,27 @@ permlaink: false
 ---
 {% featureTable %}
 {% featureTitle "Upcoming Development" %}
+{% feature "Collection management", "24q1" %}
+{% feature "CMS File Tree management", "24q1" %}
 {% feature "Inbrowser CMS CSS Editor", "24q1" %}
-{% feature "Inbrowser CMS Template Editor", "24q4" %}
-{% feature "Plugin architecture" , "24q4" %}
-{% feature "Multitenancy (move data between groups)", "24q4" %}
-{% feature "Payment Processor" , "24q4" %}
-{% feature "Concurrent editing", "24q4" %}
+{% feature "Collaborative Reviews", "24q1" %}
+{% feature "Download Submission JSON", "24q1" %}
+{% feature "1 Minute Migration (beta)", "24q1" %}
+{% feature "AI PDF Designer (beta)", "24q1" %}
+{% feature "Author Proofing Workflow (v1)", "24q1" %}
+{% feature "Improved Form Builder UI", "24q1" %}
+{% feature "Inbrowser CMS Template Editor", "24q1" %}
+{% feature "Plugin architecture" , "24q2" %}
+{% feature "Concurrent editing", "24q2" %}
+{% feature "ROR" , "24q2" %}
+{% feature "DataCite DOI" , "24q2" %}
+{% feature "Researcher-publishing architype (beta)", "24q2" %}
 
 {% featureTitle "System" %}
 {% feature "End to End Solution" %}
 {% feature "Single Source Publishing" %}
 {% feature "Multitenancy (seperate groups)" %}
-{% feature "Multitenancy (move data between groups)", "24q4" %}
 {% feature "Configureable workflows" %}
-{% feature "Plugin architecture" , "24q3" %}
 {% feature "S3 compatible storage" %}
 {% feature "Integrated dashboards" %}
 {% feature "Role based" %}
@@ -33,7 +40,6 @@ permlaink: false
 {% feature "Frontend configuration manager" %}
 {% feature "Customisable manuscripts table display" %}
 {% feature "User interface language translation" %}
-{% feature "Payment Processor" , "24q4" %}
 
 {% featureTitle "Workflows" %}
 {% feature "Journal workflows" %}
@@ -107,8 +113,6 @@ permlaink: false
 {% feature "Staged publishing" %}
 {% feature "Integrated CMS (FLAX)" %}
 {% feature "CMS (FLAX) management UI" %}
-{% feature "Inbrowser CMS CSS Editor", "24q4" %}
-{% feature "Inbrowser CMS Template Editor", "24q4" %}
 
 {% featureTitle "Notifications and communications" %}
 {% feature "Live chat (editorial team)" %}
@@ -122,7 +126,6 @@ permlaink: false
 {% feature "Task notifications" %}
 {% feature "Presence indicators" %}
 {% feature "Interface to create / customise email notification templates" %}
-{% feature "Interface to draft email notifications (frontend)", "24q3" %}
 {% feature "Threaded discussions" %}
 
 {% featureTitle "Article Editing" %}
@@ -133,7 +136,6 @@ permlaink: false
 {% feature "Images" %}
 {% feature "Comments" %}
 {% feature "Track changes" %}
-{% feature "Concurrent editing", "24q4" %}
 {% feature "Asset manager" %}
 
 {% featureTitle "Task Management" %}
@@ -164,8 +166,6 @@ permlaink: false
 {% feature "DocMaps" %}
 {% feature "SSO Support" %}
 {% feature "FLAX (Kotahi CMS)" %}
-{% feature "ROR" , "24q4" %}
-{% feature "Scopus" , "24q4" %}
 
 {% featureTitle "Stack" %}
 {% feature "Node" %}
