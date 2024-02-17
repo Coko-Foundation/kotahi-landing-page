@@ -9,10 +9,10 @@ module.exports = async function (eleventyConfig, options = {}) {
 		<tr>
 			<th>Features</th>
 			<th>DONE</th>
-			<th>Q1 2023</th>
-			<th>Q2 2023</th>
-			<th>Q3 2023</th>
-			<th>Q4 2023</th>
+			<th>Q1 2024</th>
+			<th>Q2 2024</th>
+			<th>Q3 2024</th>
+			<th>Q4 2024</th>
 		</tr>
     </thead>
 	<tbody>${content}</tbody>
@@ -31,10 +31,10 @@ module.exports = async function (eleventyConfig, options = {}) {
     return ` <tr>
 			<td>${name}</td>
 			<td>${!date ? '✓' : ''}</td>
-			<td>${date == '23q1' ? '✓' : ''}</td>
-			<td>${date == '23q2' ? '✓' : ''}</td>
-			<td>${date == '23q3' ? '✓' : ''}</td>
-			<td>${date == '23q4' ? '✓' : ''}</td>
+			<td>${date == '24q1' ? '✓' : ''}</td>
+			<td>${date == '24q2' ? '✓' : ''}</td>
+			<td>${date == '24q3' ? '✓' : ''}</td>
+			<td>${date == '24q4' ? '✓' : ''}</td>
 		</tr>   `
   })
 }
