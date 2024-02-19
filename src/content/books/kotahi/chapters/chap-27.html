@@ -1,25 +1,69 @@
 ---
-title: "Using the CMS Interface"
+title: "Advanced CMS Use"
 class: "component-body  chapter  "
 order: 27
 ---
 
       
         <p class="">The
- CMS interface is provided for creating simpler publishing sites easily.
- You can locate the controls under Settings→CMS. If you choose the first
- of the items (‘Pages’) below the CMS selector, you will see the 
-following.</p><figure><img src="/images/f93eed030982_medium.png" alt="" data-fileid="e2781e18-879a-4dc4-b899-840476ae4a9d"></figure><p class="">Create new pages here and edit them with the editor provided.</p><p class="">To
- add a new page, click the ‘+’ icon. The page won’t be added to the 
-publishing site until you include it in the menu and choose to publish 
-it. You can publish pages by clicking on the <strong>Publish </strong>action.</p><p class="">You
- can fill out the new page title, the ‘stub’ (effectively the URL the 
-page will appear on), and then add the initial content. The editor also 
-supports image insertion.</p><h2 id="comp-number-e8b93328-fe41-4e4d-8a04-fa2dd7423c91_h2_0">Layout</h2><p class="">Layout of the page is accessed by clicking ‘Layout’ in the CMS menu.</p><figure><img src="/images/e38ce350aa62_medium.png" alt="" data-fileid="a49f2478-e67a-473e-a803-81741718df70"><figcaption id="486d058f-1ac5-4f46-82a6-066eaaf73776" class="decoration"></figcaption></figure><p class="">Here you have some basic settings for the brand, uploading a logo, and selecting a primary and secondary color.</p><h2 id="comp-number-e8b93328-fe41-4e4d-8a04-fa2dd7423c91_h2_1">Header</h2><p class="">In
- the Header section, you can control the menu. The header section 
-appears on every page. Pages ordered top to bottom are displayed from 
-left to right as links in the header. Only selected pages are displayed 
-when published.</p><figure><img src="/images/bc1f00070997_medium.png" alt="" data-fileid="1e867055-205c-4ff0-a3d5-804b50c7cf93"><figcaption id="9650acaa-8332-40e4-b56f-6d6a8f057ee5" class="decoration">Pages selected to appear in the header section on the publishing site (Flax).</figcaption></figure><figure><img src="/images/fad7b38d230e_medium.png" alt="" data-fileid="08b50251-0244-4abf-a569-197f455d27a9"><figcaption id="4948aa59-4e00-4d54-aa8c-5e411d166f64" class="decoration">View of published header page links on the publishing site (Flax).</figcaption></figure><h2 id="comp-number-e8b93328-fe41-4e4d-8a04-fa2dd7423c91_h2_2">Footer</h2><p class="">In
- the following options, you can configure what appears in the footer, 
-starting with partner logos and associated website link. Footers are 
-displayed on all pages.</p><figure><img src="/images/d3af5580fca4_medium.png" alt="" data-fileid="391412da-8152-497e-89c8-796178739611"></figure><p class="">Next you can set the footer text.</p><figure><img src="/images/33dc762aa321_medium.png" alt="" data-fileid="9376be4d-7e39-4249-b5c1-77df684fc90f"></figure><p class="">Lastly you can include links to additional pages in the footer (possibly items not in the topmost menu).</p><figure><img src="/images/1dbad6c5b9f1_medium.png" alt="" data-fileid="38746f67-c2d3-4199-906e-74ef2328df6e"><figcaption id="57639d8c-9776-49ce-9982-ee193a475188" class="decoration"></figcaption></figure><p class="">When you press ‘Publish’, the updated settings will be pushed to your publishing site.</p>
+ Kotahi CMS is an Agile Digital Content Platforms (or ACP* for short), 
+better known as 'static website generator' or 'headless CMS'. ACP’s are a
+ game-changing solution. With an ACP, publishers define the logic and 
+organisation of their content using plain text files. This paradigm 
+escapes the 'hard-coded' and predefined logic imposed by a GUI, and 
+allows for enormous flexibility for publishers wanting to tailor their 
+content's structure, design, and functionality.</p><p class="">ACPs are not new in the web world. There are <a href="https://websitesetup.org/best-static-site-generators/?ref=robotscooking.com" rel="" target="blank">plenty of these tools available</a>, the most popular of which are probably <a href="https://www.11ty.dev/?ref=robotscooking.com" rel="" target="blank">11ty</a>, <a href="https://gohugo.io/?ref=robotscooking.com" rel="" target="blank">Hugo</a> and <a href="https://jekyllrb.com/?ref=robotscooking.com" rel="" target="blank">Jekyll</a>.</p><p class="">ACPs
+ are also not new in the publishing world, but usage in this domain is 
+relatively rare. The rarity in publishing is due largely to legacy 
+thinking and narratives from incumbent vendors that are heavily invested
+ in their own technology. Consequently, most publishers think that a 
+traditional CMS is the only way there is to present their content. Not 
+so. The British Medical Journal <a href="https://www.thinslices.com/insights/reinventing-bmj.com-front-end-development?ref=robotscooking.com" rel="" target="blank">has used the ACP approach</a>, <a href="https://www.getty.edu/publications/digital/digitalpubs.html?ref=robotscooking.com" rel="" target="blank">so has the Getty,</a> and you can also have a look at a <a href="https://livres.louvre.fr/vandyck/?ref=robotscooking.com" rel="" target="blank">recent work by the Louvre</a>
+ made by Coko's ACP - FLAX (built into Kotahi). The scope illustrated by
+ these projects, built by prestigious organizations, should tell you 
+that the ACP approach is mature and mission-ready, as well as giving you
+ some idea of the flexibility of content presentation that can be 
+achieved.</p><p class="">*<em>Agile Digital Content Platform is
+ a term used in this article for the purpose of better explaining this 
+technical category to publishers. Many thanks to <a href="https://kohl.consulting/?ref=robotscooking.com" rel="" target="blank">Christian Kohl</a> for the name.</em></p><h2 id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_h2_0">How it works</h2><p class="">As an example, let's look at the Kotahi CMS developed by Coko for publishing use cases, built on top of 11ty (an approach <a href="https://github.com/thegetty/quire/?ref=robotscooking.com" rel="" target="blank">also adopted by the Getty</a>).</p><p class="">With
+ the Kotahi CMS you edit text files that allow you to define three 
+principle items - your data, your content, and your layout. There is 
+more to it than this, but this idea is central to the design.</p><p class="">By
+ way of example, let's consider creating an 'About' page for a journal. 
+This process involves creating a simple text file as follows:</p><figure><img src="/images/0276cf122c8a_medium.png" alt="" data-fileid="8b74503e-3c46-4a3f-ae9e-9c8801567c44"></figure><p class="">Let's dig into a brief, lightly technical, explanation. In the file above, the section between the <code>---</code> lines is known as the front matter. It defines variables (<code>title</code>, <code>description</code>, and <code>last_updated</code>). The content following the front matter is the content of your 'About Us' page.</p><p class="">Alongside the this you would also have a template file which defines a layout for your page:</p><figure><img src="/images/7bd97be556f0_medium.png" alt="" data-fileid="e946af49-9a7b-40d8-a0ab-e62388635b51"></figure><p class="">In this template, the <code>{{ title }}</code>, <code>{{ description }}</code>, <code>{{ content }}</code> , and <code>{{ last_updated }}</code> parts are placeholders for your data as you already defined in the first file.</p><p class="">The
+ Kotahi CMS interprets the 2 files, processes the variables, applies the
+ templates, and generates static HTML files (HTML files on a server).</p><p class="">For our 'About Us' page, the output would be:</p><figure><img src="/images/d2cbd1c0dc16_medium.png" alt="" data-fileid="8e6fb195-da77-47fc-9bf0-dc110f9b8aae"></figure><p class="">Your users would then see the above HTML rendered as page in their browser.</p><p class="">This
+ is an obviously over-simplified example - there is enormous additional 
+sophistication to be had via API integrations, calling external 
+databases, plugins, Javascript, CSS etc - but it gets across the basic 
+principles.</p><p class="">Core to the paradigm is the idea 
+that you can provide any data you want, and surface it (and your 
+content) in any kind of structure you want, as described using just text
+ files.</p><p class="">Furthermore, because the entire system 
+is defined simply by a bunch of text files, you can expose the directory
+ tree to the user (which contains these files), giving the user full 
+control over the way their content is presented.</p><figure><img src="/images/63992a9fefea_medium.png" alt="" data-fileid="bf3b5d45-85fc-4ac8-afe0-6759b74236bc"></figure><h2 id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_h2_1">Advantages</h2><p class="">The use of the Kotahi CMS instead of a traditional CMS provides many advantages:</p><ol><li><p class=""><strong>Independence from CMS constraints:</strong> You're not tied to a particular CMS's complex, opinionated, codebase and predetermined constraints.</p></li><li><p class=""><strong>Flexibility</strong>: You have enormous flexibility to define the structure, design, and behavior of your publishing front end.</p></li><li><p class=""><strong>Ease of Use:</strong>
+ Even with its high customisability, only a minimal amount of technical 
+knowledge is required to build your content portal using this approach.</p></li><li><p class=""><strong>Lightweight and Efficient content delivery</strong>:
+ ACPs generate static HTML files, leading to fast-loading pages and 
+enhanced website performance. This is especially beneficial for users 
+with slow internet connections or when your site experiences high 
+traffic. This is also incredibly cheap when it comes to hosting costs as
+ opposed to the hosting costs of a heavy duty CMS.</p></li></ol><h2 id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_h2_2">Publisher autonomy</h2><p class="">One
+ further, major, advantage of this approach is that it liberates 
+publishers from dependency on third-party software vendors for altering 
+the CMS's internal logic. Traditionally, such alterations can be costly 
+and time-consuming, leaving publishers at the mercy of software vendors.
+ Particularly with proprietary software vendors, publishers have limited
+ options but to request or pay for changes. Even when successful, the 
+process of incorporating those changes is often protracted, as the 
+vendor has to modify their code base's internal logic to accommodate the
+ publisher's requirements.</p><p class="">In contrast,the 
+Kotahi CMS allows publishers to collaborate with any technician - be it 
+an in-house staff member or a local web developer to make these changes 
+by simply editing text files. The required skill set falls within the 
+web development realm, which is a more accessible and cost-effective 
+field compared to traditional programming.</p><p class="">In 
+essence, this approach provides publishers with an escape route from 
+vendor lock-in, granting you greater autonomy and flexibility in 
+managing and customising your content.</p><h2 id="comp-number-c1902af5-d78e-4b26-b33c-7ce0bb5647dc_h2_3">Getting Stuck In</h2><p class="">You can access the article CSS and template from the CMS&gt;Article Template page. </p><figure><img src="/images/d3dafac39525_medium.png" alt="" data-fileid="2c13488d-2d41-4481-910b-4bc5c2a3e43f"></figure><p class=""><br>To move ahead with advanced Kotahi CMS use it is best to join the support channel at Coko and start talking to the folks there. <br></p>
