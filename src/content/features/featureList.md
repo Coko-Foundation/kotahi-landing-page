@@ -3,16 +3,16 @@ permlaink: false
 ---
 {% featureTable %}
 {% featureTitle "Upcoming Development" %}
-{% feature "Collection management", "24q1" %}
-{% feature "CMS File Tree management", "24q1" %}
 {% feature "Inbrowser CMS CSS Editor" %}
-{% feature "Collaborative Reviews", "24q1" %}
 {% feature "Download Submission JSON" %}
-{% feature "1 Minute Migration (beta)", "24q1" %}
-{% feature "AI PDF Designer (beta)", "24q1" %}
 {% feature "Author Proofing Workflow (v1)" %}
 {% feature "Improved Form Builder UI" %}
 {% feature "Inbrowser CMS Template Editor" %}
+{% feature "Collection management", "24q1" %}
+{% feature "CMS File Tree management", "24q1" %}
+{% feature "Collaborative Reviews", "24q1" %}
+{% feature "1 Minute Migration (beta)", "24q1" %}
+{% feature "AI PDF Designer (beta)", "24q1" %}
 {% feature "Plugin architecture" , "24q2" %}
 {% feature "Concurrent editing", "24q2" %}
 {% feature "ROR" , "24q2" %}
