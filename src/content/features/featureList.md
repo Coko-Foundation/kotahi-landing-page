@@ -8,6 +8,7 @@ permlaink: false
 {% feature "Author Proofing Workflow (v1)" %}
 {% feature "Improved Form Builder UI" %}
 {% feature "Inbrowser CMS Template Editor" %}
+{% feature "Researcher-publishing architype (beta)", "24q1" %}
 {% feature "Collection management", "24q1" %}
 {% feature "CMS File Tree management", "24q1" %}
 {% feature "Collaborative Reviews", "24q1" %}
@@ -17,7 +18,6 @@ permlaink: false
 {% feature "Concurrent editing", "24q2" %}
 {% feature "ROR" , "24q2" %}
 {% feature "DataCite DOI" , "24q2" %}
-{% feature "Researcher-publishing architype (beta)", "24q1" %}
 
 {% featureTitle "System" %}
 {% feature "End to End Solution" %}
