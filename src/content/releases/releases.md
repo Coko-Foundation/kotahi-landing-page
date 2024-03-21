@@ -8,11 +8,12 @@ order: 800
 intro: Release source code and further formation for each release can be found here.
 ---
 
-### Kotahi 3.0 New Features
+Code :  [https://gitlab.coko.foundation/kotahi/kotahi/[https://gitlab.coko.foundation/kotahi/kotahi/)(<br>
+Chat:   [https://mattermost.coko.foundation](https://mattermost.coko.foundation)<br>
+Forum:  [https://discourse.coko.community](https://mattermost.coko.foundation)<br>
 
-Code :  https://gitlab.coko.foundation/kotahi/kotahi/
-Chat:   https://mattermost.coko.foundation
-Forum:  https://discourse.coko.community
+
+### Kotahi 3.0 New Features
 
 <br>
 
