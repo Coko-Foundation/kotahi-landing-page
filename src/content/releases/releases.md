@@ -10,7 +10,7 @@ intro: Release source code and further formation for each release can be found h
 
 Code :  [https://gitlab.coko.foundation/kotahi/kotahi/](https://gitlab.coko.foundation/kotahi/kotahi/)<br>
 Chat:   [https://mattermost.coko.foundation](https://mattermost.coko.foundation)<br>
-Forum:  [https://discourse.coko.community](https://mattermost.coko.foundation)<br>
+Forum:  [https://discourse.coko.foundation](https://mattermost.coko.foundation)<br>
 
 
 ### Kotahi 3.0 New Features
