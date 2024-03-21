@@ -8,7 +8,7 @@ order: 800
 intro: Release source code and further formation for each release can be found here.
 ---
 
-Code :  [https://gitlab.coko.foundation/kotahi/kotahi/[https://gitlab.coko.foundation/kotahi/kotahi/)(<br>
+Code :  [https://gitlab.coko.foundation/kotahi/kotahi/](https://gitlab.coko.foundation/kotahi/kotahi/)<br>
 Chat:   [https://mattermost.coko.foundation](https://mattermost.coko.foundation)<br>
 Forum:  [https://discourse.coko.community](https://mattermost.coko.foundation)<br>
 
