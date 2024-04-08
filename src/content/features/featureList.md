@@ -3,21 +3,21 @@ permlaink: false
 ---
 {% featureTable %}
 {% featureTitle "Upcoming Development" %}
+{% feature "Inbrowser CMS CSS Editor" %}
+{% feature "Download Submission JSON" %}
+{% feature "Author Proofing Workflow (v1)" %}
+{% feature "Improved Form Builder UI" %}
+{% feature "Inbrowser CMS Template Editor" %}
+{% feature "Researcher-publishing architype (beta)", "24q1" %}
 {% feature "Collection management", "24q1" %}
 {% feature "CMS File Tree management", "24q1" %}
-{% feature "Inbrowser CMS CSS Editor", "24q1" %}
 {% feature "Collaborative Reviews", "24q1" %}
-{% feature "Download Submission JSON", "24q1" %}
 {% feature "1 Minute Migration (beta)", "24q1" %}
 {% feature "AI PDF Designer (beta)", "24q1" %}
-{% feature "Author Proofing Workflow (v1)", "24q1" %}
-{% feature "Improved Form Builder UI", "24q1" %}
-{% feature "Inbrowser CMS Template Editor", "24q1" %}
 {% feature "Plugin architecture" , "24q2" %}
 {% feature "Concurrent editing", "24q2" %}
 {% feature "ROR" , "24q2" %}
 {% feature "DataCite DOI" , "24q2" %}
-{% feature "Researcher-publishing architype (beta)", "24q2" %}
 
 {% featureTitle "System" %}
 {% feature "End to End Solution" %}
