@@ -9,13 +9,13 @@ const implicitFigures = require("markdown-it-implicit-figures");
 const markdownIt = require("markdown-it");
 const pluginTOC = require("eleventy-plugin-nesting-toc");
 const lightningCSS = require("@11tyrocks/eleventy-plugin-lightningcss");
-const eleventyPeertube = require("./plugins/eleventy-peertube.js");
+// const eleventyPeertube = require("./plugins/eleventy-peertube.js");
 
 module.exports = function(eleventyConfig) {
   // plugins
 
   eleventyConfig.addPlugin(gitlabreleases);
-  eleventyConfig.addPlugin(eleventyPeertube);
+  // eleventyConfig.addPlugin(eleventyPeertube);
 
   eleventyConfig.addPlugin(pluginTOC, {
     tags: ["h2", "h3", "h4"], // which heading tags are selected headings must each have an ID attribute

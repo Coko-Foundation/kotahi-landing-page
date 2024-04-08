@@ -13,14 +13,7 @@ intro: Release source code and further formation for each release can be found h
 <br>
 
 <div class="aspect-ratio">
-<iframe class="video"
-    width="560"
-    height="500"
-    sandbox="allow-same-origin allow-scripts allow-popups"
-    title="Kotahi 3.0 Features"
-    src="https://peertube.coko.foundation/videos/embed/6WZmweTmfxeMDncesM2Pg8"
-    frameborder="0"
-    allowfullscreen></iframe>
+ <iframe src="https://player.vimeo.com/video/914338421?h=ab3434fbe3" width="640" height="564" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
 </div>
 
 {% gitlabreleases 'https://gitlab.coko.foundation', '373', 'kotahi', 'kotahi' %}
