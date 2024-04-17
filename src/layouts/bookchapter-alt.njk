@@ -34,7 +34,7 @@
                     <h1>{{ chapter.data.title }}</h1>
                 </header>
                 <section class="chap-content">
-                    {{ chapter.templateContent |  safe }}
+                    {{ chapter.templateContent | markdownify |  safe }}
                 </section>
             </article>
         {% endfor %}
