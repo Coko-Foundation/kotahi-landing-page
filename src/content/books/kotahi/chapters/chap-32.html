@@ -5,82 +5,179 @@ order: 32
 ---
 
       
-        <p class="">Kotahi
- 2.2 introduces a streamlined PDF production interface. With the default
- template, generating a polished PDF is as easy as a single click.</p><p class="">Yet
- Kotahi also provides sophisticated customization tools for full control
- over the final PDF's look and feel. While primarily designed for 
-publishing journal articles on the Kotahi CMS, the PDF can be hosted 
-anywhere and the tools enable creating PDFs out of any combination of 
-data, manuscripts, and evaluations.</p><p class="">This chapter
- explains how to leverage Kotahi's flexibility. It covers creating 
-article PDFs step-by-step, from simple defaults to elaborate custom 
-designs. Whether you need a basic article download or a complex tailored
- layout, Kotahi equips you to produce the PDF you envision.</p><h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_0">PagedJS</h2><p class="">To
- understand Kotahi’s PDF production, it helps to know the underlying 
-process. Articles are stored internally as HTML. To generate 
-print-quality PDFs, Kotahi utilizes the open-source Paged.js engine (<a href="https://www.pagedjs.org/" rel="" target="blank">https://www.pagedjs.org/</a>).</p><p class="">Developed by Coko for typographic control, Paged.js applies CSS styling and typesetting logic to paginate HTML content into PDF.</p><p class="">Kotahi
- PDF customization boils down to creating a HTML template and adjusting 
-CSS styling rules. This enables independent and granular control over 
-page dimensions, typography, colors, layout elements, and more prior to 
-output. From a high level the process looks like this:</p><figure><img src="/images/dfa154578b00_medium.png" alt="" data-fileid="20ab0935-6a31-4a06-b503-d376854f9455"></figure><p class="">For
- full docmentation on the CSS rules that can be used to control the 
-struture, look, and feel of the PDF using PagedJS please see the PagedJS
- documentation (<a href="https://pagedjs.org/documentation/" rel="" target="blank">https://pagedjs.org/documentation/</a>).</p><h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_1">The Production Interface Tabs</h2><p class="">You will see several tabs in the Production Interface (Kotahi 2.2 and later).</p><figure><img src="/images/f81e91e9baa1_medium.png" alt="" data-fileid="c4193cd4-8bbc-47cc-b7d9-02f78148b526"></figure><p class="">Kotahi’s PDF production interface contains several  tabs:</p><p class=""><strong>Editor</strong>
- - The content editing environment for writing, structuring articles, 
-managing images/media, enabling citations, and producing JATS XML.</p><p class=""><strong>PagedJS CSS</strong>
- - A dedicated CSS editor for fine-tuning visual styles like colors, 
-fonts, alignments applied to the PDF content. The CSS also controls PDF 
-page elements like page numbers etc.</p><p class=""><strong>PagedJS HTML Template</strong> - The template used for creating the HTML that will in turn be used by PagedJS to create PDF.</p><p class=""><strong>PagedJS Template Assets</strong> - Storage for all supporting assets like logos, images, and custom fonts to include in the PDF.</p><p class=""><strong>PagedJS Metadata</strong>
- - Shortcodes referencing data from the Kotahi system to dynamically 
-pull into the PDF, like publication date, ethical declarations, authors,
- publisher etc.</p><p class="">Together these tools provide 
-end-to-end control over the PDF output - from editing content with 
-supporting assets, to structuring the document format, styling and 
-customizing the visual presentation as PDF, and injecting dynamic 
-article data elements.</p><p class="">To effectively leverage Kotahi's PDF engine, four key points to understand are:</p><ol><li><p class="">The <strong>PagedJS HTML Template</strong> acts as the overarching blueprint dictating the structure and arrangement of all PDF content.</p></li><li><p class="">The template can mix static content with variables pulling dynamic article data from Kotahi's database through <strong>PagedJS Metadata</strong> shortcodes.</p></li><li><p class="">The linked <strong>PagedJS CSS</strong> provides precise control over styling and typographic treatments applied to template contents when generating the PDF.</p></li><li><p class="">Together,
- the HTML template handles content while the CSS controls visual 
-presentation and style - in combination they allow crafting polished, 
-customizable PDF layouts.</p></li></ol><p class="">With this foundation established, the production flow is:</p><p class="">A) Arrange content blocks in the HTML template </p><p class="">B) Use PagedJS Metadata to inject dynamic article data </p><p class="">C) Style and refine visual design through cascading CSS</p><p class="">D) Export to PDF</p><p class="">If you understand these key points and high level process, you understand a lot.</p><h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_2">Making a Template</h2><p class="">Templates can be made using the <strong>PagedJS HTML Template </strong>tab.</p><figure><img src="/images/c6dd12e103cc_medium.png" alt="" data-fileid="5ceee293-6742-4232-a9c9-58557e2bc12e"></figure><p class="">Kotahi includes a default <strong>PagedJS HTML Template</strong>
- demonstrating best practices for structuring PDF-destined content. When
- first accessing the template editor, this pre-loaded template serves 
-both as a starting point for modification and a functional example for 
-dissecting key features.</p><p class="">As the foundation 
-driving PDF rendering, scrutinizing the default template lends vital 
-insight into creating optimized templates from scratch. It illustrates 
-conventions for employing:</p><ul><li><p class="">Metadata shortcodes to incorporate dynamic article data</p></li><li><p class="">Modular components to manage distinct content blocks</p></li><li><p class="">Structural HTML elements like headers, paragraphs, and divisions</p></li><li><p class="">Styles for custom CSS treatments</p></li></ul><p class="">Lets walk through an example template from head to toe and point out some of the important features as we go.</p><p class="">The templating language used in Kotahi is <a href="https://mozilla.github.io/nunjucks/" rel="" target="blank">Nunjucks</a>.
- It’s easy to understand and edit, and yet, it’s still capable of 
-complex manipulations, loops and filters to generate the content in 
-every way needed. </p><h3>Head</h3><p class="">The head of 
-template contains information that is typical for a HTML page. The lang 
-property will define the language used for typesetting engines 
-hyphenation and character encoding.</p><figure><img src="/images/d8c3f7dfe94a_medium.png" alt="" data-fileid="6fbf12d7-43bd-4346-83e0-23b7f8978e25"></figure><p class=""><strong>Loading Scripts</strong></p><p class="">Since
- we’re using Paged.js server side rendering, the existing scripts in the
- head tag will not be used. Instead, to load custom Paged.js scripts in 
-Kotahi, you need to add them as external assets. Kotahi will try to use 
-any file with a .js extension from the asset panel. Those script will 
-then run when you’ll download the pdf. </p><p class="">You can 
-experiment with all kinds of scripts (for example a Q-code generator) 
-and we recommend reading the PagedJS documentation on how to do this. 
-You can find everything about hooks and custom javascript for paged.js 
-here: <a href="https://pagedjs.org/documentation/10-handlers-hooks-and-custom-javascript/" rel="" target="blank">https://pagedjs.org/documentation/10-handlers-hooks-and-custom-javascript/</a>  </p><p class=""><strong>Linking External Assets</strong></p><p class="">The
- head is the place to add link to custom fonts that exist in the 
-Template Asset tab, or link to external stylesheets or custom fonts to 
-make them available when the PDF generation will happen. There is no 
-need to preload any images in the HTML, as <a href="https://pagedjs.org/" rel="" target="blank">Paged.js</a> will generate the PDF only after loading all images.</p><p class="">Careful script and link management in the head are vital first steps in crafting fully-functional templates. </p><h3>Body</h3><p class="">The body information is where the content is layed out in the template:</p><figure><img src="/images/f2d1bf042ad0_medium.png" alt="" data-fileid="75e77b76-fbbb-41a0-b7eb-62b90d4bd447"><figcaption id="5084ef54-38ff-41d8-a901-86a0f052536c" class="decoration"></figcaption></figure><p class="">You
- can see here how HTML elements and template variables are combined to 
-lay the content out in the template. You can see this clearly in this 
-simple example:</p><figure><img src="/images/da3e02662210_medium.png" alt="" data-fileid="2fd5ff08-b165-409e-91ed-0ea83aca18f7"></figure><p class="">In this example you can see a paragraph tag (&lt;p&gt;) with an <strong>id</strong>
- used by the CSS for styling. Inbetween the P tags we see a template 
-shortcode which draws in data from the Kotahi database. In this case, 
-the variable is pulling in the name of the Journal that publishes the 
-article.</p><p class="">In the following example you can see how the source of the article itself is brought into the template:</p><figure><img src="/images/53d1a8e33f93_medium.png" alt="" data-fileid="989a14de-c72b-432d-b441-99a7b309b13d"></figure><p class="">There is also conditional logic in some of the lines using variables:</p><figure><img src="/images/fc43b8b4b012_medium.png" alt="" data-fileid="3ab57015-139b-4027-ba4c-7afcdc3b31d4"></figure><h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_3">PagedJS Metadata</h2><p class="">The Metadata tab lists all the data you can pull into the template using shortcodes:</p><figure><img src="/images/718f0c5d874c_medium.png" alt="" data-fileid="d83c58d0-8903-42be-868e-65d390d5c73a"></figure><p class="">The
- list of items on the left of the page is the actual shortcode you need 
-to use. Clicking the page icon wiht the ‘+’ will copy the shortcode to 
-the clipboard that you can copy and paste into the template.</p><h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_4">PagedJS Template Assets</h2><p class="">You can upload assets you wish to use in the template via the assets tab.</p><figure><img src="/images/22b954aa4019_medium.png" alt="" data-fileid="fb9099d9-6c98-4f89-88cf-5d00bb42e7f4"></figure><p class="">In this tab you can upload any kind of assets but the three main types are:</p><ol><li><p class=""><strong>Scripts</strong>
- - JavaScripts that will be used to render content or for scripts that 
-hook into the PagedJS (to extend PagedJS functionality, see the PagedJS 
-documentation for more information about this — <a href="https://pagedjs.org/documentation/10-handlers-hooks-and-custom-javascript/" rel="" target="blank">https://pagedjs.org/documentation/10-handlers-hooks-and-custom-javascript/</a>)</p></li><li><p class=""><strong>Images</strong> - images such as logos or partner logos etc can be uploaded to the asset interface.</p></li><li><p class=""><strong>Fonts</strong> - any fonts you wish to be used for rendering the PDF should be uploaded here.</p></li></ol><p class="">Batch uploading of assets is possible.</p><p class="">All
- items listed can be easily included into the template by clicking on 
-the appropriate ‘Copy’ link. This will copy to the clipboard the 
-appropriate information to paste into the template.</p><h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_5">PagedJS CSS</h2><p class="">The PagedJS CSS tab is where you can edit the CSS:</p><figure><img src="/images/16c041e4af81_medium.png" alt="" data-fileid="21606d76-9af1-48cb-aa32-373f192b4cfa"></figure><p class="">To know how to write this CSS first read the defaults to get an understanding and then also consult the PagedJS documentation.</p>
+    
+    
+    
+    <p class="">Kotahi 2.2 introduces a streamlined PDF production interface. With the default template,
+      generating a polished PDF is as easy as a single click.</p>
+    <p class="">Yet Kotahi also provides sophisticated customization tools for full control over the final
+      PDF's look and feel. While primarily designed for publishing journal articles on the Kotahi CMS, the PDF can be
+      hosted anywhere and the tools enable creating PDFs out of any combination of data, manuscripts, and evaluations.
+    </p>
+    <p class="">This chapter explains how to leverage Kotahi's flexibility. It covers creating article PDFs
+      step-by-step, from simple defaults to elaborate custom designs. Whether you need a basic article download or a
+      complex tailored layout, Kotahi equips you to produce the PDF you envision.</p>
+    <h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_0">PagedJS</h2>
+    <p class="">To understand Kotahi’s PDF production, it helps to know the underlying process. Articles are
+      stored internally as HTML. To generate print-quality PDFs, Kotahi utilizes the open-source Paged.js engine (<a href="https://www.pagedjs.org/" rel="" target="blank">https://www.pagedjs.org/</a>).</p>
+    <p class="">Developed by Coko for typographic control, Paged.js applies CSS styling and typesetting logic
+      to paginate HTML content into PDF.</p>
+    <p class="">Kotahi PDF customization boils down to creating a HTML template and adjusting CSS styling
+      rules. This enables independent and granular control over page dimensions, typography, colors, layout elements,
+      and more prior to output. From a high level the process looks like this:</p>
+    <figure><img src="/images/dfa154578b00_medium.png" alt="" data-fileid="20ab0935-6a31-4a06-b503-d376854f9455"></figure>
+    <p class="">For full docmentation on the CSS rules that can be used to control the struture, look, and feel
+      of the PDF using PagedJS please see the PagedJS documentation (<a href="https://pagedjs.org/documentation/" rel="" target="blank">https://pagedjs.org/documentation/</a>).</p>
+    <h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_1">The Production Interface Tabs</h2>
+    <p class="">You will see several tabs in the Production Interface (Kotahi 2.2 and later).</p>
+    <figure><img src="/images/f81e91e9baa1_medium.png" alt="" data-fileid="c4193cd4-8bbc-47cc-b7d9-02f78148b526"></figure>
+    <p class="">Kotahi’s PDF production interface contains several tabs:</p>
+    <p class=""><strong>Editor</strong> - The content editing environment for writing, structuring articles,
+      managing images/media, enabling citations, and producing JATS XML.</p>
+    <p class=""><strong>PagedJS CSS</strong> - A dedicated CSS editor for fine-tuning visual styles like
+      colors, fonts, alignments applied to the PDF content. The CSS also controls PDF page elements like page numbers
+      etc.</p>
+    <p class=""><strong>PagedJS HTML Template</strong> - The template used for creating the HTML that will in
+      turn be used by PagedJS to create PDF.</p>
+    <p class=""><strong>PagedJS Template Assets</strong> - Storage for all supporting assets like logos,
+      images, and custom fonts to include in the PDF.</p>
+    <p class=""><strong>PagedJS Metadata</strong> - Shortcodes referencing data from the Kotahi system to
+      dynamically pull into the PDF, like publication date, ethical declarations, authors, publisher etc.</p>
+    <p class="">Together these tools provide end-to-end control over the PDF output - from editing content with
+      supporting assets, to structuring the document format, styling and customizing the visual presentation as PDF, and
+      injecting dynamic article data elements.</p>
+    <p class="">To effectively leverage Kotahi's PDF engine, four key points to understand are:</p>
+    <ol>
+      <li>
+        <p class="">The <strong>PagedJS HTML Template</strong> acts as the overarching blueprint dictating the
+          structure and arrangement of all PDF content.</p>
+      </li>
+      <li>
+        <p class="">The template can mix static content with variables pulling dynamic article data from
+          Kotahi's database through <strong>PagedJS Metadata</strong> shortcodes.</p>
+      </li>
+      <li>
+        <p class="">The linked <strong>PagedJS CSS</strong> provides precise control over styling and
+          typographic treatments applied to template contents when generating the PDF.</p>
+      </li>
+      <li>
+        <p class="">Together, the HTML template handles content while the CSS controls visual presentation and
+          style - in combination they allow crafting polished, customizable PDF layouts.</p>
+      </li>
+    </ol>
+    <p class="">With this foundation established, the production flow is:</p>
+    <p class="">A) Arrange content blocks in the HTML template </p>
+    <p class="">B) Use PagedJS Metadata to inject dynamic article data </p>
+    <p class="">C) Style and refine visual design through cascading CSS</p>
+    <p class="">D) Export to PDF</p>
+    <p class="">If you understand these key points and high level process, you understand a lot.</p>
+    <h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_2">Making a Template</h2>
+    <p class="">Templates can be made using the <strong>PagedJS HTML Template </strong>tab.</p>
+    <figure><img src="/images/c6dd12e103cc_medium.png" alt="" data-fileid="5ceee293-6742-4232-a9c9-58557e2bc12e"></figure>
+    <p class="">Kotahi includes a default <strong>PagedJS HTML Template</strong> demonstrating best practices
+      for structuring PDF-destined content. When first accessing the template editor, this pre-loaded template serves
+      both as a starting point for modification and a functional example for dissecting key features.</p>
+    <p class="">As the foundation driving PDF rendering, scrutinizing the default template lends vital insight
+      into creating optimized templates from scratch. It illustrates conventions for employing:</p>
+    <ul>
+      <li>
+        <p class="">Metadata shortcodes to incorporate dynamic article data</p>
+      </li>
+      <li>
+        <p class="">Modular components to manage distinct content blocks</p>
+      </li>
+      <li>
+        <p class="">Structural HTML elements like headers, paragraphs, and divisions</p>
+      </li>
+      <li>
+        <p class="">Styles for custom CSS treatments</p>
+      </li>
+    </ul>
+    <p class="">Lets walk through an example template from head to toe and point out some of the important
+      features as we go.</p>
+    <p class="">The templating language used in Kotahi is <a href="https://mozilla.github.io/nunjucks/" rel="" target="blank">Nunjucks</a>. It’s easy to understand and edit, and yet, it’s still capable of complex
+      manipulations, loops and filters to generate the content in every way needed. </p>
+    <h3>Head</h3>
+    <p class="">The head of template contains information that is typical for a HTML page. The lang property
+      will define the language used for typesetting engines hyphenation and character encoding.</p>
+    <figure><img src="/images/d8c3f7dfe94a_medium.png" alt="" data-fileid="6fbf12d7-43bd-4346-83e0-23b7f8978e25"></figure>
+    <p class=""><strong>Loading Scripts</strong></p>
+    <p class="">Since we’re using Paged.js server side rendering, the existing scripts in the head tag will not
+      be used. Instead, to load custom Paged.js scripts in Kotahi, you need to add them as external assets. Kotahi will
+      try to use any file with a .js extension from the asset panel. Those script will then run when you’ll download the
+      pdf. </p>
+    <p class="">You can experiment with all kinds of scripts (for example a Q-code generator) and we recommend
+      reading the PagedJS documentation on how to do this. You can find everything about hooks and custom javascript for
+      paged.js here: <a href="https://pagedjs.org/documentation/10-handlers-hooks-and-custom-javascript/" rel="" target="blank">https://pagedjs.org/documentation/10-handlers-hooks-and-custom-javascript/</a> </p>
+    <p class=""><strong>Linking External Assets</strong></p>
+    <p class="">The head is the place to add link to custom fonts that exist in the Template Asset tab, or link
+      to external stylesheets or custom fonts to make them available when the PDF generation will happen. There is no
+      need to preload any images in the HTML, as <a href="https://pagedjs.org/" rel="" target="blank">Paged.js</a> will
+      generate the PDF only after loading all images.</p>
+    <p class="">Careful script and link management in the head are vital first steps in crafting
+      fully-functional templates. </p>
+    <h3>Body</h3>
+    <p class="">The body information is where the content is layed out in the template:</p>
+    <figure><img src="/images/f2d1bf042ad0_medium.png" alt="" data-fileid="75e77b76-fbbb-41a0-b7eb-62b90d4bd447">
+      <figcaption id="5084ef54-38ff-41d8-a901-86a0f052536c" class="decoration"></figcaption>
+    </figure>
+    <p class="">You can see here how HTML elements and template variables are combined to lay the content out
+      in the template. You can see this clearly in this simple example:</p>
+    <figure><img src="/images/da3e02662210_medium.png" alt="" data-fileid="2fd5ff08-b165-409e-91ed-0ea83aca18f7"></figure>
+    <p class="">In this example you can see a paragraph tag (&lt;p&gt;) with an <strong>id</strong> used by the
+      CSS for styling. Inbetween the P tags we see a template shortcode which draws in data from the Kotahi database. In
+      this case, the variable is pulling in the name of the Journal that publishes the article.</p>
+    <p class="">In the following example you can see how the source of the article itself is brought into the
+      template:</p>
+    <figure><img src="/images/53d1a8e33f93_medium.png" alt="" data-fileid="989a14de-c72b-432d-b441-99a7b309b13d"></figure>
+    <p class="">There is also conditional logic in some of the lines using variables:</p>
+    <figure><img src="/images/fc43b8b4b012_medium.png" alt="" data-fileid="3ab57015-139b-4027-ba4c-7afcdc3b31d4"></figure>
+    <h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_3">PagedJS Metadata</h2>
+    <p class="">The Metadata tab lists all the data you can pull into the template using shortcodes:</p>
+    <figure><img src="/images/718f0c5d874c_medium.png" alt="" data-fileid="d83c58d0-8903-42be-868e-65d390d5c73a"></figure>
+    <p class="">The list of items on the left of the page is the actual shortcode you need to use. Clicking the
+      page icon wiht the ‘+’ will copy the shortcode to the clipboard that you can copy and paste into the template.</p>
+    <h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_4">PagedJS Template Assets</h2>
+    <p class="">You can upload assets you wish to use in the template via the assets tab.</p>
+    <figure><img src="/images/22b954aa4019_medium.png" alt="" data-fileid="fb9099d9-6c98-4f89-88cf-5d00bb42e7f4"></figure>
+    <p class="">In this tab you can upload any kind of assets but the three main types are:</p>
+    <ol>
+      <li>
+        <p class=""><strong>Scripts</strong> - JavaScripts that will be used to render content or for scripts
+          that hook into the PagedJS (to extend PagedJS functionality, see the PagedJS documentation for more
+          information about this — <a href="https://pagedjs.org/documentation/10-handlers-hooks-and-custom-javascript/" rel="" target="blank">https://pagedjs.org/documentation/10-handlers-hooks-and-custom-javascript/</a>)</p>
+      </li>
+      <li>
+        <p class=""><strong>Images</strong> - images such as logos or partner logos etc can be uploaded to the
+          asset interface.</p>
+      </li>
+      <li>
+        <p class=""><strong>Fonts</strong> - any fonts you wish to be used for rendering the PDF should be
+          uploaded here.</p>
+      </li>
+    </ol>
+    <p class="">Batch uploading of assets is possible.</p>
+    <p class="">All items listed can be easily included into the template by clicking on the appropriate ‘Copy’
+      link. This will copy to the clipboard the appropriate information to paste into the template.</p>
+    <h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_5">PagedJS CSS</h2>
+    <p class="">The PagedJS CSS tab is where you can edit the CSS:</p>
+    <figure><img src="/images/16c041e4af81_medium.png" alt="" data-fileid="21606d76-9af1-48cb-aa32-373f192b4cfa"></figure>
+    <p class="">To know how to write this CSS first read the defaults to get an understanding and then also
+      consult the PagedJS documentation.</p>
+    <h2 id="comp-number-db49dd3c-09b8-4eba-bfd5-f852a4bfbb84_h2_6">AI Design Studio </h2>
+    <p class="">With a focus on PDF production, utilize the studio to tweak page layouts, adjust image
+      placements, manage widows and orphans, refine content with ease, or come up with completely new designs using the
+      studio. Read more here; <a href="https://www.robotscooking.com/redefining-document-design-unveiling-our-ai-powered-pdf-designer/" rel="" target="blank">https://www.robotscooking.com/redefining-document-design-unveiling-our-ai-powered-pdf-designer/</a>
+    </p>
+    <p class="">Add your OpenAI credentials on the Configuration&gt;Integrations and Publishing
+      Endpoints&gt;OpenAI access key to activate the service.</p>
+    <figure><img src="/images/56ef2281718c_medium.png" alt="" data-fileid="93de72a6-973e-48ba-893b-702f2be48e83"></figure>
+    <p class="">You also have controls to display content (left column), PDF preview (right column). </p>
+    <figure><img src="/images/238ff1331115_medium.png" alt="" data-fileid="40b895a5-5c81-4fe7-9872-eb12b070fb71"></figure>
+    <p class="">In the lefthand column; select an area (element) by clicking on the screen. </p>
+    <figure><img src="/images/2e8f7c83df91_medium.png" alt="" data-fileid="4197b7fa-b8bd-4803-abed-219588cb81e2"></figure>
+    <p class="">Insert a prompt into the AI chat editor...</p>
+    <figure><img src="/images/b8d64b62ae43_medium.png" alt="" data-fileid="5cf1c1c1-c4c0-43d0-9165-e83ba2057d08"></figure>
+    <p class="">and see the result. </p>
+    <figure><img src="/images/50673cfba5fb_medium.png" alt="" data-fileid="62b576e2-abc4-47bb-9108-5906a378d4e4"></figure>
+  
