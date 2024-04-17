@@ -39,7 +39,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addCollection("book", function(collectionApi) {
     return collectionApi
 
-      .getFilteredByGlob("./src/content*/books/kotahi/chapters/*.html")
+      .getFilteredByGlob("./src/content*/books/kotahi/chapters/*.md", "./src/content*/books/kotahi/chapters/*.html")
       .sort(function(a, b) {
         return a.data.order - b.data.order;
       });
