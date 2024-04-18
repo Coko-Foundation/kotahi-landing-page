@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Introduction to kotahi architecture",
+    "intro": "An introduction to the basic layout of the Kotahi user architecture. Kotahi provides interconnected pages for flexible workflows.",
+    "videoid": "934772805",
+    "duration": "6:15s",
+    "img": "vignet-intro-to-kotahi-architecture.jpg"
+  },
+  {
+    "title": "What can Kotahi publish?",
+    "intro": "A look at what kind of content Kotahi can publish. It supports customizable workflows, publication to multiple endpoints, and publishing evaluations, data, and manuscripts.",
+    "videoid": "934776968",
+    "duration": "4:41s",
+    "img": "vignet-what-can-kotahi-publish.jpg"
+  },
+  {
+    "title": "Preconfigured workflows",
+    "intro": "A quick introduction to preconfigured workflows in Kotahi.",
+    "videoid": "934776282",
+    "duration": "3:22s",
+    "img": "vignet-preconfigured-workflows.jpg"
+  },
+  {
+    "title": "Understanding workflows",
+    "intro": "A chat about why we believe adopting a workflow-first process is important when thinking about how to use Kotahi.",
+    "videoid": "934776282",
+    "duration": "9:57s",
+    "img": "vignet-understanding-workflows.jpg"
+  },
+  {
+    "title": "Kotahi FAQ",
+    "intro": "A quick run through of some frequently asked questions.",
+    "videoid": "934773705",
+    "duration": "12:12s",
+    "img": "vignet-kotahi-faq.jpg"
+  }
+]

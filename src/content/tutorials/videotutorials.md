@@ -1,6 +1,6 @@
 ---
 title: Video Tutorials 
-videoid: "b3TrcVeYVRKhA6ddgD5cYi" 
+permalink: /tutorials-videos/
 menu: Video Tutorials 
 layout: videolist.njk
 order: 950

@@ -7,45 +7,44 @@
         </header>
         <section class="videolist">
             <ul>
-                {% for video in collections.kotahivids %}
+                {% for video in kotahivideo %}
                     <li id="{{ video.id }}">
-                        <a id="vidlink-{{ video.name | slugify }}"
-                           href="#vid-{{ video.name | slugify }}">
-                            <img src="https://peertube.coko.foundation{{ video.thumbnailPath }}"
-                                 alt="thumbnail for the video named: {{ video.name }}">
+                        <a id="vidlink-{{ video.title | slugify }}"
+                           href="#vid-{{ video.title | slugify }}">
+                            <img src="/images/{{ video.img }}"
+                                 alt="thumbnail for the video named: {{ video.title }}">
                             <div class="meta">
-                                <date datetime="{{ video.publishedAt }}">{{ video.publishedAt | fulldate }}</date>
                                 <h2>
-                                    {{ video.name }} <span class="duration">{{ video.duration | formattime | safe }}</span>
+                                    {{ video.title }} <span class="duration">{{ video.duration }}</span>
                                 </h2>
-                                <p>{{ video.truncatedDescription | safe }}</p>
+                                <p>{{ video.intro | markdownify | safe }}</p>
                             </div>
                         </a>
                     </li>
-                    <article id="vid-{{ video.name | slugify }}" class="videocontent">
+                    <article id="vid-{{ video.title | slugify }}" class="videocontent">
                         <header class="intro">
                             {# <date datetime="{{ video.publishedAt }}">{{ video.publishedAt | fulldate }}</date> #}
-                            {# <h1>{{ video.name }}</h1> #}
-                            {# <p class="description">{{ video.truncatedDescription | safe }}</p> #}
+                            <h1>{{ video.title }}</h1>
+                            <p class="description">{{ video.intro | markdownify | safe }}</p>
                         </header>
                         <div class="aspect-ratio">
-                            <iframe class="video"
-                                {# width="560" #}
-                                {# height="315" #}
-                                sandbox="allow-same-origin allow-scripts allow-popups"
-                                loading="lazy"
-                                title="{{ video.name }}"
-                                src="https://peertube.coko.foundation/videos/embed/{{ video.uuid }}"
-                                frameborder="0"
-                            allowfullscreen></iframe>
+                            <div style="padding:62.5% 0 0 0;position:relative;">
+                                <iframe src="https://player.vimeo.com/video/{{video.videoid}}?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
+                                        frameborder="0"
+                                        allow="autoplay; fullscreen; picture-in-picture; clipboard-write"
+                                        style="position:absolute;
+                                               top:0;
+                                               left:0;
+                                               width:100%;
+                                               height:100%"
+                                        title="Kotahi FAQ"></iframe>
+                            </div>
+                            <script src="https://player.vimeo.com/api/player.js"></script>
                         </div>
-                        <a class="video-closelink" href="#vidlink-{{ video.name | slugify }}">Close video</a>
+                        <a class="video-closelink" href="#vidlink-{{ video.title | slugify }}">Close video</a>
                     </article>
                 {% endfor %}
             </ul>
-        </section>
-        <section class="hiddenvids">
-            {% for video in collections.kotahivids %}{% endfor %}
         </section>
     </article>
 {% endblock %}
