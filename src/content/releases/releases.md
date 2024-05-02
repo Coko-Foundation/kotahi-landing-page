@@ -8,10 +8,11 @@ order: 800
 intro: Release source code and further formation for each release can be found here.
 ---
 <br><table>
+<tr><td>License:</td><td>MIT</td></tr>
 <tr><td>
-Code :</td><td>[https://gitlab.coko.foundation/kotahi/kotahi/](https://gitlab.coko.foundation/kotahi/kotahi/)</td></tr>
-<td>Chat:</td><td>[https://mattermost.coko.foundation](https://mattermost.coko.foundation)</td></tr>
-<td>Forum</td><td>[https://discourse.coko.foundation](https://discourse.coko.foundation)</td></tr>
+Code:</td><td><a href='https://gitlab.coko.foundation/kotahi/kotahi' target='_new'>https://gitlab.coko.foundation/kotahi/kotahi</a></td></tr><tr>
+<td>Chat:</td><td><a href='https://mattermost.coko.foundation/' target='_new'>https://mattermost.coko.foundation</a></td></tr><tr>
+<td>Forum:</td><td><a href='https://forum.kotahi.community/' target='_new'>https://forum.kotahi.community/</a></td></tr>
 </table>
 
 
