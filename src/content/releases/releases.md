@@ -8,7 +8,7 @@ order: 800
 intro: Release source code and further formation for each release can be found here.
 ---
 <table>
-<tr><td colspan="2" style='text-align: left;'>Quick Info</td></tr>
+<tr><td colspan="2" style='text-align: left;'><em>Quick Info</em></td></tr>
 <tr><td>License:</td><td style='text-align: left;'>MIT</td></tr>
 <tr><td>
 Code:</td><td style='text-align: left;'><a href='https://gitlab.coko.foundation/kotahi/kotahi' target='_new'>https://gitlab.coko.foundation/kotahi/kotahi</a></td></tr><tr>
