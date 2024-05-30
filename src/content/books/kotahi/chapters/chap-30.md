@@ -1,37 +1,19 @@
 ---
-title: "Using the Automated Citation Tools"
+title: "Using the Production Page"
 class: "component-body  chapter  "
 order: 30
 ---
 
-When using the production interface, the team can check the citations and improve them with the assistance of Kotahi’s automated citation tools.
+The Kotahi Production interface is designed to radically reduce the cost and time for producing various formats such as HTML, PDF and JATS (XML). It can also be used for author proofing.
 
-To access these tools, view the research object in the production interface (linked from the Manuscripts page) and scroll down to the reference list.
+![](/images/67af1d786206_medium.png)
 
-![](/images/ea804cdf4a84_medium.png)
+The interface is simple but powerful. In the production editor, you will see the manuscript displayed. This is entirely editable. On the right we see a download dropdown menu.
 
-On the left, you will see a reference tool:
+![](/images/f4283d61710e_medium.png)
 
-![](/images/69aa1bd4a869_medium.png)
+From this dropdown menu, you can select PDF, JATS and HTML. PDF is generated using Paged.js (see documentation). JATS is created automatically by Kotahi and validated. HTML comes straight from the content displayed in the editor.
 
-Select an item in the references and then click on this reference tool. You will see a menu appear to the right of the reference.
+If you wish to improve the granularity of the JATS files you produce, you can use the tools on the left menu (see JATS documentation in this manual).  
 
-![](/images/c683437844d1_medium.png)
-
-Clicking on one of these icons will display an overlay.
-
-![](/images/d66afa263b88_medium.png)
-
-Here you see a list of possible citations based on the information in the original citation. The recommended citations come from a variety of sources (more can be added). Native to Kotahi 2.0 are AnyStyle and Crossref sources.
-
-You can now choose one of the citations displayed (these also conform to the citation format set in the Kotahi system settings).
-
-You can also select one of these citations and click ‘edit’ and a further box will display for editing that selection.
-
-![](/images/c1abe6a90ba8_medium.png)
-
-This service relies on 3rd party APIs to generate results. These services may be disrupted from time to time. You may need to re-run imports if this service does not generate results as expected.
-
-Settings to change the citation style and other related controls are located in the Configuration→Production section.
-
-![](/images/0f92460cbb2e_medium.png)
+You can also access the PDF (Pagedjs) editor, which can be used to alter the CSS or template before exporting to PDF. Although accessed at the manus cript level, changes here will reflect all manuscripts exported as aPDF.

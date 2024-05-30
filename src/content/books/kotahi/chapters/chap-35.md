@@ -1,38 +1,45 @@
 ---
-title: "Reviewing"
+title: "Making a Manual Submission"
 class: "component-body  chapter  "
 order: 35
 ---
 
-If you have been invited to review, you will have received an email.
+Both Manual and Automated Submissions can be made in Kotahi. This chapter covers manual submissions, please also see the appropriate section on _Automated Submissions_.
 
-![](/images/8b4c7d40cd82_medium.png)
+Manual Submissions are made from your Dashboard.
 
-The actual text of your email may differ from the above. The email invitation includes a link to accept the invitation and a link to reject the invitation.
+![](/images/4e20bd146ed4_medium.png)
 
-If you choose to accept, then you will be asked to login and redirected to your Dashboard. In the ‘To Review’ tab you will see your item for review:
+When you click the ‘+ New Submission’ button you will be presented with a new screen:
 
-![](/images/7444c03c0fc4_medium.png)
+![](/images/8f178aba97d4_medium.png)
 
-Clicking **Do Review** on the right will take you to the reviewing page for the item:
+There are two basic methods to create a submission:
 
-The page will differ depending on how your version of Kotahi has been configured. You will see the following pages:
-
-*   **Metadata** - displays all submission form data shared with reviewers.
+1.  **Upload Manuscript** - by clicking ‘+Upload Manuscript’ you can choose a research object to upload. The types of filetype accepted depends on the configuration of your group.
     
-*   **Manuscript** - displays content that has been converted from a Word document submission
-    
-*   **Review** - your (reviewers) review form.
-    
-*   **Other Reviews** - any submitted reviews that have been ‘Shared’ by the editor.
+2.  **Submit a URL instead** - by clicking on this you can simply add a URL as a submission (good for preprint reviews or submitting dynamic notebooks, code repositories, online data sets etc)
     
 
-Scrolling down will display all the relevant data.
+Upload manuscript
+-----------------
 
-![](/images/04034ce89aed_medium.png)
+There are two major categories for Upload Manuscript:
 
-Again, the review form is entirely configurable so you will probably see something different to what is displayed in this image.
+1.  **Selecting a docx** - in this case, the MS Word file is ingested into Kotahi and can be viewed and edited in the manuscript editor.
+    
+2.  **Selecting another filetype** - in this case, the manuscript is treated as an attachment.
+    
 
-You may now complete the review form and submit your review. If you have not completed the review, you may come back to it at a later date and the content of your partial form will persist across sessions.
+Entering submission data
+------------------------
 
-Depending on how Kotahi has been configured for you, you may be able to upload a PDF or other file that contains your review.
+After you have uploaded a manuscript (or provided a link) you will be automatically redirected to the Submission page:
+
+![](/images/db3349b274b5_medium.png)
+
+Note, the page displayed in this image is an example and may differ from how your Submission page looks.
+
+You can now enter data to fill out the submission form. It is also possible to toggle between the manuscript and the submission data by clicking on the tabs ‘**Edit Submission info**’ and ‘**Manuscript text**’).
+
+When you have entered all the data press ‘**Submit your research object**’. You may be prompted to complete a Terms & Conditions/disclaimer before submitting.

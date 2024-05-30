@@ -1,84 +1,34 @@
 ---
-title: "Workflow Dashboard"
+title: "Architecture"
 class: "component-body  chapter  "
 order: 10
 ---
 
-The Dashboard shows you the research objects you are assigned to.
+Kotahi has a number of screens or pages connected together that allow for the amazing versatility of workflows. From a very high level, the interconnected ‘spaces’ or pages look like the following.
 
-![](/images/3b64b6db5d1e_medium.png)
+![](/images/59fbb3714b25_medium.png)
 
-Dashboard
+Each of these is convered in detail in this documentation. Here is a brief overview:
 
-Here you can see all the research objects for each role within the group. The above example displays 3 tabs:
-
-1.  **My Submissions** - the list of research objects submitted or created within the group
+1.  **Dashboard** - the starting page for most users where new submissions are created and associated research objects accessed.
     
-2.  **To Review** - the list of research objects to review
+2.  **Submission page** - where metadata and files for new submissions are provided.
     
-3.  **Manuscripts I’m an editor of** - the list of research objects for which you are an editor / curator
+3.  **Manuscripts page** - a configurable listing of all research objects in the system. Access controls can be customised based on workflow needs.
     
-
-Within each of those tabs there is a list which is different according to the tab selected:
-
-My Submissions
---------------
-
-In the **My Submissions** tab (the tab displayed by default) the following columns are shown:
-
-1.  **Manuscript ID** - the unique identifier (created automatically by Kotahi) for each research object
+4.  **Control page** - where review cycles, tasks, and decisions are coordinated. Access can be limited or open depending on hierarchy preferences.
     
-2.  **Title** - the title of the research object
+5.  **Review page** - the interface for reviewers to provide feedback on submissions.
     
-3.  **Status** - the status of the research object (see below)
+6.  **Production Page** - enables output of publication-ready files like PDFs and author proofing.
     
-4.  **Created** - the date of creation/submission
+7.  **Settings** - configuration options for the platform.
     
-5.  **Updated** - the date when something was last changed
+8.  **CMS** - controls for customising public-facing pages along with published content endpoints.
     
 
-To Review
----------
+To get started with Kotahi, focus on learning the Dashboard, Manuscripts Page, and Control Page.
 
-In the **To Review** tab the following columns are shown:
+![](/images/951f32a32a96_medium.png)
 
-1.  **Manuscript ID** - the unique identifier (created automatically by Kotahi) for each research object
-    
-2.  **Title** - the title of the research object
-    
-3.  **Your Status** - the status of the invitation.
-    
-
-Manuscripts I’m an editor of
-----------------------------
-
-![](/images/c179b74f6b43_medium.png)
-
-In the **Manuscripts I’m an editor of** tab the following columns are shown:
-
-1.  **Manuscript ID** - the unique identifier (created automatically by Kotahi) for each research object
-    
-2.  **Title** - the title of the research object
-    
-3.  **Status** - the status of the research object (see below)
-    
-4.  **Reviewer Status** - a graphical status display of the reviewer process
-    
-5.  **Updated** - the date when something was last changed
-    
-6.  **Updated** - the date when something was last changed
-    
-7.  **Actions** - a link to the control panel and team pages for the research object
-    
-8.  **Indicator** - an icon indicates an overdue task
-    
-
-Sorting
--------
-
-All columns within each of the Dashboard tabs are sortable. To sort click on the name of the column you wish to sort by, to reverse sort click the same column name again.
-
-Filter
-------
-
-To filter the Status column, click the dropdown and select the state to be viewed e.g ‘Unsubmitted’. Sorting can be applied on a filtered view.
+These spaces enable most core workflows and provide a general understanding of Kotahi's capabilities. The modular architecture allows flexible arrangement of screens to meet a wide variety of use cases.

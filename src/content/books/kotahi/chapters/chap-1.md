@@ -1,17 +1,26 @@
 ---
-title: "Introduction"
+title: "How to use this manual"
 class: "component-body  chapter  "
 order: 1
 ---
 
-For years, academic publishing has relied on legacy systems that hinder efficiency and scholarly communication. Complex interfaces frustrate users. Rigid, one-size-fits-all submission systems cannot accommodate diverse content, workflows, or journal requirements. Email-driven communications cause delays. Production remains siloed externally without automation. Monolithic architectures hamper scalability.
+This manual covers the use of Kotahi. While it provides Kotahi documentation, its scope is broader - to help you rethink and design workflows.
 
-At Coko, we believe it’s time to move forward. Driven by a passion for improving research sharing, we developed Kotahi to tackle these systemic challenges. Initially funded through our surplus, and later with help from partners like eLife who share our vision, Kotahi is designed to modernise workflows for traditional and emerging publishing models.
+This manual aims to:
 
-This documentation represents a key milestone for the project - the [Kotahi 2.0](https://kotahi.community/releases/) manual.
+*   explain Kotahi's capabilities
+    
+*   provide tools to evaluate, design, and evolve workflows.
+    
+*   guide Kotahi configuration to encapsulate your way of working
+    
+*   provide assistance to all Kotahi users
+    
 
-The platform tackles key challenges - making standards like JATS attainable without technical staff. It provides enormous flexibility to customise workflows as needed. Sophisticated multitenancy enables the hosting of multiple journals, preprint review, and preprint servers within a single install. Automated PDF production enables consistent, high-quality typesetting at scale. The microservices architecture allows independent scaling and updating of components.
+If you first wish to understand how Kotahi works, we have included descriptions of all the interfaces and high-level concepts in the chapters _Kotahi Explained, Settings, CMS_, and _Production_.
 
-Now, you will have the information in your hands on how to leverage the powerful features of Kotahi.
+If you wish to get quick help on specific topics, go to the _How To Guides_ section.
 
-Scholarly publishing is evolving rapidly, and Kotahi is designed to improve how research is currently shared while anticipating future needs. By improving existing workflows and anticipating emerging models, Kotahi represents the innovative future of research communication.
+However, the workflow chapters provide important conceptual foundations. _The Tips on Setting Up Your Workflow_ section especially bridges workflow design and Kotahi capabilities.
+
+Consider reading the workflow chapters to reflect on processes, even if you are not changing your workflow now. Technology decisions should follow, not drive, workflow needs. Use this manual to take a step back and rethink how work gets done.

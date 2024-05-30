@@ -1,43 +1,15 @@
 ---
-title: "What Can Kotahi Publish?"
+title: "What Use Cases Does Kotahi Support?"
 class: "component-body  chapter  "
 order: 6
 ---
 
-Kotahi is highly configurable and can publish a wide variety of research outputs. Here are some of the main options:
+Kotahi provides versatile tools extending far beyond traditional journal workflows. Kotahi enables end-to-end management of journal article submission through publication, with customisable reviewer selection, multi-round review, author proofing, and output generation.
 
-Types of content
-----------------
+However, Kotahi is not limited to mimicking journals. It can be used as a preprint server, house preprint review processes, provide overlay features, and innovative community curate and peer review models.
 
-*   **Evaluations** - Review content and decision summaries from the peer review process. This could include full verbatim reviews or edited excerpts.
-    
-*   **Data** - Datasets, metadata, code, multimedia, and other supplementary files.
-    
-*   **Manuscripts** - Preprints, journal articles, conference papers, micropublications, and other scholarly documents.
-    
+Additionally, Kotahi facilitates new output types like micropublications and interactive data papers. Authors can publish bite-sized findings enriched with multimedia and data visualisations.
 
-![](/images/73adabf61ed7_medium.png)
+While purpose-built for scholarly communication, Kotahi adapts for uses beyond academic research. Customisable stages, reviewers, and decisions enable grant proposal evaluation or student work submission and review.
 
-Publishing destinations
------------------------
-
-*   **Internal CMS** - Kotahi has a built-in content management system (CMS) to display content. The CMS is customisable to fit your needs.
-    
-*   **External endpoints** - Kotahi can publish to any external endpoint or system provided it can receive the data. This includes institutional repositories, preprint servers, journals, archives, social media, and more.
-    
-*   **Multiple targets** - Content can be published to the internal CMS, external endpoints, or both simultaneously.
-    
-
-Configuration Options
----------------------
-
-Kotahi allows flexible configuration of publishing in various ways:
-
-*   publish any combination of evaluations, data, and manuscripts or none at all
-    
-*   publish to single or multiple endpoints
-    
-*   customise metadata, identifiers, licenses, formatting, layouts, and more
-    
-
-In summary, Kotahi enables publishing virtually any scholarly content anywhere through a highly configurable system.
+In essence, Kotahi provides open architecture to empower new communication paradigms across research and education. It brings flexible workflows and formats beyond the limitations of traditional journals.

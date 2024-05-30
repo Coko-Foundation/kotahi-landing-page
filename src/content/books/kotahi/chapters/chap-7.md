@@ -1,24 +1,43 @@
 ---
-title: "What Review Models are Available?"
+title: "What Can Kotahi Publish?"
 class: "component-body  chapter  "
 order: 7
 ---
 
-Kotahi supports a wide range of peer review models that can be customised for your journal's needs. Options include:
+Kotahi is highly configurable and can publish a wide variety of research outputs. Here are some of the main options:
 
-*   **single-blind review** - reviewers know the author's identity but their identity is hidden from the author
+Types of content
+----------------
+
+*   **Evaluations** - Review content and decision summaries from the peer review process. This could include full verbatim reviews or edited excerpts.
     
-*   **double-blind review** - the identities of both the author and reviewers are hidden from each other
+*   **Data** - Datasets, metadata, code, multimedia, and other supplementary files.
     
-*   **open review** - the identities of the authors and reviewers are known to each other
-    
-*   **collaborative review** - reviewers can discuss the submission together and collaborate on a review. This can be moderated or unmoderated.
-    
-*   **community self-review** - the review process allows the community to self-select as reviewers without editor assignments. Often used for preprint reviews.
-    
-*   **multiple rounds** - as many iterative rounds of review as needed with the same or new reviewers each round (typical for Journals)
-    
-*   **rolling submissions** - authors can update submissions during an active review round if enabled (this has proven useful for some preprint review use cases)
+*   **Manuscripts** - Preprints, journal articles, conference papers, micropublications, and other scholarly documents.
     
 
-In summary, Kotahi is highly configurable to support single-blind, double-blind, open, collaborative, community self-review, and combinations of these models. The system allows multiple iterative review rounds with flexible reviewer selection and updated submissions.
+![](/images/73adabf61ed7_medium.png)
+
+Publishing destinations
+-----------------------
+
+*   **Internal CMS** - Kotahi has a built-in content management system (CMS) to display content. The CMS is customisable to fit your needs.
+    
+*   **External endpoints** - Kotahi can publish to any external endpoint or system provided it can receive the data. This includes institutional repositories, preprint servers, journals, archives, social media, and more.
+    
+*   **Multiple targets** - Content can be published to the internal CMS, external endpoints, or both simultaneously.
+    
+
+Configuration Options
+---------------------
+
+Kotahi allows flexible configuration of publishing in various ways:
+
+*   publish any combination of evaluations, data, and manuscripts or none at all
+    
+*   publish to single or multiple endpoints
+    
+*   customise metadata, identifiers, licenses, formatting, layouts, and more
+    
+
+In summary, Kotahi enables publishing virtually any scholarly content anywhere through a highly configurable system.

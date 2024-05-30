@@ -1,49 +1,39 @@
 ---
-title: "Kotahi Setup Checklist"
+title: "Implementing Kotahi in a Lean, Iterative Fashion"
 class: "component-body  chapter  "
 order: 42
 ---
 
-There are essentially two phases for setting up Kotahi. The first involves planning, the second is implementation.
+Kotahi provides extensive versatility to model diverse workflows through its configurable roles, forms, tasks, and review systems. However, fully customizing a complex platform can seem daunting. Here is guidance on rolling out Kotahi incrementally by blending workflow design concepts with lean development principles:
 
-Planning
---------
+Start by Focusing on One Usecase
+--------------------------------
 
-☐ Understand what type of object you wish to process and publish and document it’s attributes (what kind of data).
+Don't try to "boil the ocean" upfront. Focus your initial implementation on the primary or easiest use case. Get one core workflow fully operational before expanding scope.
 
-☐ Plan your workflows - Map out your team's current or ideal workflows using workflow notation.
+Focus on Workflow First
+-----------------------
 
-☐ Document your Submission, Decision, and Review forms.
+Start by modeling your first optimal use case (as above) and workflow, independent of technology constraints. Use techniques like workflow mapping and sprints. Define key roles, content flows, and bottlenecks to address.
 
-☐ Understand the structure of your publishing end point(s), what you are sharing and where.
+Deploy in Small Batches
+-----------------------
 
-☐ Gather or create your branding materials (colors, logos etc)
+Map the conceptual workflow to Kotahi in stages, starting with a minimal viable product. For example, first focus on getting base submission and review forms operational.
 
-Implementation
---------------
+Gather User Feedback
+--------------------
 
-☐ Install Kotahi - Get a Kotahi instance running yourself or pay a service provider to do it.
+After each incremental deployment, solicit user feedback through direct discussion. Identify pain points and opportunities.
 
-☐ Brand Kotahi - Customize the look, feel from the System Settings.
+Continuously Improve
+--------------------
 
-☐ Configure system settings - Set up core parameters like notifications, crossref integrations etc.
+Utilize feedback to rapidly iterate improvements aligned with the workflow vision. Add features, enhance forms, modify configurations etc. in small batches.
 
-☐ Build submission forms - Construct customized forms to capture metadata from authors.
+Foster Collaboration
+--------------------
 
-☐ Design review forms - Create tailored forms to collect feedback from reviewers.
+Facilitate open communication with your users throughout the process. If possible, form a cross-functional team empowered to collaboratively guide the rollout.
 
-☐ Model tasks - Configure task templates to define workflow steps.
-
-☐ Customise PDF - Configure PDF to your inhouse designed (if required).
-
-☐ Customise CMS - Customise the Kotahi CMS or integrate with an external CMS.
-
-☐ Invite intital users - Onboard team members by sending invitation emails to create accounts.
-
-☐ Run tests - Validate workflows, forms, and integrations function as intended.
-
-☐ Go live - Flip the switch to activate for real-world usage!
-
-☐ Gather feedback - Continuously collect user feedback to drive improvements.
-
-☐ Iterate and optimize - Use feedback to rapidly iterate and enhance workflows over time.
+By blending workflow design with lean, collaborative development practices, Kotahi can be implemented iteratively at a sustainable pace. The focus is on incrementally enhancing real-world operations through participatory prototyping and user-centered improvement. With this adaptive approach, the full benefits of Kotahi’s versatility can be realized over time.

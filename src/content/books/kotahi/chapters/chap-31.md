@@ -1,29 +1,37 @@
 ---
-title: "Producing JATS"
+title: "Using the Automated Citation Tools"
 class: "component-body  chapter  "
 order: 31
 ---
 
-JATS is the Journal Article Tagging Suite. It is an XML format used to describe a journal article.
+When using the production interface, the team can check the citations and improve them with the assistance of Kotahi’s automated citation tools.
 
-Creating XML is usually done via inhouse technical staff or outsourced to a publishing vendor. This generally increases the costs for processing articles and slows down the time to publish.
+To access these tools, view the research object in the production interface (linked from the Manuscripts page) and scroll down to the reference list.
 
-Kotahi has inbuilt tools that enable you to create high fidelity JATS output at the press of a button and with no technical expertise.
+![](/images/ea804cdf4a84_medium.png)
 
-The production editor includes features related to creating JATS.
+On the left, you will see a reference tool:
 
-![](/images/f359f5ce2689_medium.png)
+![](/images/69aa1bd4a869_medium.png)
 
-The user requires no prior knowledge of JATS or XML to prepare the document for JATS export. The interface simply requires the user to highlight parts of the document and choose what type of content that selection contains from the tools in the left menu. This is very much a drag-and-drop and point-and-click exercise. No messy editing of XML required.
+Select an item in the references and then click on this reference tool. You will see a menu appear to the right of the reference.
 
-The Production editor then marks the underlying format (HTML) in such a way that Kotahi can map these tags to JATS at export time.
+![](/images/c683437844d1_medium.png)
 
-The following annotations can be applied in the Production editor;
+Clicking on one of these icons will display an overlay.
 
-*   **Front matter** - Abstract, Funding group, Funding source, Award ID, Funding statement, Keyword list and Keyword.
-    
+![](/images/d66afa263b88_medium.png)
 
-*   **Back matter** - Appendix, Acknowledgements, Glossary Section, Glossary term, Reference list and Reference (parser).
-    
+Here you see a list of possible citations based on the information in the original citation. The recommended citations come from a variety of sources (more can be added). Native to Kotahi 2.0 are AnyStyle and Crossref sources.
 
-![](/images/93053e83a26c_medium.png)
+You can now choose one of the citations displayed (these also conform to the citation format set in the Kotahi system settings).
+
+You can also select one of these citations and click ‘edit’ and a further box will display for editing that selection.
+
+![](/images/c1abe6a90ba8_medium.png)
+
+This service relies on 3rd party APIs to generate results. These services may be disrupted from time to time. You may need to re-run imports if this service does not generate results as expected.
+
+Settings to change the citation style and other related controls are located in the Configuration→Production section.
+
+![](/images/0f92460cbb2e_medium.png)
