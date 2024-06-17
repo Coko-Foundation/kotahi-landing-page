@@ -29,7 +29,7 @@ Alongside the this you would also have a template file which defines a layout fo
 
 ![](/images/7bd97be556f0_medium.png)
 
-In this template, the `\{\{ title \}\}`, `\{\{ description \}\}`, `\{\{ content \}\}` , and `\{\{ last_updated \}\}` parts are placeholders for your data as you already defined in the first file.
+In this template, the `{{ "{{ title }}" }}`, `{{ "{{ description }}" }}`, `{{ "{{ content }}" }}` , and `{{ "{{ last_updated }}" }}` parts are placeholders for your data as you already defined in the first file.
 
 The Kotahi CMS interprets the 2 files, processes the variables, applies the templates, and generates static HTML files (HTML files on a server).
 

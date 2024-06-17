@@ -16,21 +16,21 @@ These initial variables allow for the insertion of text and hyperlinks in the bo
 
 A list of variables that can be used include:
 
-1.  Manuscript title - \\{\\{ manuscriptTitle \\}\\}
+1.  Manuscript title - {{ "{{ manuscriptTitle }}" }}
     
-2.  Group login link - \\{\\{\\{ loginLink \\}\\}\\}
+2.  Group login link - {{ "{{{ loginLink }}}" }}
     
-3.  Sender name - \\{\\{ senderName \\}\\}
+3.  Sender name - {{ "{{ senderName }}" }}
     
-4.  Recipient name - \\{\\{ recipientName \\}\\}
+4.  Recipient name - {{ "{{ recipientName }}" }}
     
-5.  Author name - \\{\\{ authorName \\}\\}
+5.  Author name - {{ "{{ authorName }}" }}
     
-6.  \*Manuscript link (URL) - \\{\\{\\{ manuscriptLink \\}\\}\\}
+6.  \*Manuscript link (URL) - {{ "{{{ manuscriptLink }}}" }}
     
-7.  Manuscript title link (`submission.link`) - \\{\\{\\{ manuscriptTitleLink \\}\\}\\}
+7.  Manuscript title link (`submission.link`) - {{ "{{{ manuscriptTitleLink }}}" }}
     
-8.  Manuscript number (`shortId`) - \\{\\{ manuscriptNumber \\}\\}
+8.  Manuscript number (`shortId`) - {{ "{{ manuscriptNumber }}" }}
     
 
 \*This link is adapted based on the receiver's role. If an editor receives an email notification that includes a link to a Manuscript in Kotahi - the link will point to the Control panel. If the recipient is a reviewer, the link will direct the user to the Review page and the author to the Submission page.
