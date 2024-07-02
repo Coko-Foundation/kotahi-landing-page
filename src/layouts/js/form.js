@@ -1,5 +1,5 @@
 var form = document.querySelector("#requestDemo");
-form.addEventListener("submit", sendMail, true);
+form?.addEventListener("submit", sendMail, true);
 
 function sendMail(event) {
   event.preventDefault();
@@ -25,7 +25,7 @@ function sendMail(event) {
       },
     })
       // .post(`https://openpublishingfest2.cloud68.co/api/kotahi-demo`, { data }, {})
-      .then(function(response) {
+      .then(function (response) {
         console.log(response);
         document.querySelector("#modal .content").innerHTML =
           `<p class="thanks">Thanks for your interest, we’ll contact you soon!</p>`;
@@ -52,16 +52,16 @@ function checkMail(mail) {
   }
 }
 
-const dialog = document.querySelector("#modal");
-const showButton = document.querySelector("#openDialog");
-const closeButton = document.querySelector("#closeRequest");
+// const dialog = document.querySelector("#modal");
+// const showButton = document.querySelector("#openDialog");
+// const closeButton = document.querySelector("#closeRequest");
 
 //open the modal
-showButton.addEventListener("click", () => {
-  dialog.showModal();
-});
+// showButton?.addEventListener("click", () => {
+// dialog.showModal();
+// });
 
 // close the modal
-closeButton.addEventListener("click", () => {
-  dialog.close();
-});
+// closeButton.addEventListener("click", () => {
+// dialog.close();
+// });
